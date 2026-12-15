@@ -97,6 +97,8 @@ div.tb{grid-template-columns:repeat(auto-fit,minmax(min(46%,150px),1fr))!importa
 @keyframes prSplat{0%{transform:scale(.4);opacity:0}10%{transform:scale(1.05);opacity:1}75%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 .pr-splat{filter:drop-shadow(0 3px 2px rgba(0,0,0,.35)) saturate(1.2);background-color:transparent}
 .pr-splat::after{content:"";position:absolute;left:52%;top:30%;width:16px;height:16px;border-radius:50%;background:#e8283a;box-shadow:inset -3px -3px 0 rgba(0,0,0,.2)}
+
+.nv{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:800;font-size:12px;color:#0e3b2c;margin-right:4px}.nv1{background:#8fe36f}.nv2{background:#ffd34d}.nv3{background:#ff8a6b}
 </style>
 </head>
 <body data-s="home">
@@ -746,20 +748,24 @@ const IMG={};for(const k in ART){const i=new Image();i.src=ART[k];IMG[k]=i}
 const THEMES=[
 {id:"celula",nome:"Célula",ano:"6º ano",
 quiz:[
-["Qual organela é responsável pela respiração celular, liberando energia?",["Mitocôndria","Ribossomo","Cloroplasto","Vacúolo"],"A mitocôndria quebra a glicose com oxigênio e libera a energia que a célula usa."],
-["Em qual organela acontece a fotossíntese?",["Cloroplasto","Mitocôndria","Núcleo","Lisossomo"],"O cloroplasto tem clorofila, que capta a luz para produzir glicose a partir de água e gás carbônico."],
-["Onde fica guardado o material genético (DNA) nas células eucarióticas?",["No núcleo","Na membrana","No vacúolo","Na parede celular"],"Nas células eucarióticas o DNA fica dentro do núcleo, protegido pela carioteca."],
-["Qual estrutura controla o que entra e sai da célula?",["Membrana plasmática","Parede celular","Núcleo","Ribossomo"],"A membrana é seletiva: deixa passar algumas substâncias e barra outras."],
-["Qual estrutura existe na célula vegetal e NÃO existe na célula animal?",["Parede celular","Membrana plasmática","Mitocôndria","Ribossomo"],"A parede de celulose dá sustentação à célula vegetal; a célula animal não tem."],
-["Qual organela produz proteínas?",["Ribossomo","Lisossomo","Vacúolo","Parede celular"],"Os ribossomos montam as proteínas seguindo as instruções do DNA."],
-["Qual organela faz a digestão dentro da célula?",["Lisossomo","Ribossomo","Cloroplasto","Núcleo"],"Os lisossomos têm enzimas que digerem partículas e partes velhas da célula."],
-["Que instrumento permitiu observar as células pela primeira vez?",["Microscópio","Telescópio","Termômetro","Barômetro"],"Robert Hooke observou cortiça ao microscópio em 1665 e chamou as cavidades de células."],
-["Seres formados por uma única célula são chamados de:",["Unicelulares","Pluricelulares","Vertebrados","Invertebrados"],"Bactérias, amebas e leveduras são exemplos de seres unicelulares."],
-["O que é o citoplasma?",["O material entre a membrana e o núcleo, onde ficam as organelas","A parte que guarda o DNA","Uma camada rígida de celulose","O pigmento verde das plantas"],"No citoplasma acontecem muitas reações da célula."],
-["Qual pigmento verde capta a luz na fotossíntese?",["Clorofila","Hemoglobina","Melanina","Insulina"],"A clorofila fica dentro dos cloroplastos."],
-["Qual é a ordem correta dos níveis de organização?",["Célula, tecido, órgão, sistema, organismo","Tecido, célula, órgão, organismo, sistema","Órgão, célula, sistema, tecido, organismo","Célula, órgão, tecido, sistema, organismo"],"Células parecidas formam tecidos; tecidos formam órgãos; órgãos formam sistemas."],
-["O que toda célula possui?",["Membrana, citoplasma e material genético","Parede celular e cloroplasto","Núcleo e vacúolo grande","Cloroplasto e mitocôndria"],"Até as bactérias, que não têm núcleo, têm membrana, citoplasma e DNA."],
-["Um conjunto de células parecidas que fazem a mesma função forma um:",["Tecido","Órgão","Sistema","Organismo"],"Exemplos: tecido muscular, tecido ósseo, tecido nervoso."]
+["Qual organela é responsável pela respiração celular, liberando energia?",["Mitocôndria","Ribossomo","Cloroplasto","Vacúolo"],"A mitocôndria quebra a glicose com oxigênio e libera a energia que a célula usa.",2],
+["Em qual organela acontece a fotossíntese?",["Cloroplasto","Mitocôndria","Núcleo","Lisossomo"],"O cloroplasto tem clorofila, que capta a luz para produzir glicose a partir de água e gás carbônico.",1],
+["Onde fica guardado o material genético (DNA) nas células eucarióticas?",["No núcleo","Na membrana","No vacúolo","Na parede celular"],"Nas células eucarióticas o DNA fica dentro do núcleo, protegido pela carioteca.",1],
+["Qual estrutura controla o que entra e sai da célula?",["Membrana plasmática","Parede celular","Núcleo","Ribossomo"],"A membrana é seletiva: deixa passar algumas substâncias e barra outras.",1],
+["Qual estrutura existe na célula vegetal e NÃO existe na célula animal?",["Parede celular","Membrana plasmática","Mitocôndria","Ribossomo"],"A parede de celulose dá sustentação à célula vegetal; a célula animal não tem.",2],
+["Qual organela produz proteínas?",["Ribossomo","Lisossomo","Vacúolo","Parede celular"],"Os ribossomos montam as proteínas seguindo as instruções do DNA.",2],
+["Qual organela faz a digestão dentro da célula?",["Lisossomo","Ribossomo","Cloroplasto","Núcleo"],"Os lisossomos têm enzimas que digerem partículas e partes velhas da célula.",3],
+["Que instrumento permitiu observar as células pela primeira vez?",["Microscópio","Telescópio","Termômetro","Barômetro"],"Robert Hooke observou cortiça ao microscópio em 1665 e chamou as cavidades de células.",1],
+["Seres formados por uma única célula são chamados de:",["Unicelulares","Pluricelulares","Vertebrados","Invertebrados"],"Bactérias, amebas e leveduras são exemplos de seres unicelulares.",1],
+["O que é o citoplasma?",["O material entre a membrana e o núcleo, onde ficam as organelas","A parte que guarda o DNA","Uma camada rígida de celulose","O pigmento verde das plantas"],"No citoplasma acontecem muitas reações da célula.",2],
+["Qual pigmento verde capta a luz na fotossíntese?",["Clorofila","Hemoglobina","Melanina","Insulina"],"A clorofila fica dentro dos cloroplastos.",2],
+["Qual é a ordem correta dos níveis de organização?",["Célula, tecido, órgão, sistema, organismo","Tecido, célula, órgão, organismo, sistema","Órgão, célula, sistema, tecido, organismo","Célula, órgão, tecido, sistema, organismo"],"Células parecidas formam tecidos; tecidos formam órgãos; órgãos formam sistemas.",3],
+["O que toda célula possui?",["Membrana, citoplasma e material genético","Parede celular e cloroplasto","Núcleo e vacúolo grande","Cloroplasto e mitocôndria"],"Até as bactérias, que não têm núcleo, têm membrana, citoplasma e DNA.",3],
+["Um conjunto de células parecidas que fazem a mesma função forma um:",["Tecido","Órgão","Sistema","Organismo"],"Exemplos: tecido muscular, tecido ósseo, tecido nervoso.",2],
+["A menor unidade que forma os seres vivos é a:", ["Célula", "Tecido", "Órgão", "Sistema"], "Todos os seres vivos são formados por uma ou mais células.", 1],
+["Qual é a diferença entre células procariontes e eucariontes?", ["Eucariontes têm núcleo delimitado por membrana; procariontes não", "Procariontes têm núcleo e eucariontes não", "Só as eucariontes têm membrana plasmática", "Só as procariontes têm material genético"], "Nas procariontes, como as bactérias, o DNA fica solto no citoplasma.", 3],
+["Qual é a função do complexo golgiense (complexo de Golgi)?", ["Modificar, armazenar e empacotar substâncias produzidas pela célula", "Produzir energia a partir da glicose", "Fazer a fotossíntese", "Guardar o DNA"], "Ele recebe substâncias, como proteínas, e as prepara para uso ou para sair da célula.", 3],
+["Por que as células das folhas têm muitos cloroplastos e as das raízes quase nenhum?", ["Porque as folhas recebem luz para a fotossíntese e as raízes ficam no escuro do solo", "Porque as raízes não respiram", "Porque as folhas não precisam de energia", "Porque as raízes não são formadas por células"], "Sem luz não há fotossíntese, então a raiz não precisa de cloroplastos.", 3]
 ],
 sorts:[
 {t:"Célula animal, vegetal ou as duas?",g:["Só vegetal","Só animal","As duas"],i:[["Parede celular",0],["Cloroplasto",0],["Vacúolo grande",0],["Centríolo",1],["Núcleo",2],["Membrana plasmática",2],["Mitocôndria",2],["Ribossomo",2],["Citoplasma",2]]},
@@ -771,19 +777,25 @@ diag:["celula"]},
 
 {id:"corpo",nome:"Corpo humano",ano:"6º ano",
 quiz:[
-["Em que órgão a maior parte dos nutrientes é absorvida?",["Intestino delgado","Estômago","Esôfago","Intestino grosso"],"As vilosidades do intestino delgado aumentam a área de absorção dos nutrientes."],
-["Qual é o caminho correto do alimento?",["Boca, faringe, esôfago, estômago, intestinos","Boca, esôfago, faringe, intestinos, estômago","Boca, estômago, esôfago, intestinos","Faringe, boca, estômago, esôfago"],"A ordem é boca, faringe, esôfago, estômago, intestino delgado e intestino grosso."],
-["Nos alvéolos pulmonares acontece a troca de:",["Oxigênio e gás carbônico","Água e sais minerais","Sangue e linfa","Nitrogênio e hidrogênio"],"O oxigênio passa dos alvéolos para o sangue e o gás carbônico faz o caminho contrário."],
-["Qual músculo ajuda a encher e esvaziar os pulmões?",["Diafragma","Bíceps","Coração","Quadríceps"],"O diafragma desce na inspiração (o ar entra) e sobe na expiração (o ar sai)."],
-["Qual célula transmite impulsos nervosos?",["Neurônio","Hemácia","Plaqueta","Célula muscular"],"O neurônio recebe e transmite impulsos elétricos pelo corpo."],
-["Qual substância produzida pelo fígado ajuda a digerir as gorduras?",["Bile","Saliva","Suco gástrico","Insulina"],"A bile fica guardada na vesícula biliar e é lançada no intestino delgado."],
-["Onde começa a digestão do amido?",["Na boca, pela saliva","No estômago","No intestino grosso","No esôfago"],"A saliva tem uma enzima que começa a quebrar o amido de alimentos como pão e arroz."],
-["Qual é a principal função do intestino grosso?",["Absorver água e formar as fezes","Produzir bile","Trocar gases","Produzir saliva"],"O que não foi absorvido perde água no intestino grosso e forma as fezes."],
-["Os movimentos que empurram o alimento pelo tubo digestório chamam-se:",["Movimentos peristálticos","Movimentos respiratórios","Atos reflexos","Batimentos cardíacos"],"São contrações involuntárias dos músculos do tubo digestório."],
-["Qual é o caminho do ar na respiração?",["Nariz, faringe, laringe, traqueia, brônquios, pulmões","Boca, esôfago, estômago, pulmões","Nariz, traqueia, faringe, laringe, pulmões","Pulmões, brônquios, traqueia, nariz"],"Nos pulmões, os brônquios se dividem até chegar aos alvéolos."],
-["Qual parte do encéfalo controla o equilíbrio e a coordenação dos movimentos?",["Cerebelo","Medula espinal","Nervos","Bulbo raquidiano"],"O cerebelo ajuda a manter o equilíbrio e a coordenar os movimentos."],
-["O que é um ato reflexo?",["Uma resposta rápida e involuntária, como tirar a mão de algo quente","Um pensamento demorado","Um movimento planejado","Uma doença do sistema nervoso"],"O reflexo é coordenado pela medula espinal, antes de a informação chegar ao cérebro."],
-["O sistema nervoso central é formado por:",["Encéfalo e medula espinal","Nervos e gânglios","Coração e vasos","Pulmões e traqueia"],"Os nervos fazem parte do sistema nervoso periférico."]
+["Em que órgão a maior parte dos nutrientes é absorvida?",["Intestino delgado","Estômago","Esôfago","Intestino grosso"],"As vilosidades do intestino delgado aumentam a área de absorção dos nutrientes.",2],
+["Qual é o caminho correto do alimento?",["Boca, faringe, esôfago, estômago, intestinos","Boca, esôfago, faringe, intestinos, estômago","Boca, estômago, esôfago, intestinos","Faringe, boca, estômago, esôfago"],"A ordem é boca, faringe, esôfago, estômago, intestino delgado e intestino grosso.",2],
+["Nos alvéolos pulmonares acontece a troca de:",["Oxigênio e gás carbônico","Água e sais minerais","Sangue e linfa","Nitrogênio e hidrogênio"],"O oxigênio passa dos alvéolos para o sangue e o gás carbônico faz o caminho contrário.",2],
+["Qual músculo ajuda a encher e esvaziar os pulmões?",["Diafragma","Bíceps","Coração","Quadríceps"],"O diafragma desce na inspiração (o ar entra) e sobe na expiração (o ar sai).",2],
+["Qual célula transmite impulsos nervosos?",["Neurônio","Hemácia","Plaqueta","Célula muscular"],"O neurônio recebe e transmite impulsos elétricos pelo corpo.",1],
+["Qual substância produzida pelo fígado ajuda a digerir as gorduras?",["Bile","Saliva","Suco gástrico","Insulina"],"A bile fica guardada na vesícula biliar e é lançada no intestino delgado.",3],
+["Onde começa a digestão do amido?",["Na boca, pela saliva","No estômago","No intestino grosso","No esôfago"],"A saliva tem uma enzima que começa a quebrar o amido de alimentos como pão e arroz.",2],
+["Qual é a principal função do intestino grosso?",["Absorver água e formar as fezes","Produzir bile","Trocar gases","Produzir saliva"],"O que não foi absorvido perde água no intestino grosso e forma as fezes.",2],
+["Os movimentos que empurram o alimento pelo tubo digestório chamam-se:",["Movimentos peristálticos","Movimentos respiratórios","Atos reflexos","Batimentos cardíacos"],"São contrações involuntárias dos músculos do tubo digestório.",3],
+["Qual é o caminho do ar na respiração?",["Nariz, faringe, laringe, traqueia, brônquios, pulmões","Boca, esôfago, estômago, pulmões","Nariz, traqueia, faringe, laringe, pulmões","Pulmões, brônquios, traqueia, nariz"],"Nos pulmões, os brônquios se dividem até chegar aos alvéolos.",3],
+["Qual parte do encéfalo controla o equilíbrio e a coordenação dos movimentos?",["Cerebelo","Medula espinal","Nervos","Bulbo raquidiano"],"O cerebelo ajuda a manter o equilíbrio e a coordenar os movimentos.",3],
+["O que é um ato reflexo?",["Uma resposta rápida e involuntária, como tirar a mão de algo quente","Um pensamento demorado","Um movimento planejado","Uma doença do sistema nervoso"],"O reflexo é coordenado pela medula espinal, antes de a informação chegar ao cérebro.",1],
+["O sistema nervoso central é formado por:",["Encéfalo e medula espinal","Nervos e gânglios","Coração e vasos","Pulmões e traqueia"],"Os nervos fazem parte do sistema nervoso periférico.",2],
+["Qual órgão bombeia o sangue para todo o corpo?", ["Coração", "Pulmão", "Estômago", "Fígado"], "O coração é um músculo que se contrai e empurra o sangue pelos vasos.", 1],
+["Em qual órgão o alimento se mistura com o suco gástrico?", ["Estômago", "Pulmão", "Rim", "Coração"], "O suco gástrico, produzido no estômago, começa a digerir as proteínas.", 1],
+["Os pulmões fazem parte de qual sistema?", ["Respiratório", "Digestório", "Nervoso", "Excretor"], "O sistema respiratório leva o ar até os pulmões, onde acontecem as trocas gasosas.", 1],
+["Qual órgão comanda o corpo e é protegido pelo crânio?", ["Encéfalo", "Coração", "Estômago", "Pulmão"], "O encéfalo, que inclui o cérebro, fica protegido pelos ossos do crânio.", 1],
+["O que acontece com o diafragma na inspiração?", ["Ele se contrai e desce, aumentando o espaço para os pulmões", "Ele relaxa e sobe, empurrando o ar para fora", "Ele não se move", "Ele fecha a traqueia"], "Com o diafragma descendo, a pressão dentro do tórax cai e o ar entra.", 3],
+["Qual é a função das vilosidades do intestino delgado?", ["Aumentar a superfície de absorção dos nutrientes", "Produzir a bile", "Triturar o alimento", "Trocar gases com o sangue"], "As vilosidades são dobrinhas que aumentam muito a área em contato com o alimento digerido.", 3]
 ],
 sorts:[
 {t:"De qual sistema é cada órgão?",g:["Digestório","Respiratório","Nervoso"],i:[["Estômago",0],["Fígado",0],["Esôfago",0],["Intestino",0],["Pulmão",1],["Traqueia",1],["Brônquios",1],["Alvéolos",1],["Cérebro",2],["Medula espinal",2],["Nervos",2],["Cerebelo",2]]},
@@ -795,19 +807,24 @@ diag:["digestorio"]},
 
 {id:"seres",nome:"Seres vivos e reinos",ano:"7º ano",
 quiz:[
-["Seres sem núcleo organizado, como as bactérias, são chamados de:",["Procariontes","Eucariontes","Pluricelulares","Autótrofos"],"Procariontes têm o DNA solto no citoplasma, sem núcleo envolvido por membrana."],
-["Cogumelos e leveduras pertencem ao reino:",["Fungi","Plantae","Monera","Protista"],"Fungos são heterótrofos e absorvem nutrientes do ambiente; não fazem fotossíntese."],
-["Por que os vírus não são classificados em nenhum reino?",["Não têm célula e só se reproduzem dentro de outras células","São grandes demais","Fazem fotossíntese","Vivem só na água"],"Sem célula própria, o vírus precisa invadir células vivas para se multiplicar."],
-["Seres que produzem o próprio alimento, como as plantas, são:",["Autótrofos","Heterótrofos","Decompositores","Parasitas"],"Os autótrofos produzem o próprio alimento pela fotossíntese."],
-["Qual é a unidade básica da classificação dos seres vivos?",["Espécie","Reino","Filo","Família"],"Espécie: seres semelhantes que se reproduzem e geram descendentes férteis."],
-["Quem criou o sistema de nome científico com duas palavras?",["Lineu","Darwin","Pasteur","Hooke"],"Carl Lineu propôs a nomenclatura binomial no século XVIII."],
-["Qual é a forma correta de escrever o nome científico do ser humano?",["Homo sapiens","homo Sapiens","HOMO SAPIENS","Sapiens homo"],"O gênero começa com maiúscula, a espécie com minúscula, e o nome vem destacado (itálico ou sublinhado)."],
-["A ameba e o paramécio pertencem ao reino:",["Protista","Monera","Fungi","Animalia"],"São seres unicelulares eucariontes, chamados de protozoários."],
-["Esponjas-do-mar pertencem ao reino:",["Animalia","Plantae","Fungi","Protista"],"Parecem plantas, mas são animais muito simples que filtram a água."],
-["Por que as bactérias são importantes?",["Algumas decompõem a matéria e outras são usadas em alimentos como o iogurte","Todas causam doenças","São do reino Fungi","Não têm material genético"],"A maioria das bactérias não causa doenças; muitas são úteis."],
-["Animais com coluna vertebral são chamados de:",["Vertebrados","Invertebrados","Procariontes","Autótrofos"],"Peixes, anfíbios, répteis, aves e mamíferos são vertebrados."],
-["Qual destes animais é invertebrado?",["Minhoca","Sapo","Tubarão","Pombo"],"A minhoca não tem coluna vertebral; é um anelídeo."],
-["Fungos e bactérias que transformam restos de seres vivos são:",["Decompositores","Produtores","Consumidores","Vetores"],"Decompositores devolvem nutrientes ao solo e fecham o ciclo da matéria."]
+["Seres sem núcleo organizado, como as bactérias, são chamados de:",["Procariontes","Eucariontes","Pluricelulares","Autótrofos"],"Procariontes têm o DNA solto no citoplasma, sem núcleo envolvido por membrana.",2],
+["Cogumelos e leveduras pertencem ao reino:",["Fungi","Plantae","Monera","Protista"],"Fungos são heterótrofos e absorvem nutrientes do ambiente; não fazem fotossíntese.",1],
+["Por que os vírus não são classificados em nenhum reino?",["Não têm célula e só se reproduzem dentro de outras células","São grandes demais","Fazem fotossíntese","Vivem só na água"],"Sem célula própria, o vírus precisa invadir células vivas para se multiplicar.",3],
+["Seres que produzem o próprio alimento, como as plantas, são:",["Autótrofos","Heterótrofos","Decompositores","Parasitas"],"Os autótrofos produzem o próprio alimento pela fotossíntese.",2],
+["Qual é a unidade básica da classificação dos seres vivos?",["Espécie","Reino","Filo","Família"],"Espécie: seres semelhantes que se reproduzem e geram descendentes férteis.",3],
+["Quem criou o sistema de nome científico com duas palavras?",["Lineu","Darwin","Pasteur","Hooke"],"Carl Lineu propôs a nomenclatura binomial no século XVIII.",3],
+["Qual é a forma correta de escrever o nome científico do ser humano?",["Homo sapiens","homo Sapiens","HOMO SAPIENS","Sapiens homo"],"O gênero começa com maiúscula, a espécie com minúscula, e o nome vem destacado (itálico ou sublinhado).",3],
+["A ameba e o paramécio pertencem ao reino:",["Protista","Monera","Fungi","Animalia"],"São seres unicelulares eucariontes, chamados de protozoários.",2],
+["Esponjas-do-mar pertencem ao reino:",["Animalia","Plantae","Fungi","Protista"],"Parecem plantas, mas são animais muito simples que filtram a água.",3],
+["Por que as bactérias são importantes?",["Algumas decompõem a matéria e outras são usadas em alimentos como o iogurte","Todas causam doenças","São do reino Fungi","Não têm material genético"],"A maioria das bactérias não causa doenças; muitas são úteis.",2],
+["Animais com coluna vertebral são chamados de:",["Vertebrados","Invertebrados","Procariontes","Autótrofos"],"Peixes, anfíbios, répteis, aves e mamíferos são vertebrados.",1],
+["Qual destes animais é invertebrado?",["Minhoca","Sapo","Tubarão","Pombo"],"A minhoca não tem coluna vertebral; é um anelídeo.",1],
+["Fungos e bactérias que transformam restos de seres vivos são:",["Decompositores","Produtores","Consumidores","Vetores"],"Decompositores devolvem nutrientes ao solo e fecham o ciclo da matéria.",2],
+["Plantas como a mangueira e o capim pertencem ao reino:", ["Plantae", "Animalia", "Fungi", "Monera"], "As plantas são pluricelulares e fazem fotossíntese.", 1],
+["As bactérias pertencem ao reino:", ["Monera", "Fungi", "Plantae", "Animalia"], "O reino Monera reúne seres unicelulares e procariontes, como as bactérias.", 1],
+["Qual destes animais é um vertebrado?", ["Cachorro", "Minhoca", "Caracol", "Formiga"], "O cachorro tem coluna vertebral; os outros são invertebrados.", 1],
+["Seres que não produzem o próprio alimento e precisam comer outros seres são:", ["Heterótrofos", "Autótrofos", "Produtores", "Procariontes"], "Animais e fungos são heterótrofos.", 2],
+["Qual é a ordem dos grupos de classificação, do maior para o menor?", ["Reino, filo, classe, ordem, família, gênero, espécie", "Espécie, gênero, família, ordem, classe, filo, reino", "Reino, classe, filo, família, ordem, espécie, gênero", "Filo, reino, classe, ordem, gênero, família, espécie"], "Do reino até a espécie, os grupos ficam cada vez menores e com seres mais parecidos.", 3]
 ],
 sorts:[
 {t:"Monera, Protista ou Fungi?",g:["Monera","Protista","Fungi"],i:[["Bactéria da tuberculose",0],["Lactobacilo do iogurte",0],["Cianobactéria",0],["Ameba",1],["Paramécio",1],["Plasmódio da malária",1],["Cogumelo",2],["Levedura do pão",2],["Bolor do pão",2]]},
@@ -820,20 +837,24 @@ diag:[]},
 
 {id:"saude",nome:"Saúde e doenças",ano:"7º ano",
 quiz:[
-["Na dengue, o mosquito Aedes aegypti é o:",["Vetor","Agente etiológico","Hospedeiro definitivo","Antibiótico"],"O vetor transmite o agente; na dengue, o causador é um vírus levado pelo mosquito."],
-["O agente etiológico de uma doença é:",["O ser que causa a doença","O inseto que transmite","O remédio usado","O sintoma principal"],"Exemplo: o vírus da dengue é o agente etiológico; o mosquito é o vetor."],
-["A vacina age no organismo:",["Estimulando o corpo a produzir defesas","Entregando anticorpos prontos","Matando o vetor","Substituindo o sangue"],"A vacina tem o agente enfraquecido, inativado ou partes dele, e o corpo cria memória imunológica."],
-["O soro é usado principalmente quando:",["É preciso defesa imediata, como em picada de cobra","Queremos prevenir doenças por anos","A pessoa está saudável","Há falta de vitaminas"],"O soro já traz anticorpos prontos: age rápido, mas a proteção dura pouco."],
-["Quando uma doença se espalha por vários continentes ao mesmo tempo, temos uma:",["Pandemia","Endemia","Epidemia local","Profilaxia"],"Pandemia: espalhada pelo mundo. Epidemia: aumento de casos numa região."],
-["Medidas para prevenir doenças são chamadas de:",["Profilaxia","Epidemia","Diagnóstico","Sintoma"],"Lavar as mãos, vacinar e tratar a água são exemplos de profilaxia."],
-["Uma doença que aparece com frequência constante numa região é uma:",["Endemia","Pandemia","Epidemia","Vacina"],"A malária, por exemplo, é endêmica na região amazônica."],
-["Os antibióticos combatem:",["Bactérias","Vírus","Mosquitos","Alergias"],"Antibióticos não funcionam contra vírus, e o uso errado cria bactérias resistentes."],
-["Qual é uma boa forma de evitar a dengue?",["Eliminar água parada","Tomar antibiótico","Comer mais açúcar","Evitar o sol"],"O mosquito põe ovos em água parada; sem criadouros, há menos mosquitos."],
-["Indicadores de saúde, como a mortalidade infantil, servem para:",["Avaliar as condições de saúde de uma população","Medir a temperatura do corpo","Contar mosquitos","Produzir vacinas"],"Eles ajudam governos a planejar ações de saúde."],
-["O inseto barbeiro transmite qual doença?",["Doença de Chagas","Dengue","Gripe","Tuberculose"],"O agente da doença de Chagas é o protozoário Trypanosoma cruzi."],
-["Qual cientista desenvolveu a primeira vacina, contra a varíola?",["Edward Jenner","Louis Pasteur","Oswaldo Cruz","Carl Lineu"],"Em 1796, Jenner usou material da varíola bovina para proteger contra a varíola humana."],
-["O saneamento básico (água tratada e esgoto) ajuda a:",["Prevenir muitas doenças","Aumentar a poluição","Espalhar vírus","Substituir as vacinas"],"Água e esgoto tratados evitam doenças como diarreias, hepatite A e verminoses."],
-["Qual é a função dos glóbulos brancos (leucócitos)?",["Defender o corpo contra invasores","Transportar oxigênio","Coagular o sangue","Digerir alimentos"],"Os leucócitos fazem parte do sistema imunológico."]
+["Na dengue, o mosquito Aedes aegypti é o:",["Vetor","Agente etiológico","Hospedeiro definitivo","Antibiótico"],"O vetor transmite o agente; na dengue, o causador é um vírus levado pelo mosquito.",2],
+["O agente etiológico de uma doença é:",["O ser que causa a doença","O inseto que transmite","O remédio usado","O sintoma principal"],"Exemplo: o vírus da dengue é o agente etiológico; o mosquito é o vetor.",3],
+["A vacina age no organismo:",["Estimulando o corpo a produzir defesas","Entregando anticorpos prontos","Matando o vetor","Substituindo o sangue"],"A vacina tem o agente enfraquecido, inativado ou partes dele, e o corpo cria memória imunológica.",2],
+["O soro é usado principalmente quando:",["É preciso defesa imediata, como em picada de cobra","Queremos prevenir doenças por anos","A pessoa está saudável","Há falta de vitaminas"],"O soro já traz anticorpos prontos: age rápido, mas a proteção dura pouco.",3],
+["Quando uma doença se espalha por vários continentes ao mesmo tempo, temos uma:",["Pandemia","Endemia","Epidemia local","Profilaxia"],"Pandemia: espalhada pelo mundo. Epidemia: aumento de casos numa região.",2],
+["Medidas para prevenir doenças são chamadas de:",["Profilaxia","Epidemia","Diagnóstico","Sintoma"],"Lavar as mãos, vacinar e tratar a água são exemplos de profilaxia.",3],
+["Uma doença que aparece com frequência constante numa região é uma:",["Endemia","Pandemia","Epidemia","Vacina"],"A malária, por exemplo, é endêmica na região amazônica.",3],
+["Os antibióticos combatem:",["Bactérias","Vírus","Mosquitos","Alergias"],"Antibióticos não funcionam contra vírus, e o uso errado cria bactérias resistentes.",2],
+["Qual é uma boa forma de evitar a dengue?",["Eliminar água parada","Tomar antibiótico","Comer mais açúcar","Evitar o sol"],"O mosquito põe ovos em água parada; sem criadouros, há menos mosquitos.",1],
+["Indicadores de saúde, como a mortalidade infantil, servem para:",["Avaliar as condições de saúde de uma população","Medir a temperatura do corpo","Contar mosquitos","Produzir vacinas"],"Eles ajudam governos a planejar ações de saúde.",3],
+["O inseto barbeiro transmite qual doença?",["Doença de Chagas","Dengue","Gripe","Tuberculose"],"O agente da doença de Chagas é o protozoário Trypanosoma cruzi.",2],
+["Qual cientista desenvolveu a primeira vacina, contra a varíola?",["Edward Jenner","Louis Pasteur","Oswaldo Cruz","Carl Lineu"],"Em 1796, Jenner usou material da varíola bovina para proteger contra a varíola humana.",3],
+["O saneamento básico (água tratada e esgoto) ajuda a:",["Prevenir muitas doenças","Aumentar a poluição","Espalhar vírus","Substituir as vacinas"],"Água e esgoto tratados evitam doenças como diarreias, hepatite A e verminoses.",1],
+["Qual é a função dos glóbulos brancos (leucócitos)?",["Defender o corpo contra invasores","Transportar oxigênio","Coagular o sangue","Digerir alimentos"],"Os leucócitos fazem parte do sistema imunológico.",1],
+["Lavar as mãos antes de comer ajuda a:", ["Evitar doenças causadas por microrganismos", "Deixar a comida mais gostosa", "Fazer a digestão mais rápida", "Aumentar a fome"], "A água e o sabão removem micróbios que poderiam entrar pela boca.", 1],
+["O mosquito Aedes aegypti transmite qual destas doenças?", ["Dengue", "Gripe", "Catapora", "Tuberculose"], "O Aedes aegypti também transmite zika e chikungunya.", 1],
+["Onde devemos colocar o lixo para evitar ratos e baratas?", ["Em lixeiras fechadas, para a coleta", "Em terrenos baldios", "Nos rios", "Na rua"], "Lixo exposto atrai animais que podem transmitir doenças.", 1],
+["Uma doença que surge de repente e atinge muitas pessoas numa região é uma:", ["Epidemia", "Endemia", "Profilaxia", "Vacina"], "Na epidemia, o número de casos cresce muito acima do esperado.", 2]
 ],
 sorts:[
 {t:"Vacina ou soro?",g:["Vacina","Soro"],i:[["Previne doenças",0],["Estimula o corpo a produzir anticorpos",0],["Proteção que dura anos",0],["Aplicada em campanhas de saúde",0],["Traz anticorpos prontos",1],["Usado após picada de cobra",1],["Ação imediata",1],["Proteção que dura pouco",1]]},
@@ -845,19 +866,24 @@ diag:[]},
 
 {id:"materia",nome:"Misturas e transformações",ano:"6º ano",
 quiz:[
-["Qual destas é uma transformação química?",["Ferro enferrujando","Gelo derretendo","Papel sendo rasgado","Açúcar dissolvendo na água"],"Na ferrugem o ferro reage com oxigênio e água e forma uma nova substância."],
-["Qual é um sinal de que ocorreu uma transformação química?",["Formação de nova substância, com mudança de cor, cheiro ou liberação de gás","Mudança de forma","Mudança de tamanho","Mudança de lugar"],"Nas transformações físicas a substância continua a mesma."],
-["Água com sal bem misturado forma uma mistura:",["Homogênea","Heterogênea","Pura","Química"],"Tem uma só fase: não dá para ver o sal separado da água."],
-["Água e óleo formam uma mistura:",["Heterogênea","Homogênea","Pura","Gasosa"],"Dá para ver duas fases: o óleo fica por cima da água."],
-["Ao passar o café no coador, separamos o pó do líquido por:",["Filtração","Destilação","Imantação","Evaporação"],"O filtro retém o sólido e deixa o líquido passar."],
-["Nas salinas, o sal é obtido da água do mar por:",["Evaporação","Filtração","Catação","Imantação"],"O sol e o vento evaporam a água e o sal fica no fundo."],
-["Separar limalha de ferro da areia com um ímã é:",["Imantação (separação magnética)","Decantação","Destilação","Peneiração"],"O ímã atrai o ferro e não atrai a areia."],
-["Escolher com a mão os grãos ruins do feijão é:",["Catação","Filtração","Destilação","Evaporação"],"A catação separa sólidos maiores, um por um."],
-["Para separar água e óleo, deixamos a mistura em repouso e usamos:",["Decantação, com funil de separação","Peneiração","Catação","Imantação"],"O líquido mais denso fica embaixo e é retirado primeiro pela torneira do funil."],
-["A destilação simples serve para:",["Separar um sólido dissolvido de um líquido, recuperando o líquido","Separar areia e pedras","Separar ferro e areia","Separar feijão e pedras"],"O líquido evapora, é resfriado no condensador e é recolhido em outro recipiente."],
-["O gelo derretendo é uma transformação:",["Física","Química","Nuclear","Biológica"],"A água só muda de estado: continua sendo água."],
-["Na queima do papel ocorre uma transformação:",["Química","Física","Reversível","Magnética"],"Formam-se cinzas, fumaça e gases: novas substâncias."],
-["Peneirar a areia para tirar pedrinhas é um exemplo de:",["Peneiração","Destilação","Decantação","Imantação"],"A peneira separa sólidos de tamanhos diferentes."]
+["Qual destas é uma transformação química?",["Ferro enferrujando","Gelo derretendo","Papel sendo rasgado","Açúcar dissolvendo na água"],"Na ferrugem o ferro reage com oxigênio e água e forma uma nova substância.",2],
+["Qual é um sinal de que ocorreu uma transformação química?",["Formação de nova substância, com mudança de cor, cheiro ou liberação de gás","Mudança de forma","Mudança de tamanho","Mudança de lugar"],"Nas transformações físicas a substância continua a mesma.",3],
+["Água com sal bem misturado forma uma mistura:",["Homogênea","Heterogênea","Pura","Química"],"Tem uma só fase: não dá para ver o sal separado da água.",2],
+["Água e óleo formam uma mistura:",["Heterogênea","Homogênea","Pura","Gasosa"],"Dá para ver duas fases: o óleo fica por cima da água.",1],
+["Ao passar o café no coador, separamos o pó do líquido por:",["Filtração","Destilação","Imantação","Evaporação"],"O filtro retém o sólido e deixa o líquido passar.",1],
+["Nas salinas, o sal é obtido da água do mar por:",["Evaporação","Filtração","Catação","Imantação"],"O sol e o vento evaporam a água e o sal fica no fundo.",2],
+["Separar limalha de ferro da areia com um ímã é:",["Imantação (separação magnética)","Decantação","Destilação","Peneiração"],"O ímã atrai o ferro e não atrai a areia.",2],
+["Escolher com a mão os grãos ruins do feijão é:",["Catação","Filtração","Destilação","Evaporação"],"A catação separa sólidos maiores, um por um.",1],
+["Para separar água e óleo, deixamos a mistura em repouso e usamos:",["Decantação, com funil de separação","Peneiração","Catação","Imantação"],"O líquido mais denso fica embaixo e é retirado primeiro pela torneira do funil.",3],
+["A destilação simples serve para:",["Separar um sólido dissolvido de um líquido, recuperando o líquido","Separar areia e pedras","Separar ferro e areia","Separar feijão e pedras"],"O líquido evapora, é resfriado no condensador e é recolhido em outro recipiente.",3],
+["O gelo derretendo é uma transformação:",["Física","Química","Nuclear","Biológica"],"A água só muda de estado: continua sendo água.",1],
+["Na queima do papel ocorre uma transformação:",["Química","Física","Reversível","Magnética"],"Formam-se cinzas, fumaça e gases: novas substâncias.",1],
+["Peneirar a areia para tirar pedrinhas é um exemplo de:",["Peneiração","Destilação","Decantação","Imantação"],"A peneira separa sólidos de tamanhos diferentes.",1],
+["Ferver a água e transformá-la em vapor é a mudança de estado chamada:", ["Vaporização", "Fusão", "Solidificação", "Condensação"], "Na vaporização a água passa do estado líquido para o gasoso.", 2],
+["Quantas fases tem uma mistura de água, óleo e areia?", ["Três", "Uma", "Duas", "Quatro"], "A água, o óleo e a areia ficam separados e dá para ver cada um.", 2],
+["Como separar uma mistura de água, areia e sal?", ["Filtrar para tirar a areia e depois evaporar a água para obter o sal", "Usar um ímã", "Fazer só a catação", "Peneirar a mistura uma vez"], "A filtração retém a areia; o sal dissolvido só aparece quando a água evapora.", 3],
+["Uma substância pura se diferencia de uma mistura porque:", ["Tem propriedades constantes, como ponto de fusão e de ebulição fixos", "É sempre líquida", "Sempre tem cor", "Não pode mudar de estado físico"], "Nas misturas, a temperatura muda durante a fusão ou a ebulição.", 3],
+["Na fermentação do pão, a massa cresce por causa do:", ["Gás carbônico produzido pelas leveduras", "Vapor que entra pelo forno", "Sal que se dissolve", "Açúcar que derrete"], "As leveduras consomem açúcar e liberam gás carbônico, que forma bolhas na massa.", 3]
 ],
 sorts:[
 {t:"Transformação física ou química?",g:["Física","Química"],i:[["Gelo derretendo",0,"Só muda o estado físico: a água continua sendo água."],["Vidro quebrando",0,"Os pedaços continuam sendo vidro: mudou só a forma."],["Água fervendo",0,"Passa de líquido para vapor, mas continua sendo água."],["Rasgar papel",0,"O papel só muda de tamanho e forma."],["Açúcar dissolvendo na água",0,"O açúcar se espalha na água, mas continua sendo açúcar."],["Amassar uma lata",0,"Muda a forma, mas o metal continua o mesmo."],["Manteiga derretendo",0,"Passa de sólida para líquida e endurece de novo na geladeira."],["Água congelando",0,"Muda de líquido para sólido, mas continua sendo água."],["Papel queimando",1,"A combustão forma cinzas, fumaça e gases: novas substâncias."],["Ferro enferrujando",1,"O ferro reage com oxigênio e água e forma a ferrugem."],["Bolo assando",1,"O calor provoca reações nos ingredientes e surge uma substância nova."],["Leite azedando",1,"Microrganismos transformam o açúcar do leite em ácido."],["Fruta apodrecendo",1,"Fungos e bactérias decompõem a fruta e formam novas substâncias."],["Comprimido efervescente na água",1,"A reação libera gás carbônico: as bolhas mostram a nova substância."],["Ovo cozinhando",1,"As proteínas do ovo mudam e não voltam a ser como antes."],["Fogos de artifício",1,"A queima da pólvora libera luz, calor e gases novos."]]},
@@ -869,19 +895,24 @@ diag:[]},
 
 {id:"ecologia",nome:"Ecologia e biomas",ano:"7º ano",
 quiz:[
-["Qual destes é um fator abiótico?",["Luz do sol","Capim","Onça","Fungo"],"Fatores abióticos são os componentes sem vida: luz, água, temperatura, sais minerais."],
-["Qual bioma ocupa a maior parte do território brasileiro?",["Amazônia","Pampa","Caatinga","Pantanal"],"A Amazônia cobre quase metade do Brasil."],
-["Qual bioma tem clima semiárido e plantas adaptadas à seca, como o mandacaru?",["Caatinga","Amazônia","Mata Atlântica","Pampa"],"Na Caatinga muitas plantas perdem as folhas na seca e guardam água."],
-["Qual bioma é uma das maiores planícies alagáveis do mundo?",["Pantanal","Cerrado","Pampa","Caatinga"],"No Pantanal há épocas de cheia e de seca a cada ano."],
-["Qual bioma foi o mais desmatado e fica onde vive a maior parte da população brasileira?",["Mata Atlântica","Amazônia","Pantanal","Pampa"],"Restam poucos fragmentos da Mata Atlântica original."],
-["Qual bioma tem árvores de troncos tortos e casca grossa e cobre grande parte de Minas Gerais?",["Cerrado","Pampa","Pantanal","Amazônia"],"O Cerrado tem raízes profundas e é chamado de berço das águas."],
-["O Pampa, com campos e gramíneas, fica principalmente no estado do:",["Rio Grande do Sul","Bahia","Amazonas","Mato Grosso do Sul"],"É o único bioma brasileiro presente em só um estado."],
-["Numa cadeia alimentar, as plantas são:",["Produtoras","Consumidoras primárias","Decompositoras","Consumidoras terciárias"],"Elas produzem matéria orgânica pela fotossíntese."],
-["Na cadeia capim → gafanhoto → sapo → cobra, o sapo é:",["Consumidor secundário","Produtor","Consumidor primário","Decompositor"],"O sapo come o gafanhoto, que é o consumidor primário."],
-["Um conjunto de seres da mesma espécie numa área é uma:",["População","Comunidade","Biosfera","Cadeia alimentar"],"Comunidade é o conjunto de populações de espécies diferentes."],
-["Um ecossistema é formado por:",["Seres vivos e fatores físicos do ambiente interagindo","Só os animais","Só a água e o solo","Só as plantas"],"Fatores bióticos e abióticos juntos formam o ecossistema."],
-["Fungos e bactérias que transformam restos de seres vivos são:",["Decompositores","Produtores","Consumidores primários","Vetores"],"Eles devolvem os nutrientes ao solo."],
-["O que é um fator biótico?",["Um ser vivo do ambiente","A temperatura","A luz","O vento"],"Plantas, animais, fungos e bactérias são fatores bióticos."]
+["Qual destes é um fator abiótico?",["Luz do sol","Capim","Onça","Fungo"],"Fatores abióticos são os componentes sem vida: luz, água, temperatura, sais minerais.",2],
+["Qual bioma ocupa a maior parte do território brasileiro?",["Amazônia","Pampa","Caatinga","Pantanal"],"A Amazônia cobre quase metade do Brasil.",1],
+["Qual bioma tem clima semiárido e plantas adaptadas à seca, como o mandacaru?",["Caatinga","Amazônia","Mata Atlântica","Pampa"],"Na Caatinga muitas plantas perdem as folhas na seca e guardam água.",1],
+["Qual bioma é uma das maiores planícies alagáveis do mundo?",["Pantanal","Cerrado","Pampa","Caatinga"],"No Pantanal há épocas de cheia e de seca a cada ano.",1],
+["Qual bioma foi o mais desmatado e fica onde vive a maior parte da população brasileira?",["Mata Atlântica","Amazônia","Pantanal","Pampa"],"Restam poucos fragmentos da Mata Atlântica original.",2],
+["Qual bioma tem árvores de troncos tortos e casca grossa e cobre grande parte de Minas Gerais?",["Cerrado","Pampa","Pantanal","Amazônia"],"O Cerrado tem raízes profundas e é chamado de berço das águas.",2],
+["O Pampa, com campos e gramíneas, fica principalmente no estado do:",["Rio Grande do Sul","Bahia","Amazonas","Mato Grosso do Sul"],"É o único bioma brasileiro presente em só um estado.",2],
+["Numa cadeia alimentar, as plantas são:",["Produtoras","Consumidoras primárias","Decompositoras","Consumidoras terciárias"],"Elas produzem matéria orgânica pela fotossíntese.",1],
+["Na cadeia capim → gafanhoto → sapo → cobra, o sapo é:",["Consumidor secundário","Produtor","Consumidor primário","Decompositor"],"O sapo come o gafanhoto, que é o consumidor primário.",3],
+["Um conjunto de seres da mesma espécie numa área é uma:",["População","Comunidade","Biosfera","Cadeia alimentar"],"Comunidade é o conjunto de populações de espécies diferentes.",3],
+["Um ecossistema é formado por:",["Seres vivos e fatores físicos do ambiente interagindo","Só os animais","Só a água e o solo","Só as plantas"],"Fatores bióticos e abióticos juntos formam o ecossistema.",3],
+["Fungos e bactérias que transformam restos de seres vivos são:",["Decompositores","Produtores","Consumidores primários","Vetores"],"Eles devolvem os nutrientes ao solo.",2],
+["O que é um fator biótico?",["Um ser vivo do ambiente","A temperatura","A luz","O vento"],"Plantas, animais, fungos e bactérias são fatores bióticos.",2],
+["Qual animal é típico do Pantanal?", ["Tuiuiú", "Pinguim", "Camelo", "Urso-polar"], "O tuiuiú é a ave símbolo do Pantanal.", 1],
+["Animais que comem só plantas são chamados de:", ["Herbívoros", "Carnívoros", "Decompositores", "Produtores"], "Boi, capivara e gafanhoto são exemplos de herbívoros.", 1],
+["O conjunto de todas as populações que vivem numa mesma área é uma:", ["Comunidade", "Espécie", "Biosfera", "População"], "A comunidade reúne populações de espécies diferentes que convivem.", 3],
+["Por que a energia diminui a cada nível da cadeia alimentar?", ["Porque cada ser usa parte da energia para viver e perde parte como calor", "Porque os consumidores fazem fotossíntese", "Porque os decompositores ficam com toda a energia", "Porque o sol para de brilhar"], "Por isso as cadeias alimentares costumam ter poucos níveis.", 3],
+["Uma teia alimentar é:", ["O conjunto de várias cadeias alimentares ligadas num ecossistema", "Uma cadeia com um só ser vivo", "A casa de uma aranha", "Um grupo de seres da mesma espécie"], "Na teia, um mesmo ser pode comer e ser comido por vários outros.", 3]
 ],
 sorts:[
 {t:"Fator biótico ou abiótico?",g:["Biótico","Abiótico"],i:[["Onça",0],["Capim",0],["Fungo",0],["Bactéria",0],["Água",1],["Luz solar",1],["Temperatura",1],["Sais minerais",1],["Umidade do ar",1]]},
@@ -952,7 +983,12 @@ let themeId="todos";
 function TH(){return THEMES.find(t=>t.id===themeId)||THEMES[THEMES.length-1]}
 function gameOk(g,t){t=t||TH();if(g.id==="diagrama")return t.diag.length>0;if(g.id==="agrupar"||g.id==="caixa")return t.sorts.length>0;if(g.id==="toupeira")return moleRoundsOf(t).length>0;if(g.id==="caca"||g.id==="forca"||g.id==="memoria")return t.words.length>=4;if(g.id==="cruzada")return t.words.length>=5;if(g.id==="ordene")return (t.seqs||[]).length>0;if(g.id==="balao")return moleRoundsOf(t).length>0;if(g.id==="bingo")return t.quiz.length>=9;return t.quiz.length>=4}
 function gameWhy(g){return g.id==="diagrama"?"Disponível nos temas Célula, Corpo humano e Todos":"Este tema não tem conteúdo para este jogo"}
-function quizFor(n){const a=shuffle(TH().quiz);while(a.length<n)a.push(...shuffle(TH().quiz));return a.slice(0,n)}
+const nivelOf=q=>[1,2,3].includes(q[3])?q[3]:2;
+const NIVEIS=["Misturado","Fácil","Médio","Difícil"];
+function quizFor(n,lvl){const all=TH().quiz;if(!lvl)return fill(shuffle(all),all,n);const pool=all.filter(q=>nivelOf(q)===lvl);const rest=shuffle(all.filter(q=>nivelOf(q)!==lvl)).sort((x,y)=>Math.abs(nivelOf(x)-lvl)-Math.abs(nivelOf(y)-lvl));const a=shuffle(pool);if(a.length<n)a.push(...rest.slice(0,n-a.length));return fill(a,all,n)}
+function fill(a,all,n){while(a.length<n)a.push(...shuffle(all));return a.slice(0,n)}
+function nivelCount(l){return l?TH().quiz.filter(q=>nivelOf(q)===l).length:TH().quiz.length}
+const nivelSel=()=>{const v=+load("arenabio.nivel",0)||0;return `<label>Nível das perguntas<select id="tL">${NIVEIS.map((n,k)=>`<option value="${k}"${k===v?" selected":""}>${n}${k?` (${nivelCount(k)} perguntas)`:""}</option>`).join("")}</select></label>`};
 function moleRounds(){return moleRoundsOf(TH(),true)}
 function moleRoundsOf(T,full){
  const c=[];for(const S of T.sorts)S.g.forEach((g,k)=>{const sim=S.i.filter(x=>x[1]===k).map(x=>x[0]),nao=S.i.filter(x=>x[1]!==k).map(x=>x[0]);if(sim.length>=3&&nao.length>=3)c.push({ctx:S.t,alvo:"Acerte só: "+g,sim,nao})});
@@ -1137,7 +1173,7 @@ const txt=(x,n)=>typeof x==="string"?x.replace(/\s+/g," ").trim().slice(0,n||160
 function cleanTheme(o){
  if(!o||typeof o!=="object")throw new Error("formato");
  const id=/^c-[a-z0-9]{3,20}$/.test(o.id)?o.id:"c-"+Date.now().toString(36);
- const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240)]:null}).filter(Boolean).slice(0,30);
+ const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240),...([1,2,3].includes(+q[3])?[+q[3]]:[])]:null}).filter(Boolean).slice(0,30);
  const sorts=(Array.isArray(o.sorts)?o.sorts:[]).map(S=>{if(!S||!Array.isArray(S.g)||!Array.isArray(S.i))return null;const g=S.g.map(x=>txt(x,40)).filter(Boolean).slice(0,3);const i=S.i.map(x=>Array.isArray(x)?[txt(x[0],60),+x[1],txt(x[2],200)]:null).filter(x=>x&&x[0]&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<g.length).slice(0,14);return g.length>=2&&i.length>=4&&g.every((_,k)=>i.some(x=>x[1]===k))?{t:txt(S.t,80)||"Classifique",g,i}:null}).filter(Boolean).slice(0,5);
  const seen=new Set();const words=(Array.isArray(o.words)?o.words:[]).map(w=>Array.isArray(w)?[norm(w[0]).replace(/[0-9]/g,""),txt(w[1],160)]:null).filter(w=>w&&w[0].length>=3&&w[0].length<=11&&!seen.has(w[0])&&seen.add(w[0])).slice(0,12);
  const seqs=(Array.isArray(o.seqs)?o.seqs:[]).map(q=>q&&Array.isArray(q.s)?{t:txt(q.t,100)||"Coloque em ordem",s:q.s.map(x=>txt(x,90)).filter(Boolean).slice(0,8)}:null).filter(q=>q&&q.s.length>=3&&new Set(q.s).size===q.s.length).slice(0,5);
@@ -1146,7 +1182,7 @@ function cleanTheme(o){
 function fromAI(o,tema,ano){
  const S=x=>typeof x==="string"?x:"";
  return cleanTheme({nome:S(o&&o.nome)||tema,ano,
-  quiz:(o&&Array.isArray(o.quiz)?o.quiz:[]).map(q=>[S(q&&q.p),[S(q&&q.certa),...((q&&Array.isArray(q.erradas))?q.erradas:[]).map(S).slice(0,3)],S(q&&q.exp)]),
+  quiz:(o&&Array.isArray(o.quiz)?o.quiz:[]).map(q=>[S(q&&q.p),[S(q&&q.certa),...((q&&Array.isArray(q.erradas))?q.erradas:[]).map(S).slice(0,3)],S(q&&q.exp),Number(q&&q.nivel)||2]),
   sorts:(o&&Array.isArray(o.grupos)?o.grupos:[]).map(s=>({t:S(s&&s.titulo),g:(s&&Array.isArray(s.grupos)?s.grupos:[]).map(S),i:(s&&Array.isArray(s.itens)?s.itens:[]).map(x=>[S(x&&x.t),Number(x&&x.g),S(x&&x.exp)])})),
   words:(o&&Array.isArray(o.palavras)?o.palavras:[]).map(w=>[S(w&&w.p),S(w&&w.d)]),
   seqs:(o&&Array.isArray(o.sequencias)?o.sequencias:[]).map(q=>({t:S(q&&q.titulo),s:(q&&Array.isArray(q.etapas)?q.etapas:[]).map(S)}))})}
@@ -1838,15 +1874,15 @@ function times(){
  const DN=["Time Azul","Time Laranja","Time Verde","Time Roxo","Time Vermelho","Time Amarelo"],TC=["#2266c4","#ff7a1a","#21915a","#8e44d6","#d62839","#c9a400"];
  let names=load("arenabio.teams",DN.slice(0,2));if(!Array.isArray(names)||names.length<2)names=DN.slice(0,2);let nT=Math.min(6,Math.max(2,+load("arenabio.nteams",names.length)||2));
  stage(`<div class="intro"><p class="q">Batalha de times</p><p>Divida a turma em times (de 2 a 6). As perguntas passam de time em time. Se um time errar, a pergunta é repassada ao próximo, valendo metade dos pontos. Ideal para o projetor!</p>
- <div class="tsel" style="max-width:620px;margin:12px auto"><label>Quantos times?<select id="tQ">${[2,3,4,5,6].map(n=>`<option value="${n}"${n===nT?" selected":""}>${n} times</option>`).join("")}</select></label><label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>12</option><option>14</option><option>18</option><option>20</option><option>24</option><option>30</option></select></label></div>
+ <div class="tsel" style="max-width:620px;margin:12px auto"><label>Quantos times?<select id="tQ">${[2,3,4,5,6].map(n=>`<option value="${n}"${n===nT?" selected":""}>${n} times</option>`).join("")}</select></label>${nivelSel()}<label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>12</option><option>14</option><option>18</option><option>20</option><option>24</option><option>30</option></select></label></div>
  <div class="tsel tnames" id="tNames" style="max-width:620px;margin:0 auto 14px"></div><button id="go">Começar a batalha</button></div>`);
  const drawNames=()=>{const cur=[...document.querySelectorAll("#tNames input")].map(x=>x.value);$("#tNames").innerHTML=Array.from({length:nT},(_,k)=>`<label style="--c:${TC[k]}"><span><i class="tdot" style="background:${TC[k]}"></i>Time ${k+1}</span><input data-k="${k}" maxlength="20" value="${esc(cur[k]!==undefined?cur[k]:(names[k]||DN[k]))}"></label>`).join("")};
  drawNames();$("#tQ").onchange=()=>{nT=+$("#tQ").value;drawNames()};
- $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);battle(+$("#tN").value)};
- function battle(NQ){const N=names.length,qs=quizFor(NQ);let qi=0,turn=0;const pts=Array(N).fill(0);
+ $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);save("arenabio.nivel",+$("#tL").value);battle(+$("#tN").value)};
+ function battle(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL);let qi=0,turn=0;const pts=Array(N).fill(0);
   const board=()=>`<div class="tb" style="--n:${N}">${names.map((n,k)=>`<div class="tb-t${turn===k?" on":""}" style="--c:${TC[k]}"><span>${esc(n)}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
   const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));let phase=0,tried=1,done=false;const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
-   const render=()=>{stage(`${board()}<p class="small" id="tTurn">Pergunta ${qi} de ${NQ} · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b></p><p class="q">${esc(q)}</p><div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`)};
+   const render=()=>{stage(`${board()}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b></p><p class="q">${esc(q)}</p><div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`)};
    render();let btns=[...document.querySelectorAll(".qo")];
    const t0=()=>timer(phase?12:20,()=>pick(-1));let t=t0();
    const pick=k=>{if(done)return;stopTimer();const ok=k>=0&&opts[k].ok;
@@ -1868,18 +1904,18 @@ function passa(){
  const DN=["Time Azul","Time Laranja","Time Verde","Time Roxo","Time Vermelho","Time Amarelo"],TC=["#2266c4","#ff7a1a","#21915a","#8e44d6","#d62839","#c9a400"];
  let names=load("arenabio.teams",DN.slice(0,2));if(!Array.isArray(names)||names.length<2)names=DN.slice(0,2);let nT=Math.min(6,Math.max(2,+load("arenabio.nteams",names.length)||2));
  stage(`<div class="intro"><img class="pr-cover" src="${ART.passa}" alt=""><p class="q">Passa ou repassa</p><p>Lida a pergunta, o time mais rápido aperta o botão e fica com ela. Pode <b>responder</b> ou <b>passar</b> para outro time, que pode responder ou <b>repassar</b> de volta. Depois do repasse, tem que responder! Acertou: +100. Errou: torta na cara, e quem passou a pergunta ganha 50.</p>
- <div class="tsel" style="max-width:620px;margin:12px auto"><label>Quantos times?<select id="tQ">${[2,3,4,5,6].map(n=>`<option value="${n}"${n===nT?" selected":""}>${n} times</option>`).join("")}</select></label><label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>12</option><option>14</option><option>18</option><option>20</option><option>24</option><option>30</option></select></label></div>
+ <div class="tsel" style="max-width:620px;margin:12px auto"><label>Quantos times?<select id="tQ">${[2,3,4,5,6].map(n=>`<option value="${n}"${n===nT?" selected":""}>${n} times</option>`).join("")}</select></label>${nivelSel()}<label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>12</option><option>14</option><option>18</option><option>20</option><option>24</option><option>30</option></select></label></div>
  <div class="tsel tnames" id="tNames" style="max-width:620px;margin:0 auto 14px"></div><button id="go">Começar o Passa ou repassa</button></div>`);
  const drawNames=()=>{const cur=[...document.querySelectorAll("#tNames input")].map(x=>x.value);$("#tNames").innerHTML=Array.from({length:nT},(_,k)=>`<label><span><i class="tdot" style="background:${TC[k]}"></i>Time ${k+1} · tecla ${k+1}</span><input data-k="${k}" maxlength="20" value="${esc(cur[k]!==undefined?cur[k]:(names[k]||DN[k]))}"></label>`).join("")};
  drawNames();$("#tQ").onchange=()=>{nT=+$("#tQ").value;drawNames()};
- $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);game(+$("#tN").value)};
- function game(NQ){const N=names.length,qs=quizFor(NQ);let qi=0;const pts=Array(N).fill(0),pies=Array(N).fill(0);let keyFn=null;
+ $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);save("arenabio.nivel",+$("#tL").value);game(+$("#tN").value)};
+ function game(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL);let qi=0;const pts=Array(N).fill(0),pies=Array(N).fill(0);let keyFn=null;
   const kd=e=>{if(keyFn&&!e.repeat)keyFn(e)};addEventListener("keydown",kd);onLeave(()=>{removeEventListener("keydown",kd);stopTimer()});
   const board=(on)=>`<div class="tb pr-tb" style="--n:${N}">${names.map((n,k)=>`<div class="tb-t${on===k?" on":""}" id="pt${k}" style="--c:${TC[k]}"><span>${esc(n)}${pies[k]?` <small class="pr-pies">${"🥧".repeat(Math.min(5,pies[k]))}</small>`:""}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
   const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
    let owner=-1,chain=[],repassed=false,done=false;
    /* fase 1: botão */
-   stage(`${board(-1)}<p class="small">Pergunta ${qi} de ${NQ} · leia em voz alta e quem apertar primeiro fica com ela!</p><p class="q">${esc(q)}</p>
+   stage(`${board(-1)}<p class="small">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · leia em voz alta e quem apertar primeiro fica com ela!</p><p class="q">${esc(q)}</p>
     <div class="pr-buzz">${names.map((n,k)=>`<button class="pr-b" data-k="${k}" style="--c:${TC[k]}"><i></i><span>${esc(n)}</span><small>tecla ${k+1}</small></button>`).join("")}</div>
     <div class="row" style="justify-content:center"><button id="sort" class="ghost">Sortear um time</button></div><p class="fb" id="fb"></p>`);
    $("#ring").classList.add("hidden");
@@ -1889,7 +1925,7 @@ function passa(){
    keyFn=e=>{const k=+e.key-1;if(k>=0&&k<N){e.preventDefault();grab(k)}};
    /* fase 2: responder, passar ou repassar */
    const play=()=>{const cur=owner;const canPass=!repassed&&chain.length===0,canRe=!repassed&&chain.length===1;
-    stage(`${board(cur)}<p class="small" id="tTurn"><b style="color:${TC[cur]}">${esc(names[cur])}</b>${chain.length?` · ${repassed?"repassaram de volta: agora tem que responder!":`recebeu a pergunta do ${esc(names[chain[chain.length-1]])}`}`:" ficou com a pergunta"}</p><p class="q">${esc(q)}</p>
+    stage(`${board(cur)}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}<b style="color:${TC[cur]}">${esc(names[cur])}</b>${chain.length?` · ${repassed?"repassaram de volta: agora tem que responder!":`recebeu a pergunta do ${esc(names[chain[chain.length-1]])}`}`:" ficou com a pergunta"}</p><p class="q">${esc(q)}</p>
      <div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div>
      <div class="pr-acts">${canPass?(N===2?`<button class="pr-pass" data-to="${1-cur}">Passa ➜ ${esc(names[1-cur])}</button>`:`<span class="small">Passa para:</span>${names.map((n,k)=>k===cur?"":`<button class="pr-pass" data-to="${k}" style="--c:${TC[k]}">${esc(n)}</button>`).join("")}`):""}${canRe?`<button class="pr-pass re" data-to="${chain[0]}">Repassa ↩ ${esc(names[chain[0]])}</button>`:""}</div>
      <p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`);
@@ -1995,13 +2031,13 @@ Turma: ${ano}.${det?` O professor pediu para cobrar: ${det}.`:""}
 
 Responda SOMENTE com um objeto JSON válido, sem texto antes ou depois, neste formato:
 {"nome":"nome curto do tema, até 30 caracteres",
-"quiz":[{"p":"pergunta","certa":"resposta correta","erradas":["errada 1","errada 2","errada 3"],"exp":"explicação de 1 frase sobre a resposta certa"}],
+"quiz":[{"p":"pergunta","certa":"resposta correta","erradas":["errada 1","errada 2","errada 3"],"exp":"explicação de 1 frase sobre a resposta certa","nivel":1}],
 "grupos":[{"titulo":"pergunta de classificação curta","grupos":["Grupo A","Grupo B"],"itens":[{"t":"item","g":0,"exp":"por que pertence a esse grupo, 1 frase curta"}]}],
 "palavras":[{"p":"PALAVRA","d":"significado curto"}],
 "sequencias":[{"titulo":"o que deve ser ordenado","etapas":["primeira etapa","segunda etapa","terceira etapa","quarta etapa"]}]}
 
 Regras:
-- "quiz": exatamente 14 perguntas variadas (conceitos, exemplos do cotidiano, funções, causas e consequências). Uma única resposta correta; as 3 erradas devem ser plausíveis, do mesmo tipo e tamanho parecido com a certa. Alternativas com até 70 caracteres. Não use "todas as anteriores" nem "nenhuma das anteriores".
+- "quiz": exatamente 18 perguntas variadas (conceitos, exemplos do cotidiano, funções, causas e consequências): 6 fáceis ("nivel":1, reconhecer e lembrar), 6 médias ("nivel":2, compreender e aplicar) e 6 difíceis ("nivel":3, relacionar, comparar e explicar causas). Uma única resposta correta; as 3 erradas devem ser plausíveis, do mesmo tipo e tamanho parecido com a certa. Alternativas com até 70 caracteres. Não use "todas as anteriores" nem "nenhuma das anteriores".
 - "grupos": 3 conjuntos de classificação. Cada um com 2 ou 3 grupos e de 8 a 10 itens curtos (até 40 caracteres), com pelo menos 3 itens em cada grupo. "g" é o índice do grupo (0, 1 ou 2). Cada item deve pertencer sem dúvida a um só grupo.
 - "palavras": 10 termos importantes do tema, cada um com UMA palavra só, de 4 a 11 letras, em MAIÚSCULAS e SEM acentos nem cedilha (ex.: CORACAO).
 - "sequencias": 3 processos do tema que tenham uma ordem certa e indiscutível (etapas, ciclos, caminhos, níveis do menor ao maior), cada um com 4 a 6 etapas curtas (até 60 caracteres), já na ordem correta. Se o tema não tiver 3 processos assim, faça só os que tiver.
