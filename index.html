@@ -7,7 +7,8 @@
 <meta name="claude:search" content="Arena Bio é um app de jogos de Ciências e Biologia para o ensino fundamental, no estilo dos modelos do Wordwall: show de perguntas com ajudas, acerte a toupeira, perseguição em labirinto, caça-palavras, agrupar arrastando, abra a caixa e diagrama para rotular. Cada partida soma pontos num ranking geral e por jogo, filtrável por turma, e gera um código que o aluno envia ao professor. Visual verde-floresta com destaques em limão e coral, com sons e animações.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e3b2c">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="icon-64.png">
 <script src="config.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -67,11 +68,17 @@ body[data-s=play] header{display:none}
 @media(max-width:640px){.hero{grid-template-columns:1fr}.hero svg{max-height:170px;width:auto;margin:0 auto -6px}}
 </style>
 <header>
+ <div class="hdeco" aria-hidden="true">
+  <span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="b b4"></span><span class="b b5"></span>
+  <svg class="dna" viewBox="0 0 80 320"><path d="M10 0Q70 40 10 80T10 160T10 240T10 320M70 0Q10 40 70 80T70 160T70 240T70 320" fill="none" stroke="#b9e35a" stroke-width="5" stroke-linecap="round"/><path d="M18 68H62M18 92H62M28 56H52M28 104H52M18 148H62M18 172H62M28 136H52M28 184H52M18 228H62M18 252H62M28 216H52M28 264H52" stroke="#ff5a3c" stroke-width="4" stroke-linecap="round"/></svg>
+ </div>
  <div class="wrap hero">
-  <div>
-   <h1>Arena Bio</h1>
+  <div class="hcopy">
+   <span class="hbadge">Ciências e Biologia</span>
+   <h1>Arena <span>Bio</span></h1>
    <p class="prof-badge">com o <b>Prof. Reinaldo</b></p>
    <p>Jogos de Ciências e Biologia para revisar e aprofundar. Jogue, some pontos e suba no ranking da sua turma.</p>
+   <ul class="hfeat"><li>Jogos no estilo game show</li><li>Ranking da turma</li><li>Celular ou computador</li></ul>
    <nav aria-label="Menu">
     <button data-go="home" aria-current="true">Jogos</button>
     <button data-go="rank">Ranking</button>
@@ -79,8 +86,9 @@ body[data-s=play] header{display:none}
    </nav>
    <button id="installBtn" class="inst hidden">Instalar app neste computador</button>
   </div>
-  <img class="mascot" alt="Mascote do Arena Bio: um microscópio sorridente ao lado de uma célula e de uma fita de DNA" width="197" height="169" id="mascot">
+  <div class="mwrap"><img class="mascot" alt="Mascote do Arena Bio: um microscópio sorridente ao lado de uma célula e de uma fita de DNA" width="197" height="169" id="mascot"></div>
  </div>
+ <svg class="hwave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32C240 62 480 4 720 26S1200 58 1440 22V60H0Z" fill="var(--bg)"/></svg>
 </header>
 
 <style>
@@ -636,9 +644,36 @@ body[data-s=play] .q{font-size:clamp(20px,3.2vw,34px)}
 #backTheme{flex:none}
 </style>
 <style>
-.hero .prof-badge{display:inline-block;margin:4px 0 0;padding:4px 14px;border-radius:999px;background:rgba(185,227,90,.16);color:#eaf7d6;font-weight:700;font-size:15px;max-width:none}
+/* capa nova */
+header{position:relative;background:radial-gradient(circle at 82% 30%,rgba(185,227,90,.22) 0,transparent 38%),radial-gradient(circle at 6% 95%,rgba(255,90,60,.2) 0,transparent 32%),linear-gradient(135deg,#0a2e22 0%,#0e3b2c 45%,#16604a 100%)}
+.hero{position:relative;z-index:1;padding-block:36px 26px}
+.hdeco{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hdeco .b{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(185,227,90,.6) 0 17%,rgba(185,227,90,.07) 18% 62%,rgba(185,227,90,.3) 63% 67%,transparent 68%);animation:drift 14s ease-in-out infinite}
+.b1{width:90px;height:90px;left:3%;top:12%}.b2{width:46px;height:46px;left:44%;top:8%;animation-delay:-4s!important}.b3{width:130px;height:130px;right:-30px;bottom:6%;animation-delay:-8s!important;opacity:.7}.b4{width:34px;height:34px;left:30%;bottom:16%;animation-delay:-2s!important}.b5{width:60px;height:60px;right:36%;bottom:30%;animation-delay:-6s!important;opacity:.6}
+@keyframes drift{50%{transform:translate(10px,-16px) scale(1.06)}}
+.dna{position:absolute;left:52%;top:-30px;width:54px;height:auto;opacity:.2;transform:rotate(22deg)}
+.hbadge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(185,227,90,.13);border:1px solid rgba(185,227,90,.35);color:var(--lime);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.hbadge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px rgba(255,90,60,.25)}
+.hero h1{font-size:clamp(50px,9vw,86px);color:#fff;letter-spacing:-1px;text-shadow:0 6px 0 rgba(0,0,0,.2)}
+.hero h1 span{display:inline-block;color:var(--lime);transform:rotate(-3deg);background:linear-gradient(transparent 72%,rgba(255,90,60,.55) 72% 90%,transparent 90%);padding:0 4px}
+.hero p{font-size:18px;color:#d6ecc9}
+.hfeat{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.hfeat li{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);font-weight:700;font-size:14px;color:#eaf7d6}
+.hfeat li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--lime);transform:rotate(45deg)}
+.mwrap{position:relative;display:grid;place-items:center;min-height:300px}
+.mwrap::before{content:"";position:absolute;width:min(88%,300px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(185,227,90,.5),rgba(185,227,90,.1) 58%,transparent 70%)}
+.mwrap::after{content:"";position:absolute;width:min(100%,350px);aspect-ratio:1;border-radius:50%;border:2px dashed rgba(185,227,90,.35);animation:orbit 50s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.hero .mascot{position:relative;z-index:1;width:min(100%,290px);margin:0}
+.hwave{position:relative;z-index:1;display:block;width:100%;height:44px;margin-top:-1px}
+body:not([data-s=home]) :is(.hwave,.hdeco,.hbadge,.hfeat,.mwrap){display:none}
+body:not([data-s=home]) .hero{padding-bottom:0}
+body:not([data-s=home]) .hero h1{font-size:clamp(36px,6vw,48px)}
+@media(max-width:640px){.hero{padding-block:18px 4px;gap:8px}.mwrap{order:-1;min-height:180px}.hero .mascot{width:auto;max-height:150px}.mwrap::before{width:170px}.mwrap::after{width:200px}.dna{display:none}.hero p{font-size:16px}.hfeat li{font-size:13px;padding:5px 10px}.hwave{height:28px}}
+</style>
+<style>
+.hero .prof-badge{display:inline-block;margin:6px 0 2px;padding:5px 16px;border-radius:999px;background:rgba(185,227,90,.16);border:1px solid rgba(185,227,90,.3);color:#eaf7d6;font-weight:700;font-size:16px;max-width:none}
 .hero .prof-badge b{color:var(--lime)}
-body:not([data-s=home]) .hero .prof-badge{display:inline-block}
 .foot{text-align:center;padding:18px 16px 28px;color:var(--soft);font-size:14px}.foot b{color:var(--ink)}
 body[data-s=play] .foot{display:none}
 </style>
