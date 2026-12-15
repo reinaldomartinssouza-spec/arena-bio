@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Arena Bio</title>
+<title>Arena Bio · Prof. Reinaldo</title>
 <meta name="claude:search" content="Arena Bio é um app de jogos de Ciências e Biologia para o ensino fundamental, no estilo dos modelos do Wordwall: show de perguntas com ajudas, acerte a toupeira, perseguição em labirinto, caça-palavras, agrupar arrastando, abra a caixa e diagrama para rotular. Cada partida soma pontos num ranking geral e por jogo, filtrável por turma, e gera um código que o aluno envia ao professor. Visual verde-floresta com destaques em limão e coral, com sons e animações.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e3b2c">
@@ -70,6 +70,7 @@ body[data-s=play] header{display:none}
  <div class="wrap hero">
   <div>
    <h1>Arena Bio</h1>
+   <p class="prof-badge">com o <b>Prof. Reinaldo</b></p>
    <p>Jogos de Ciências e Biologia para revisar e aprofundar. Jogue, some pontos e suba no ranking da sua turma.</p>
    <nav aria-label="Menu">
     <button data-go="home" aria-current="true">Jogos</button>
@@ -373,6 +374,7 @@ main{padding-block:24px 48px}
 </section>
 
 </main>
+<footer class="foot"><p>Arena Bio · Jogos de Ciências e Biologia do <b>Prof. Reinaldo</b></p></footer>
 
 <style>
 /* ===== visual moderno ===== */
@@ -632,6 +634,13 @@ body[data-s=play] .q{font-size:clamp(20px,3.2vw,34px)}
 .tbar-t img{width:64px;height:64px;object-fit:contain;flex:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.2))}
 .tbar-t h2{font-size:clamp(22px,4vw,30px);overflow-wrap:anywhere}
 #backTheme{flex:none}
+</style>
+<style>
+.hero .prof-badge{display:inline-block;margin:4px 0 0;padding:4px 14px;border-radius:999px;background:rgba(185,227,90,.16);color:#eaf7d6;font-weight:700;font-size:15px;max-width:none}
+.hero .prof-badge b{color:var(--lime)}
+body:not([data-s=home]) .hero .prof-badge{display:inline-block}
+.foot{text-align:center;padding:18px 16px 28px;color:var(--soft);font-size:14px}.foot b{color:var(--ink)}
+body[data-s=play] .foot{display:none}
 </style>
 <script>
 {
