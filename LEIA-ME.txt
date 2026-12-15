@@ -1,0 +1,39 @@
+ARENA BIO: como instalar nos computadores com ranking único
+
+PARTE 1: Planilha do ranking (uma vez só, uns 10 minutos)
+1. No Google Drive, crie uma Planilha nova chamada "Arena Bio - Ranking".
+2. Na planilha: Extensões > Apps Script.
+3. Apague o que aparecer e cole todo o conteúdo do arquivo codigo-da-planilha.gs.
+4. Na linha  const CHAVE_PROFESSOR = 'troque-esta-chave';  troque o texto entre aspas
+   por uma senha só sua. Essa é a chave da Área do professor.
+5. Salve (ícone de disquete).
+6. Clique em Implantar > Nova implantação > engrenagem > App da Web.
+   Executar como: Eu.   Quem pode acessar: Qualquer pessoa.
+   Clique em Implantar e autorize com sua conta Google.
+   (Se aparecer "O Google não verificou este app": Avançado > Acessar.)
+7. Copie o "URL do app da Web" (termina em /exec).
+
+PARTE 2: Publicar o app no GitHub Pages
+1. Abra o arquivo config.js e cole o endereço entre as aspas:
+   window.ARENA_SERVIDOR = "https://script.google.com/macros/s/..../exec";
+2. Crie um repositório novo no GitHub (por exemplo, arena-bio) e envie TODOS os arquivos
+   desta pasta (index.html, config.js, manifest.webmanifest, sw.js, icon-192.png, icon-512.png).
+3. Settings > Pages > Branch: main > Save. Em 1 ou 2 minutos o endereço fica pronto:
+   https://SEU-USUARIO.github.io/arena-bio/
+
+PARTE 3: Instalar em cada computador da escola
+1. Abra o endereço no Chrome ou no Edge.
+2. Clique em "Instalar app neste computador" (ou no ícone de instalar na barra de endereço).
+3. O Arena Bio ganha ícone próprio e abre como programa. Funciona até sem internet;
+   os pontos são enviados quando a conexão voltar.
+
+USO NO DIA A DIA
+- Alunos: escrevem nome e turma, escolhem tema e jogo. Os pontos vão para o ranking de todos.
+- Professor: aba Professor > digite a chave. Lá você:
+  * escolhe modelo e tema e destaca o "jogo da aula" em todos os computadores;
+  * importa temas novos (gerados no app do Claude com "Copiar código") e eles vão para todos;
+  * zera o ranking no fim do bimestre.
+- A planilha guarda tudo: abas "Pontuacoes" e "Temas".
+
+ATUALIZAR O APP: troque o index.html no GitHub. Os computadores pegam a versão nova
+quando abrirem o app com internet.
