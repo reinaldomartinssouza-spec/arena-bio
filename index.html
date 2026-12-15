@@ -65,6 +65,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 .mz-msg{overflow-y:auto}
 @media(max-width:600px){.mz-msg p{font-size:15px;line-height:1.3}}
+
+/* batalha de times: varios times */
+div.tb{grid-template-columns:repeat(auto-fit,minmax(min(46%,150px),1fr))!important}
+.tb-t{padding:10px 14px}
+.tdot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.tpod{list-style:none;padding:0;margin:12px auto 18px;max-width:520px;display:grid;gap:8px}
+.tpod li{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:color-mix(in srgb,var(--c) 30%,#0e3328);border-left:8px solid var(--c);color:#fff;text-align:left}
+.tpod li:first-child{transform:scale(1.04);box-shadow:0 0 0 3px var(--c)}
+.tpod span{font:800 22px "Baloo 2",sans-serif}.tpod b{font-weight:800;overflow-wrap:anywhere}.tpod em{font:800 20px "Baloo 2",sans-serif;font-style:normal}
 </style>
 </head>
 <body data-s="home">
@@ -910,7 +919,7 @@ GAMES.push(
 {id:"cruzada",art:"crossword",name:"Cruzadinha",desc:"Palavras cruzadas montadas com os termos e as dicas do tema.",tag:"Palavras cruzadas",icon:ICON("#17a2a2",""),start:cruzada},
 {id:"memoria",noPartial:true,art:"cards",name:"Pares da memória",desc:"Vire as cartas e junte cada termo com o seu significado.",tag:"Jogo da memória",icon:ICON("#6a3fd1",""),start:memoria2},
 {id:"ordene",art:"steps",name:"Ordene a sequência",desc:"Coloque as etapas de cada processo na ordem certa.",tag:"Sequências e ciclos",icon:ICON("#ff6fa5",""),start:ordene},
-{id:"times",art:"teams",name:"Batalha de times",desc:"Dois times no projetor, perguntas alternadas e repasse. Quem fizer mais pontos vence!",tag:"Para a sala toda",icon:ICON("#2266c4",""),start:times,noRank:true},
+{id:"times",art:"teams",name:"Batalha de times",desc:"De 2 a 6 times no projetor, perguntas em rodízio e repasse. Quem fizer mais pontos vence!",tag:"Para a sala toda",icon:ICON("#2266c4",""),start:times,noRank:true},
 {id:"bingo",art:"bingo",name:"Bingo da turma",desc:"O professor sorteia as dicas e os alunos marcam as respostas na cartela do celular.",tag:"Para a sala toda",icon:ICON("#ff5a3c",""),start:bingo,noRank:true});
 
 
@@ -1802,31 +1811,35 @@ function ordene(){
 
 /* ---------- 9. BATALHA DE TIMES ---------- */
 function times(){
- let names=load("arenabio.teams",["Time Azul","Time Laranja"]);
- stage(`<div class="intro"><p class="q">Batalha de times</p><p>Divida a turma em dois times. As perguntas se alternam entre eles. Se um time errar, o outro pode responder valendo metade dos pontos. Ideal para o projetor!</p>
- <div class="tsel" style="max-width:520px;margin:12px auto"><label>Primeiro time<input id="tA" maxlength="20" value="${esc(names[0])}"></label><label>Segundo time<input id="tB" maxlength="20" value="${esc(names[1])}"></label></div>
- <div class="tsel" style="max-width:520px;margin:0 auto 14px"><label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>14</option><option>20</option></select></label></div><button id="go">Começar a batalha</button></div>`);
- $("#go").onclick=()=>{names=[$("#tA").value.trim()||"Time Azul",$("#tB").value.trim()||"Time Laranja"];save("arenabio.teams",names);battle(+$("#tN").value)};
- function battle(NQ){const qs=quizFor(NQ);let qi=0,turn=0;const pts=[0,0];const TC=["#2266c4","#ff7a1a"];
-  const board=()=>`<div class="tb">${[0,1].map(k=>`<div class="tb-t${turn===k?" on":""}" style="--c:${TC[k]}"><span>${esc(names[k])}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
-  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));let phase=0,done=false;const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
+ const DN=["Time Azul","Time Laranja","Time Verde","Time Roxo","Time Vermelho","Time Amarelo"],TC=["#2266c4","#ff7a1a","#21915a","#8e44d6","#d62839","#c9a400"];
+ let names=load("arenabio.teams",DN.slice(0,2));if(!Array.isArray(names)||names.length<2)names=DN.slice(0,2);let nT=Math.min(6,Math.max(2,+load("arenabio.nteams",names.length)||2));
+ stage(`<div class="intro"><p class="q">Batalha de times</p><p>Divida a turma em times (de 2 a 6). As perguntas passam de time em time. Se um time errar, a pergunta é repassada ao próximo, valendo metade dos pontos. Ideal para o projetor!</p>
+ <div class="tsel" style="max-width:620px;margin:12px auto"><label>Quantos times?<select id="tQ">${[2,3,4,5,6].map(n=>`<option value="${n}"${n===nT?" selected":""}>${n} times</option>`).join("")}</select></label><label>Número de perguntas<select id="tN"><option>6</option><option selected>10</option><option>12</option><option>14</option><option>18</option><option>20</option><option>24</option><option>30</option></select></label></div>
+ <div class="tsel tnames" id="tNames" style="max-width:620px;margin:0 auto 14px"></div><button id="go">Começar a batalha</button></div>`);
+ const drawNames=()=>{const cur=[...document.querySelectorAll("#tNames input")].map(x=>x.value);$("#tNames").innerHTML=Array.from({length:nT},(_,k)=>`<label style="--c:${TC[k]}"><span><i class="tdot" style="background:${TC[k]}"></i>Time ${k+1}</span><input data-k="${k}" maxlength="20" value="${esc(cur[k]!==undefined?cur[k]:(names[k]||DN[k]))}"></label>`).join("")};
+ drawNames();$("#tQ").onchange=()=>{nT=+$("#tQ").value;drawNames()};
+ $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);battle(+$("#tN").value)};
+ function battle(NQ){const N=names.length,qs=quizFor(NQ);let qi=0,turn=0;const pts=Array(N).fill(0);
+  const board=()=>`<div class="tb" style="--n:${N}">${names.map((n,k)=>`<div class="tb-t${turn===k?" on":""}" style="--c:${TC[k]}"><span>${esc(n)}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
+  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));let phase=0,tried=1,done=false;const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
    const render=()=>{stage(`${board()}<p class="small" id="tTurn">Pergunta ${qi} de ${NQ} · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b></p><p class="q">${esc(q)}</p><div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`)};
    render();let btns=[...document.querySelectorAll(".qo")];
    const t0=()=>timer(phase?12:20,()=>pick(-1));let t=t0();
    const pick=k=>{if(done)return;stopTimer();const ok=k>=0&&opts[k].ok;
     if(ok){const p=phase?50:100+t()*5;pts[turn]+=p;sfx("ok");popAt(btns[k],`+${p} ${names[turn]}`,true);end(true,`Ponto para o ${names[turn]}! `+ex)}
     else{if(k>=0){btns[k].disabled=true;btns[k].classList.add("wrong","off")}sfx("bad");
-     if(phase===0){phase=1;turn=1-turn;feedback(false,`${k<0?"Tempo esgotado":"Errou"}! Repasse: o ${names[turn]} pode responder valendo 50.`);document.querySelector(".tb").outerHTML=board();$("#tTurn").innerHTML=`Repasse · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b>`;t=t0()}
+     const left=btns.filter(b=>!b.disabled).length;
+     if(tried<N&&left>1){phase=1;tried++;turn=(turn+1)%N;feedback(false,`${k<0?"Tempo esgotado":"Errou"}! Repasse: o ${names[turn]} pode responder valendo 50.`);document.querySelector(".tb").outerHTML=board();$("#tTurn").innerHTML=`Repasse · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b>`;t=t0()}
      else end(false,"Ninguém acertou. "+ex)}};
    const end=(ok,txt)=>{done=true;stopTimer();btns.forEach((b,j)=>{b.disabled=true;b.classList.add(opts[j].ok?"right":"off")});feedback(ok,txt);document.querySelector(".tb").outerHTML=board();
-    turn=qi%2;const go=$("#go");go.classList.remove("hidden");go.textContent=qi>=NQ?"Ver o placar final":"Próxima pergunta";go.focus();go.onclick=ask};
+    turn=qi%N;const go=$("#go");go.classList.remove("hidden");go.textContent=qi>=NQ?"Ver o placar final":"Próxima pergunta";go.focus();go.onclick=ask};
    btns.forEach(b=>b.addEventListener("click",()=>pick(+b.dataset.k)))};
-  const over=()=>{$("#ring").classList.add("hidden");const w=pts[0]===pts[1]?-1:pts[0]>pts[1]?0:1;sfx("win");confetti();info("Placar final");
-   stage(`<div class="intro"><img class="trophy" src="${ART.trophy}" alt=""><p class="q">${w<0?"Empate!":`Vitória do ${esc(names[w])}!`}</p>${board().replace(/ on"/g,'"')}<div class="row" style="justify-content:center"><button id="again">Nova batalha</button><button id="out" class="ghost">Sair</button></div><p class="small">A Batalha de times não entra no ranking individual.</p></div>`);
+  const over=()=>{$("#ring").classList.add("hidden");const mx=Math.max(...pts),win=names.filter((n,k)=>pts[k]===mx);turn=-1;sfx("win");confetti();info("Placar final");
+   const order=names.map((n,k)=>k).sort((a,b)=>pts[b]-pts[a]);
+   stage(`<div class="intro"><img class="trophy" src="${ART.trophy}" alt=""><p class="q">${win.length>1?`Empate entre ${win.map(esc).join(" e ")}!`:`Vitória do ${esc(win[0])}!`}</p><ol class="tpod">${order.map((k,i)=>`<li style="--c:${TC[k]}"><span>${i+1}º</span><b>${esc(names[k])}</b><em>${pts[k]} pts</em></li>`).join("")}</ol><div class="row" style="justify-content:center"><button id="again">Nova batalha</button><button id="out" class="ghost">Sair</button></div><p class="small">A Batalha de times não entra no ranking individual.</p></div>`);
    $("#again").onclick=()=>times();$("#out").onclick=()=>show("home")};
   ask()}
 }
-
 /* ---------- 10. BINGO DA TURMA ---------- */
 function bingo(){
  const pool=(()=>{const all=TH().quiz.map(q=>({a:q[1][0],q:q[0]}));const seen=new Set();const u=all.filter(x=>{const k=norm(x.a);if(seen.has(k))return false;seen.add(k);return true});const short=u.filter(x=>x.a.length<=34);return short.length>=10?short:u})();
