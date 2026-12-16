@@ -2067,10 +2067,13 @@ function rankPdf(){const v=$("#fTurma").value,tema=$("#fTema").value;const extra
    P.T(40,26,8.5,0,"Níveis por série: 7º fácil · 8º fácil e médio · 9º médio · 1º médio e difícil · 3º difícil.","#6b7d75");
    pages.push(P.ops);part++}});
  pages.forEach((ops,k)=>ops.push(`BT /F1 8.5 Tf ${rgb("#6b7d75")} rg 505 26 Td (${enc(`Página ${k+1} de ${pages.length}`)}) Tj ET`));
- const {b}=pdfBytes(pages);const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([b],{type:"application/pdf"}));
- const slug=x=>x.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
- a.download=`ranking-${slug(rankTab==="geral"?"geral":jogo)}-${v==="*"?"por-turma":v?slug(v.replace("º","")):"todas"}.pdf`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
- $("#rankSt").textContent=`PDF gerado: ${pages.length} página${pages.length>1?"s":""} (${groups.length===1&&!multi?"turma "+groups[0].t:multi?"todas as turmas":groups.length+" turmas, uma por página"}). Veja na pasta Downloads.`}
+ const {b}=pdfBytes(pages);
+ const slug=x=>x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+ const fname=`ranking-${slug(rankTab==="geral"?"geral":jogo)}-${v==="*"?"por-turma":v?slug(v.replace("º","")):"todas"}.pdf`;
+ const msgOk=`PDF gerado: ${pages.length} página${pages.length>1?"s":""} (${groups.length===1&&!multi?"turma "+groups[0].t:multi?"todas as turmas":groups.length+" turmas, uma por página"}). Veja na pasta Downloads.`;
+ if(inClaude){(async()=>{const d=await claude.use("downloads");if(!d){$("#rankSt").textContent="Esta visualização não permite baixar arquivos. Use o app pelo link tinyurl.com/arenabioprof.";return}
+  try{await d.save({filename:fname,data:b});$("#rankSt").textContent=msgOk}catch(e){$("#rankSt").textContent=e&&e.code==="declined"?"Download cancelado.":"Não foi possível baixar o PDF aqui. Use o app pelo link tinyurl.com/arenabioprof."}})();return}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([b],{type:"application/pdf"}));a.download=fname;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);$("#rankSt").textContent=msgOk}
 $("#rkPdf").addEventListener("click",rankPdf);
 $("#fTurma").addEventListener("change",renderRank);$("#fTema").addEventListener("change",renderRank);
 
