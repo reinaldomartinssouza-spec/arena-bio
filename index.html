@@ -371,7 +371,7 @@ main{padding-block:24px 48px}
 <section id="s-rank" class="hidden">
  <h2 class="sec-title">Ranking</h2>
  <div class="tabs" id="rankTabs"></div>
- <div class="filters"><label for="fTurma" class="small" style="margin:0">Turma</label><select id="fTurma"></select><button id="rkPdf" class="ghost" type="button">📄 Baixar lista em PDF</button><label for="fTema" class="small" style="margin:0">Tema</label><select id="fTema"></select></div>
+ <div class="filters"><label for="fTurma" class="small" style="margin:0">Turma</label><select id="fTurma"></select><label for="fTema" class="small" style="margin:0">Tema</label><select id="fTema"></select></div>
  <div class="podium" id="podium"></div>
  <p class="small" id="rankSt" role="status"></p>
  <div class="list" id="rankList"></div>
@@ -399,6 +399,13 @@ main{padding-block:24px 48px}
    <div class="row"><button id="tPlay">Jogar agora</button><button id="tPin" class="ghost">Destacar na tela inicial</button><button id="tUnpin" class="ghost">Tirar destaque</button><button id="tLink" class="ghost">Copiar link para os alunos</button></div>
    <div class="msg" id="tMsg"></div>
    <code class="code hidden" id="tLinkOut" style="margin:6px 0 0;max-width:none"></code>
+  </div>
+  <div class="pbox pkbox">
+   <h3>📄 Ranking em PDF</h3>
+   <p>Gere a lista de classificação para imprimir ou mandar às turmas. Com "Uma página para cada turma", cada turma sai numa página.</p>
+   <div class="tsel"><label>Turma<select id="pkTurma"></select></label><label>Jogo<select id="pkJogo"></select></label><label>Tema<select id="pkTema"></select></label></div>
+   <div class="row"><button id="rkPdf">Baixar ranking em PDF</button></div>
+   <div class="msg" id="pkMsg" role="status"></div>
   </div>
   <div class="pbox gbox">
    <h3>Criar jogos com um tema novo</h3>
@@ -2032,10 +2039,10 @@ function pdfBytes(pages){const W=595,H=842;const enc=t=>{let o="";for(const ch o
  let out="%PDF-1.4\n%\xe2\xe3\xcf\xd3\n";const off=[];objs.forEach((o,k)=>{off.push(out.length);out+=`${k+1} 0 obj\n${o}\nendobj\n`});
  const xr=out.length;out+=`xref\n0 ${objs.length+1}\n0000000000 65535 f \n`+off.map(o=>String(o).padStart(10,"0")+" 00000 n \n").join("")+`trailer\n<< /Size ${objs.length+1} /Root ${cat} 0 R >>\nstartxref\n${xr}\n%%EOF`;
  const b=new Uint8Array(out.length);for(let k=0;k<out.length;k++)b[k]=out.charCodeAt(k)&255;return {b,enc}}
-function rankPdf(){const v=$("#fTurma").value,tema=$("#fTema").value;const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.t)).map(r=>[norm(r.t),r.t])).values()];
- const groups=(v==="*"?[...TURMAS.map(x=>x.t),...extra]:[v]).map(t=>({t,L:bestPer(rankTab,t,tema)})).filter(g=>g.L.length);
- if(!groups.length){$("#rankSt").textContent="Não há pontuações para gerar a lista com esses filtros.";return}
- const jogo=rankTab==="geral"?"Geral (todos os jogos)":(GAMES.find(g=>g.id===rankTab)||{name:rankTab}).name;
+function rankPdf(){const v=$("#pkTurma").value,tema=$("#pkTema").value,rk=$("#pkJogo").value||"geral";const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.t)).map(r=>[norm(r.t),r.t])).values()];
+ const groups=(v==="*"?[...TURMAS.map(x=>x.t),...extra]:[v]).map(t=>({t,L:bestPer(rk,t,tema)})).filter(g=>g.L.length);
+ if(!groups.length){$("#pkMsg").textContent="Não há pontuações para gerar a lista com esses filtros.";return}
+ const jogo=rk==="geral"?"Geral (todos os jogos)":(GAMES.find(g=>g.id===rk)||{name:rk}).name;
  const temaN=tema?(THEMES.find(t=>t.id===tema)||{nome:"Tema do professor"}).nome:"Todos os temas";
  const hoje=new Date().toLocaleDateString("pt-BR"),hora=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
  let enc=null;
@@ -2047,7 +2054,7 @@ function rankPdf(){const v=$("#fTurma").value,tema=$("#fTema").value;const extra
  enc=pdfBytes([]).enc;
  const cut=(s,n)=>{s=String(s);return s.length>n?s.slice(0,n-3)+"...":s};
  const numW=(n,sz)=>String(n).length*.556*sz;
- const lastCol=rankTab==="geral"?"Jogos":"Tema";const multi=v==="";
+ const lastCol=rk==="geral"?"Jogos":"Tema";const multi=v==="";
  groups.forEach(g=>{const x=turmaOf(g.t);let i=0,part=1;while(i<g.L.length){const P=mk();
    P.R(0,772,595,70,"#0e3b2c");P.R(0,768,595,4,"#c4e85a");P.T(40,810,20,1,"Arena Bio · Prof. Reinaldo","#ffffff");P.T(40,790,10,0,"EE Princesa Isabel · Caratinga-MG · Ciências e Biologia","#cfe6c4");
    P.T(470,810,10,1,hoje,"#ffffff");P.T(470,795,9,0,"às "+hora,"#cfe6c4");
@@ -2058,23 +2065,28 @@ function rankPdf(){const v=$("#fTurma").value,tema=$("#fTema").value;const extra
    while(i<g.L.length&&y>70){const r=g.L[i];if(i%2)P.R(40,y-8,515,24,"#f6f8f4");
     if(i<3){P.C(62,y+4,10,["#e9b824","#aab4bd","#c97c3c"][i]);const n=String(i+1);P.T(62-numW(n,10)/2,y+0.5,10,1,n,"#ffffff")}else P.T(55,y,11,1,(i+1)+"º","#4a5d55");
     P.T(100,y,11,i<3?1:0,cut(r.n,multi?32:40));if(multi)P.T(330,y,10,0,cut(r.t,10),"#4a5d55");
-    P.T(400,y,10,0,rankTab==="geral"?`${r.c} jogo${r.c>1?"s":""}`:cut((THEMES.find(t=>t.id===(r.m||"todos"))||{nome:"Tema do professor"}).nome,16),"#4a5d55");
+    P.T(400,y,10,0,rk==="geral"?`${r.c} jogo${r.c>1?"s":""}`:cut((THEMES.find(t=>t.id===(r.m||"todos"))||{nome:"Tema do professor"}).nome,16),"#4a5d55");
     P.T(555-numW(r.s,12)-6,y,12,1,String(r.s),"#d2492a");
     P.R(100,y-6,Math.max(4,Math.round(r.s/top*280)),2.5,"#c4e85a");
     y-=24;i++}
    P.R(40,52,515,.8,"#c9d6cf");
-   P.T(40,38,8.5,0,rankTab==="geral"?"Geral: soma do melhor resultado de cada aluno em cada jogo.":"Melhor resultado de cada aluno neste jogo.","#6b7d75");
+   P.T(40,38,8.5,0,rk==="geral"?"Geral: soma do melhor resultado de cada aluno em cada jogo.":"Melhor resultado de cada aluno neste jogo.","#6b7d75");
    P.T(40,26,8.5,0,"Níveis por série: 7º fácil · 8º fácil e médio · 9º médio · 1º médio e difícil · 3º difícil.","#6b7d75");
    pages.push(P.ops);part++}});
  pages.forEach((ops,k)=>ops.push(`BT /F1 8.5 Tf ${rgb("#6b7d75")} rg 505 26 Td (${enc(`Página ${k+1} de ${pages.length}`)}) Tj ET`));
  const {b}=pdfBytes(pages);
  const slug=x=>x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
- const fname=`ranking-${slug(rankTab==="geral"?"geral":jogo)}-${v==="*"?"por-turma":v?slug(v.replace("º","")):"todas"}.pdf`;
+ const fname=`ranking-${slug(rk==="geral"?"geral":jogo)}-${v==="*"?"por-turma":v?slug(v.replace("º","")):"todas"}.pdf`;
  const msgOk=`PDF gerado: ${pages.length} página${pages.length>1?"s":""} (${groups.length===1&&!multi?"turma "+groups[0].t:multi?"todas as turmas":groups.length+" turmas, uma por página"}). Veja na pasta Downloads.`;
- if(inClaude){(async()=>{const d=await claude.use("downloads");if(!d){$("#rankSt").textContent="Esta visualização não permite baixar arquivos. Use o app pelo link tinyurl.com/arenabioprof.";return}
-  try{await d.save({filename:fname,data:b});$("#rankSt").textContent=msgOk}catch(e){$("#rankSt").textContent=e&&e.code==="declined"?"Download cancelado.":"Não foi possível baixar o PDF aqui. Use o app pelo link tinyurl.com/arenabioprof."}})();return}
- const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([b],{type:"application/pdf"}));a.download=fname;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);$("#rankSt").textContent=msgOk}
-$("#rkPdf").addEventListener("click",rankPdf);
+ if(inClaude){(async()=>{const d=await claude.use("downloads");if(!d){$("#pkMsg").textContent="Esta visualização não permite baixar arquivos. Use o app pelo link tinyurl.com/arenabioprof.";return}
+  try{await d.save({filename:fname,data:b});$("#pkMsg").textContent=msgOk}catch(e){$("#pkMsg").textContent=e&&e.code==="declined"?"Download cancelado.":"Não foi possível baixar o PDF aqui. Use o app pelo link tinyurl.com/arenabioprof."}})();return}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([b],{type:"application/pdf"}));a.download=fname;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);$("#pkMsg").textContent=msgOk}
+$("#rkPdf").addEventListener("click",()=>{if(!inClaude&&!unlocked){renderProf();return}rankPdf()});
+function fillPk(){const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.t)).map(r=>[norm(r.t),r.t])).values()].sort();
+ const keep=(id,html)=>{const el=$(id),v=el.value;el.innerHTML=html;if(v&&[...el.options].some(o=>o.value===v))el.value=v};
+ keep("#pkTurma",`<option value="*">Uma página para cada turma</option><option value="">Todas as turmas juntas</option>`+[...TURMAS.map(x=>x.t),...extra].map(t=>{const x=turmaOf(t);return `<option value="${esc(t)}">${esc(t)}${x?` · ${x.s}`:""}</option>`}).join(""));
+ keep("#pkJogo",`<option value="geral">Geral (todos os jogos)</option>`+GAMES.filter(g=>!g.noRank).map(g=>`<option value="${g.id}">${esc(g.name)}</option>`).join(""));
+ keep("#pkTema",`<option value="">Todos os temas</option>`+THEMES.map(t=>`<option value="${t.id}">${esc(t.id==="todos"?"Revisão geral (todos)":t.nome)}</option>`).join(""))}
 $("#fTurma").addEventListener("change",renderRank);$("#fTema").addEventListener("change",renderRank);
 
 /* ================= PROFESSOR ================= */
@@ -2150,7 +2162,7 @@ $("#gImpBtn").addEventListener("click",async()=>{try{const t=await unpackTheme($
 fillTeacherSelects();renderCustom();
 {const hp=new URLSearchParams(location.hash.slice(1));const code=hp.get("tema");if(code)unpackTheme(code).then(t=>{addCustom(t);saveCustoms();themeId=t.id;save("arenabio.theme",themeId);const g=hp.get("jogo");if(GAMES.some(x=>x.id===g)&&gameOk(GAMES.find(x=>x.id===g),t)){pinned={g,m:t.id};save("arenabio.pin",pinned)}fillTeacherSelects();renderHome();renderCustom()}).catch(()=>{})}
 
-function renderProf(){const need=!inClaude&&!unlocked;$("#lock").classList.toggle("hidden",!need);$("#profBody").classList.toggle("hidden",need);
+function renderProf(){const need=!inClaude&&!unlocked;if(!need)fillPk();$("#lock").classList.toggle("hidden",!need);$("#profBody").classList.toggle("hidden",need);
  $("#logoutRow").classList.toggle("hidden",inClaude);if(!inClaude)$("#gImpBox").open=true;
  $("#srvIn").value=srvUrl;$("#srvSt").textContent=inClaude?"Dentro do Claude o ranking online não funciona. Aqui você gera os temas; depois publique pela versão instalada (GitHub Pages).":srvUrl?(online?"Conectado: os pontos de todos os computadores vão para a sua planilha.":"Configurado. Toque em Testar para conferir a conexão."):"Ainda não configurado: cada computador guarda o próprio ranking.";
  if(need)setTimeout(()=>$("#lockK").focus(),50)}
