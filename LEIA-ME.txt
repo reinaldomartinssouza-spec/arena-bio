@@ -37,3 +37,33 @@ USO NO DIA A DIA
 
 ATUALIZAR O APP: troque o index.html no GitHub. Os computadores pegam a versão nova
 quando abrirem o app com internet.
+
+=====================================================================
+ATUALIZAR O SERVIDOR DA PLANILHA PARA A VERSÃO 2 (dezembro de 2026)
+=====================================================================
+A versão 2 liga: relatórios de todos os computadores, lista de alunos
+para todos, avatar no ranking, temporadas e o JOGO AO VIVO com QR Code.
+O endereço (/exec) NÃO muda.
+
+1. Abra script.google.com com a conta reinaldo.martins.souza@educacao.mg.gov.br
+   e entre no projeto "Arena Bio Ranking".
+   (Se o Google mostrar "Página não encontrada", use uma janela anônima
+   com só essa conta conectada.)
+2. Apague todo o código e cole o conteúdo de planilha/codigo-da-planilha.gs.
+3. No topo do código, preencha:
+   const CHAVE_PROFESSOR = 'sua senha da Área do professor';
+   const PLANILHA_ID = '1bYf2triAc69dk7pLTjgG5eVjCW4hcbtGmmaO5bv8bIg';
+4. Salve (Ctrl+S).
+5. Implantar > Gerenciar implantações > lápis (editar) > Versão: Nova versão > Implantar.
+   Se pedir autorização de novo, autorize com a mesma conta.
+6. Pronto. Na Área do professor, a caixa "Ranking online" passa a mostrar
+   "Servidor da planilha: versão 2".
+
+NOVIDADES DA VERSÃO 3 DO APP
+- Alunos: avatar, medalhas, ofensiva de dias seguidos, revanche no fim do jogo,
+  desafio da semana (o jogo destacado pelo professor), entrar no jogo ao vivo.
+- Professor: relatórios (perguntas mais erradas e desempenho por aluno, em PDF),
+  notas da participação em PDF, temporadas por bimestre, lista de alunos por turma,
+  editor de perguntas, cópia de segurança e jogo ao vivo com QR Code.
+- Conteúdo: temas de 8º, 9º e Ensino Médio e perguntas com imagem.
+- Sala: botão de som e modo projetor no topo da tela.

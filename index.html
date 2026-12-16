@@ -108,6 +108,125 @@ div.tb{grid-template-columns:repeat(auto-fit,minmax(min(46%,150px),1fr))!importa
 .rk-turma .li{border-top:1px solid var(--line)}
 #rkPdf{padding:8px 14px;font-size:14px}
 .player select{width:100%}
+
+/* ===== v3: perfil, medalhas, ao vivo, projetor ===== */
+.avbtn{flex:none;width:56px;height:56px;border-radius:50%;font-size:30px;padding:0;background:var(--bg)!important;border:3px solid var(--lime)!important;box-shadow:none;line-height:1}
+.avpick{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px;padding:8px;background:var(--bg);border-radius:14px}
+.avpick button{width:46px;height:46px;font-size:26px;padding:0;border-radius:12px;background:var(--card)!important;border:2px solid var(--line)!important;box-shadow:none}
+.avpick button.sel{border-color:var(--coral)!important}
+#pNameSel{min-height:44px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700}
+.jvrow{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.jvrow #jvBox{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.jvrow #jvBox.hidden{display:none}
+#jvCode{width:110px;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--bg);color:var(--ink);font:800 22px "Baloo 2",sans-serif;letter-spacing:4px;text-align:center}
+.mecard{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:14px 16px;margin:-8px 0 22px}
+.me-top{display:flex;align-items:center;gap:12px}
+.me-av{font-size:38px;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:var(--bg)}
+.me-t{flex:1;display:grid}.me-t b{font:800 20px "Baloo 2",sans-serif}.me-t small{color:var(--soft);font-weight:700}
+.me-fire{font:800 16px "Baloo 2",sans-serif;background:linear-gradient(#ff9a3d,#ff5a3c);color:#fff;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.me-fire b{font-size:22px}.me-fire.off{background:var(--line);color:var(--soft)}
+.me-med{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.md{width:38px;height:38px;display:grid;place-items:center;font-size:22px;border-radius:50%;background:var(--bg);filter:grayscale(1);opacity:.35}
+.md.on{filter:none;opacity:1;background:color-mix(in srgb,var(--lime) 40%,transparent);box-shadow:0 0 0 2px var(--lime)}
+.me-more summary{cursor:pointer;font-weight:800;color:var(--soft);font-size:14px}
+.me-more ul{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px}
+.me-more li{display:grid;grid-template-columns:32px 1fr;column-gap:8px;align-items:center;padding:6px 8px;border-radius:12px;background:var(--bg);opacity:.55}
+.me-more li.on{opacity:1}.me-more li span{grid-row:span 2;font-size:24px}.me-more li small{color:var(--soft)}
+.hctl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.hbtn{background:rgba(255,255,255,.12)!important;color:#eef8e6!important;border:2px solid rgba(255,255,255,.25)!important;border-radius:999px;padding:6px 14px;font-size:14px;box-shadow:none}
+.hbtn[aria-pressed=true]#projBtn{background:var(--lime)!important;color:#0e3b2c!important}
+.wk{list-style:none;padding:0;margin:0;display:grid;gap:2px}.wk li{display:flex;gap:6px;align-items:center;font-weight:700}.wk b{margin-left:auto;padding-left:12px}
+.tcard.mine{box-shadow:0 0 0 3px var(--lime),var(--shadow)}
+.rav{font-style:normal;margin-right:6px}
+.rrev{font-weight:800;color:var(--coral);margin:4px 0}
+.rmedal{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:10px 0;padding:10px;border-radius:16px;background:color-mix(in srgb,var(--lime) 25%,transparent)}
+.nmed{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:999px;padding:6px 14px;animation:medPop .6s cubic-bezier(.3,1.6,.6,1) both}
+.nmed i{font-style:normal;font-size:26px}
+@keyframes medPop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+.qimg{display:flex;justify-content:center;margin:-4px 0 16px}
+.qimg svg{width:min(100%,380px);height:auto;max-height:240px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.rtab{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+.rtab th{text-align:left;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:6px;border-bottom:2px solid var(--line)}
+.rtab td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.rtab td b{margin-left:6px}
+.repout{max-height:420px;overflow:auto}
+.pbar{display:inline-block;width:70px;height:8px;border-radius:6px;background:var(--line);vertical-align:middle;overflow:hidden}
+.pbar i{display:block;height:100%}.pbar.low i{background:#e0533a}.pbar.mid i{background:#e0a400}.pbar.hi i{background:#21915a}
+i.nv{font-style:normal}
+.edbase{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.edbase .small{flex:1 1 100%;margin:0}
+.edf{display:grid;gap:8px;margin:10px 0;padding:12px;border-radius:14px;background:var(--bg);border:2px solid var(--lime);flex:1 1 100%}
+.edf label{display:grid;gap:4px;font-weight:800;font-size:13px;color:var(--soft)}
+.edf input,.edf textarea,.edf select{border:2px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);color:var(--ink);font:inherit}
+.edf .okl input{border-color:#21915a}
+.edg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px}
+.rv li:has(.edf){flex-wrap:wrap}
+.rv li button[data-a=eq]{background:transparent!important;color:var(--ink)!important;border:2px solid var(--line)!important;flex:none}
+.qimg{flex:1 1 100%;width:100%}
+.lvbox.off{opacity:.75}
+.filebtn{display:inline-flex;align-items:center;cursor:pointer;border-radius:999px;padding:10px 18px;font-weight:800;border:2px solid var(--line)}
+.sehist{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:14px}
+/* ---- tela ao vivo ---- */
+.livebox{min-height:70vh}
+.lv-lobby{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:800px){.lv-lobby{grid-template-columns:1fr}}
+.lv-join{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:22px;text-align:center}
+.lv-qr{display:grid;place-items:center;margin:10px auto;background:#fff;border-radius:16px;padding:14px;width:fit-content}
+.lv-qr img,.lv-qr canvas{width:min(62vw,260px)!important;height:auto!important}
+.lv-k{font-weight:800;color:var(--soft);margin:4px 0}.lv-url{font-weight:800;word-break:break-all;margin:4px 0 10px}
+.lv-code{font:800 clamp(54px,9vw,110px)/1 "Baloo 2",sans-serif;letter-spacing:.12em;color:var(--coral)}
+.lv-side{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:22px}
+.lv-cnt{font-size:20px;font-weight:800}.lv-cnt b{font:800 40px "Baloo 2",sans-serif;color:var(--coral)}
+.lv-pl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;max-height:40vh;overflow:auto}
+.lv-pl span{background:var(--bg);border-radius:999px;padding:6px 12px;font-weight:800;animation:medPop .4s both}
+.lv-q{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:clamp(14px,3vw,30px)}
+.lv-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lv-badge{background:var(--bg);border-radius:999px;padding:8px 16px;font-weight:800}
+.lv-timer{font:800 clamp(40px,6vw,72px)/1 "Baloo 2",sans-serif;color:#fff;background:var(--coral);border-radius:50%;width:1.6em;height:1.6em;display:grid;place-items:center}
+.lv-qt{font:800 clamp(24px,3.6vw,44px)/1.2 "Baloo 2",sans-serif;text-align:center;margin:18px 0}
+.lv-img svg{max-height:30vh}
+.lv-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.lv-o{background:var(--c);color:#fff;border-radius:18px;padding:18px;font:800 clamp(18px,2.4vw,30px)/1.2 "Baloo 2",sans-serif;display:flex;gap:14px;align-items:center;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.lv-o span,.lv-sb button span{font-size:1.2em;opacity:.9}
+.lv-bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;height:min(36vh,300px);margin:10px 0}
+.lv-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;text-align:center;opacity:.55}
+.lv-bar.ok{opacity:1}.lv-bar b{font:800 26px "Baloo 2",sans-serif}
+.lv-bar i{display:block;background:var(--c);border-radius:12px 12px 0 0;min-height:6px}
+.lv-bar span{background:var(--c);color:#fff;font-weight:800;padding:8px;border-radius:0 0 12px 12px;font-size:clamp(13px,1.5vw,18px)}
+.lv-ex{text-align:center;font-weight:700;color:var(--soft);font-size:18px}
+.lv-rank{max-width:560px;margin:0 auto 14px}.lv-rank h3{text-align:center}
+.lv-rank ol{margin:0;padding:0;list-style:none;counter-reset:r;display:grid;gap:6px}
+.lv-rank li{counter-increment:r;display:flex;gap:10px;align-items:center;background:var(--bg);border-radius:14px;padding:10px 14px;font-weight:800;font-size:20px}
+.lv-rank li::before{content:counter(r)"º";color:var(--coral);font-family:"Baloo 2",sans-serif}
+.lv-rank li b{margin-left:auto}
+.lv-end{text-align:center}.lv-end h2{font-size:40px}
+.lv-pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;max-width:720px;margin:10px auto}
+.lv-pod>div{background:var(--card);border-radius:20px 20px 0 0;box-shadow:var(--shadow);padding:14px 8px;display:grid;gap:4px;justify-items:center}
+.lv-pod .p1{min-height:240px;background:linear-gradient(#ffe27a,#e9b824)}.lv-pod .p2{min-height:190px;background:linear-gradient(#eef2f4,#aab4bd)}.lv-pod .p3{min-height:160px;background:linear-gradient(#f3c79c,#c97c3c)}
+.lv-pod .av{font-size:44px}.lv-pod b{font:800 20px "Baloo 2",sans-serif;color:#1d2b26;overflow-wrap:anywhere}.lv-pod em{font-style:normal;font-weight:800;color:#1d2b26}.lv-pod i{font:800 34px "Baloo 2",sans-serif;font-style:normal;color:#1d2b26}
+.lv-all{max-width:520px;margin:12px auto;text-align:left;font-weight:700}.lv-all b{float:right}
+.lv-st{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:24px;text-align:center;max-width:560px;margin:0 auto}
+.lv-st .av{font-size:64px}.lv-st h2{font-size:32px}
+.lv-st.good{background:linear-gradient(#2fb36b,#21915a);color:#fff}.lv-st.badr{background:linear-gradient(#ef6b55,#d2492a);color:#fff}
+.lv-st.good .small,.lv-st.badr .small{color:#fff}
+.lv-gain{font:800 48px "Baloo 2",sans-serif;margin:4px 0}
+.lv-sq{font-size:20px!important;margin:6px 0 14px}
+.lv-sb{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lv-sb button{background:var(--c)!important;color:#fff!important;min-height:110px;border-radius:18px;font:800 18px/1.2 "Baloo 2",sans-serif;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.lv-sb button:disabled{opacity:.35}.lv-sb button.pick{opacity:1;outline:5px solid #fff;outline-offset:-9px}
+/* ---- modo projetor ---- */
+body.proj .wrap{max-width:min(1500px,96vw)}
+body.proj .q{font-size:clamp(28px,3.6vw,48px)!important}
+body.proj .qo{font-size:clamp(20px,2.2vw,30px)!important;min-height:100px}
+body.proj .qo .sh{font-size:1.2em}
+body.proj .small{font-size:18px}
+body.proj .fb{font-size:24px}
+body.proj .timer{height:22px}
+body.proj #ring{transform:scale(1.5);transform-origin:top right}
+body.proj .tb-t b{font-size:44px}body.proj .tb-t span{font-size:20px}
+body.proj .li .n{font-size:22px}body.proj .li .s{font-size:28px}
+body.proj .qimg svg{max-height:340px;width:min(100%,520px)}
+body.proj .pr-b span{font-size:30px}
 </style>
 </head>
 <body data-s="home">
@@ -144,6 +263,7 @@ body[data-s=play] header{display:none}
     <button data-go="rank">Ranking</button>
     <button data-go="prof">Professor</button>
    </nav>
+   <div class="hctl"><button id="sndBtn" type="button" class="hbtn">🔊 Som ligado</button><button id="projBtn" type="button" class="hbtn" aria-pressed="false">📽️ Modo projetor</button></div>
    <button id="installBtn" class="inst hidden">Instalar app neste computador</button>
   </div>
   <div class="mwrap"><img class="mascot" alt="Mascote do Arena Bio: um microscópio sorridente ao lado de uma célula e de uma fita de DNA" width="197" height="169" id="mascot"></div>
@@ -170,11 +290,15 @@ main{padding-block:24px 48px}
 
 <section id="s-home">
  <div class="player">
-  <label>Seu nome<input id="pName" maxlength="30" autocomplete="off" placeholder="Ex.: Ana Clara"></label>
+  <button id="pAv" class="avbtn" type="button" aria-label="Escolher avatar">🙂</button>
   <label>Turma<select id="pTurma"><option value="">Escolha a turma</option></select></label>
+  <label>Seu nome<input id="pName" maxlength="30" autocomplete="off" placeholder="Ex.: Ana Clara"><select id="pNameSel" class="hidden"></select></label>
+  <div id="avPick" class="avpick hidden"></div>
   <p class="who" id="pWho">Preencha nome e turma para seus pontos entrarem no ranking.</p>
+  <div class="jvrow"><button id="jvOpen" class="ghost" type="button">📡 Jogo ao vivo</button><div id="jvBox" class="hidden"><input id="jvCode" inputmode="numeric" maxlength="4" placeholder="Código" aria-label="Código da sala"><button id="jvGo" type="button">Entrar</button><span class="small" id="jvMsg" role="status"></span></div></div>
  </div>
- <div class="pinb hidden" id="pinBox"><div><p class="small">Jogo da aula, escolhido pelo professor</p><h3 id="pinTxt"></h3></div><div class="row" style="margin:0"><button id="pinPlay">Jogar agora</button><button id="pinClose" class="ghost" aria-label="Remover destaque">Remover</button></div></div>
+ <div id="meCard" class="mecard hidden"></div>
+ <div class="pinb hidden" id="pinBox"><div><p class="small">🏆 Desafio da semana · escolhido pelo professor</p><h3 id="pinTxt"></h3><div id="pinWeek"></div></div><div class="row" style="margin:0"><button id="pinPlay">Jogar agora</button><button id="pinClose" class="ghost" aria-label="Remover destaque">Remover</button></div></div>
  <div id="stepTheme">
   <h2 class="sec-title">1. Escolha o tema</h2>
   <p class="small step-hint">Toque no tema que você quer revisar. Depois você escolhe o jogo.</p>
@@ -331,12 +455,16 @@ main{padding-block:24px 48px}
 .code{display:block;margin:14px auto;max-width:560px;padding:12px;border-radius:12px;background:var(--bg);border:2px dashed var(--line);font:700 14px ui-monospace,monospace;overflow-wrap:anywhere}
 .result .row{justify-content:center;margin-top:16px}
 </style>
+<section id="s-live" class="hidden"><div id="liveBox" class="livebox"></div></section>
+
 <section id="s-result" class="hidden">
  <div class="result">
   <img class="trophy" id="trophyImg" alt="">
   <h2 id="rTitle" style="font-size:30px">Fim de jogo!</h2>
   <div class="big" id="rScore">0</div>
   <p id="rMsg"></p>
+  <p id="rRev" class="rrev"></p>
+  <div id="rMedal" class="rmedal hidden"></div>
   <p class="small" style="margin-top:18px">Jogando em outro aparelho? Envie este código ao professor para entrar no ranking da turma:</p>
   <code class="code" id="rCode"></code>
   <div class="row">
@@ -371,7 +499,7 @@ main{padding-block:24px 48px}
 <section id="s-rank" class="hidden">
  <h2 class="sec-title">Ranking</h2>
  <div class="tabs" id="rankTabs"></div>
- <div class="filters"><label for="fTurma" class="small" style="margin:0">Turma</label><select id="fTurma"></select><label for="fTema" class="small" style="margin:0">Tema</label><select id="fTema"></select></div>
+ <div class="filters"><label for="fTurma" class="small" style="margin:0">Turma</label><select id="fTurma"></select><label for="fTema" class="small" style="margin:0">Tema</label><select id="fTema"></select><label for="fSeason" class="small" style="margin:0">Temporada</label><select id="fSeason"></select></div>
  <div class="podium" id="podium"></div>
  <p class="small" id="rankSt" role="status"></p>
  <div class="list" id="rankList"></div>
@@ -415,7 +543,45 @@ main{padding-block:24px 48px}
    <div class="row"><button id="gGo">Gerar jogos</button></div>
    <div class="msg" id="gMsg" role="status"></div>
    <div id="gList"></div>
+   <div class="edbase"><label class="glab">Editar um tema pronto<select id="edBase"></select></label><button id="edCopy" class="ghost" type="button">Criar cópia editável</button><p class="small">A cópia aparece em “Seus temas”. Lá você edita, cria e apaga perguntas e escolhe o nível de cada uma.</p></div>
    <details id="gImpBox"><summary>Importar tema de outro aparelho</summary><p class="small" style="margin-top:8px">Cole o código do tema (começa com TEMA1- ou TEMA0-).</p><textarea id="gImp" rows="3"></textarea><div class="row"><button id="gImpBtn">Importar tema</button></div></details>
+  </div>
+  <div class="pbox lvbox" id="lvBox">
+   <h3>📡 Jogo ao vivo (com QR Code)</h3>
+   <p>Os alunos entram pelo celular lendo o QR Code da tela e respondem ao mesmo tempo. Quem acerta mais rápido ganha mais pontos, com placar ao vivo no projetor.</p>
+   <div class="tsel"><label>Tema<select id="lvTema"></select></label><label>Nível<select id="lvL"><option value="0">Misturado</option><option value="1">Fácil</option><option value="2">Médio</option><option value="3">Difícil</option></select></label><label>Perguntas<select id="lvN"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></label><label>Tempo por pergunta<select id="lvT"><option value="15">15 s</option><option value="20" selected>20 s</option><option value="30">30 s</option></select></label></div>
+   <div class="row"><button id="lvNew">Abrir sala</button></div><p class="small" id="lvNeed"></p><div class="msg" id="lvMsg" role="status"></div>
+  </div>
+  <div class="pbox">
+   <h3>👥 Alunos das turmas</h3>
+   <p>Cole a lista de nomes da turma (um por linha). Com a lista salva, o aluno escolhe o próprio nome e não consegue inventar outro, e o ranking fica sem nomes repetidos.</p>
+   <div class="tsel"><label>Turma<select id="alTurma"></select></label></div>
+   <label class="glab">Nomes (um por linha)<textarea id="alTxt" rows="6" placeholder="Ana Clara Souza&#10;Bruno Henrique&#10;..."></textarea></label>
+   <div class="row"><button id="alSave">Salvar lista</button></div><div class="msg" id="alMsg" role="status"></div>
+  </div>
+  <div class="pbox">
+   <h3>📊 Relatórios</h3>
+   <p>Veja quais perguntas a turma mais erra, para retomar em aula, e o desempenho de cada aluno.</p>
+   <div class="tsel"><label>Relatório<select id="repTipo"><option value="q">Perguntas mais erradas</option><option value="a">Desempenho por aluno</option></select></label><label>Turma<select id="repTurma"></select></label><label>Tema<select id="repTema"></select></label></div>
+   <div class="row"><button id="repGo">Ver relatório</button><button id="repPdf" class="ghost">Baixar em PDF</button></div><div class="msg" id="repMsg" role="status"></div><div id="repOut" class="repout"></div>
+  </div>
+  <div class="pbox">
+   <h3>📝 Notas da participação</h3>
+   <p>Transforme os pontos em nota do bimestre e baixe a lista em PDF.</p>
+   <div class="tsel"><label>Turma<select id="ntTurma"></select></label><label>Nota máxima<input id="ntMax" type="number" min="0.5" max="100" step="0.5" value="2"></label><label>Critério<select id="ntCrit"><option value="prop">Proporcional ao 1º colocado da turma</option><option value="par">Meta de partidas jogadas</option></select></label><label id="ntMetaL" class="hidden">Meta de partidas<input id="ntMeta" type="number" min="1" max="200" value="10"></label></div>
+   <div class="row"><button id="ntPdf">Baixar notas em PDF</button><button id="ntSave" class="ghost">Salvar critério</button></div><div class="msg" id="ntMsg" role="status"></div><div id="ntOut" class="repout"></div>
+  </div>
+  <div class="pbox">
+   <h3>📅 Temporada (bimestre)</h3>
+   <p id="seNow"></p>
+   <p>Ao começar uma nova temporada, o ranking volta a zero para todos, mas os pontos antigos ficam guardados e podem ser vistos no Ranking, em “Temporada”.</p>
+   <div class="tsel"><label>Nome da nova temporada<input id="seNome" maxlength="40" placeholder="Ex.: 1º bimestre de 2027"></label></div>
+   <div class="row"><button id="seNew">Começar nova temporada</button></div><div class="msg" id="seMsg" role="status"></div><ul id="seHist" class="sehist"></ul>
+  </div>
+  <div class="pbox">
+   <h3>💾 Cópia de segurança</h3>
+   <p>Baixe tudo (pontuações, temas criados, listas de alunos e configurações) num arquivo. Se algo acontecer, é só restaurar.</p>
+   <div class="row"><button id="bkSave">Baixar cópia de segurança</button><label class="ghost filebtn">Restaurar cópia<input id="bkFile" type="file" accept=".json,application/json" hidden></label></div><div class="msg" id="bkMsg" role="status"></div>
   </div>
   <div class="pbox">
    <h3>Receber códigos dos alunos</h3>
@@ -427,6 +593,7 @@ main{padding-block:24px 48px}
   <div class="pbox">
    <h3>Ranking online</h3>
    <p id="srvSt"></p>
+   <p class="small" id="srvV"></p>
    <label class="glab">Endereço do servidor (Google Apps Script)<input id="srvIn" inputmode="url" placeholder="https://script.google.com/macros/s/.../exec"></label>
    <div class="row"><button id="srvTest">Testar e salvar</button><button id="srvLink" class="ghost">Copiar link de configuração</button></div>
    <div class="msg" id="srvMsg" role="status"></div>
@@ -964,6 +1131,205 @@ ecologia:[{t:"Cadeia alimentar, do produtor ao último consumidor",s:["Capim","G
  {t:"Níveis de organização em ecologia, do menor para o maior",s:["Indivíduo","População","Comunidade","Ecossistema","Biosfera"]},
  {t:"Etapas do ciclo da água",s:["A água dos rios e mares evapora","O vapor se condensa e forma nuvens","A chuva cai (precipitação)","A água infiltra no solo e escorre de volta aos rios"]}]};
 for(const t of THEMES)t.seqs=SEQS[t.id]||[];
+/* ===== temas por série (8º, 9º e Ensino Médio) ===== */
+THEMES.push(
+{id:"energia",nome:"Energia e eletricidade",ano:"8º ano",
+quiz:[
+["Qual destas é uma fonte de energia renovável?",["Energia solar","Petróleo","Carvão mineral","Gás natural"],"Fontes renováveis se recompõem na natureza, como o sol, o vento e a água dos rios.",1],
+["Qual aparelho transforma energia elétrica em energia luminosa?",["Lâmpada","Ventilador","Liquidificador","Pilha"],"A lâmpada recebe eletricidade e emite luz.",1],
+["Os materiais que deixam a corrente elétrica passar com facilidade são chamados de:",["Condutores","Isolantes","Fusíveis","Ímãs"],"Metais como o cobre são bons condutores; por isso os fios são de cobre.",1],
+["Qual destes materiais é um isolante elétrico?",["Borracha","Cobre","Alumínio","Ferro"],"A borracha dificulta a passagem da corrente; por isso cobre os fios.",1],
+["A maior parte da eletricidade gerada no Brasil vem de:",["Usinas hidrelétricas","Usinas nucleares","Pilhas","Usinas a carvão"],"O Brasil tem muitos rios, e as hidrelétricas usam a força da água.",1],
+["Qual aparelho costuma gastar mais energia em uma casa?",["Chuveiro elétrico","Carregador de celular","Lâmpada de LED","Rádio"],"O chuveiro tem potência alta, por isso pesa na conta de luz.",1],
+["Em um circuito em série, se uma lâmpada queimar:",["Todas as outras apagam","Só ela apaga","As outras ficam mais fortes","Nada muda"],"No circuito em série há um único caminho para a corrente; se ele se rompe, a corrente para.",2],
+["Nas casas, as tomadas e lâmpadas são ligadas em paralelo porque:",["Cada aparelho funciona de forma independente","Gasta menos fio","A corrente fica igual a zero","Assim nenhum aparelho liga"],"No paralelo, cada aparelho tem o seu próprio caminho para a corrente.",2],
+["A unidade usada para medir o consumo de energia na conta de luz é o:",["Quilowatt-hora (kWh)","Volt (V)","Metro (m)","Grau Celsius (°C)"],"O kWh indica quanta energia foi usada ao longo do tempo.",2],
+["Em uma usina eólica, a energia elétrica é gerada a partir do:",["Vento","Calor do Sol","Urânio","Carvão"],"O vento gira as pás, que movem um gerador.",2],
+["Qual a transformação de energia que acontece em uma pilha?",["Química em elétrica","Elétrica em luminosa","Térmica em química","Sonora em elétrica"],"Reações químicas dentro da pilha produzem a corrente elétrica.",2],
+["Por que é perigoso soltar pipa perto de fios elétricos?",["A linha pode conduzir eletricidade e causar choque","Os fios são frios demais","O vento para perto dos fios","A pipa atrai raios de sol"],"Linhas molhadas ou com cerol podem conduzir a corrente até a pessoa.",2],
+["Um chuveiro de 5.000 W ligado por 1 hora consome:",["5 kWh","50 kWh","0,5 kWh","5.000 kWh"],"5.000 W são 5 kW; 5 kW × 1 h = 5 kWh.",3],
+["Qual é a vantagem de trocar lâmpadas incandescentes por lâmpadas de LED?",["O LED transforma mais energia em luz e menos em calor","O LED só funciona de dia","O LED gasta mais energia","O LED não precisa de eletricidade"],"Lâmpadas incandescentes perdem muita energia como calor.",3],
+["Por que as hidrelétricas, mesmo usando fonte renovável, causam impacto ambiental?",["Alagam grandes áreas e alteram rios e ecossistemas","Soltam fumaça tóxica","Gastam petróleo para funcionar","Produzem lixo radioativo"],"A represa inunda matas e muda a vida dos peixes e das comunidades próximas.",3],
+["Num circuito, o fusível ou o disjuntor serve para:",["Interromper a corrente quando ela fica alta demais","Aumentar a voltagem","Guardar energia","Transformar luz em eletricidade"],"Eles protegem a instalação contra superaquecimento e incêndios.",3],
+["Qual destas fontes de energia NÃO depende, direta ou indiretamente, do Sol?",["Nuclear","Eólica","Hidrelétrica","Biomassa"],"Vento, chuva e plantas dependem do Sol; a nuclear vem do núcleo do urânio.",3],
+["Se a tensão é 220 V e a corrente é 10 A, a potência do aparelho é:",["2.200 W","22 W","230 W","210 W"],"Potência = tensão × corrente = 220 × 10 = 2.200 W.",3]],
+sorts:[
+{t:"Fonte renovável ou não renovável?",g:["Renovável","Não renovável"],i:[["Solar",0,"A luz do Sol não se esgota na escala humana."],["Eólica",0,"O vento se renova continuamente."],["Hidrelétrica",0,"A água dos rios se renova pelo ciclo da água."],["Biomassa",0,"Restos de plantas podem ser replantados."],["Petróleo",1,"Leva milhões de anos para se formar."],["Carvão mineral",1,"É um combustível fóssil."],["Gás natural",1,"Também é combustível fóssil."],["Urânio",1,"É um minério que se esgota."]]},
+{t:"Condutor ou isolante?",g:["Condutor","Isolante"],i:[["Cobre",0,"Metal usado nos fios."],["Alumínio",0,"Metal, conduz bem."],["Ferro",0,"Metal, conduz corrente."],["Água salgada",0,"Os sais dissolvidos conduzem corrente."],["Borracha",1,"Usada para cobrir fios."],["Plástico",1,"Usado em tomadas e interruptores."],["Madeira seca",1,"Dificulta a passagem da corrente."],["Vidro",1,"É um bom isolante."]]}],
+words:[["ENERGIA","Capacidade de realizar trabalho."],["CORRENTE","Movimento ordenado de cargas elétricas."],["CIRCUITO","Caminho fechado por onde passa a corrente."],["CONDUTOR","Material que deixa a corrente passar."],["ISOLANTE","Material que dificulta a corrente."],["SOLAR","Energia que vem da luz do Sol."],["EOLICA","Energia gerada pelo vento."],["PILHA","Transforma energia química em elétrica."],["FUSIVEL","Protege o circuito contra excesso de corrente."],["POTENCIA","Medida em watts (W)."]],
+seqs:[{t:"Caminho da energia numa hidrelétrica",s:["A água fica represada","A água desce pelas tubulações","A água gira as turbinas","O gerador produz eletricidade","Os fios levam a energia até as casas"]},
+{t:"Do Sol até a lâmpada acesa (energia solar)",s:["A luz do Sol chega ao painel","O painel transforma luz em eletricidade","A energia passa pelos fios","A lâmpada transforma eletricidade em luz"]}],diag:[]},
+
+{id:"astro",nome:"Sol, Terra, Lua e clima",ano:"8º ano",
+quiz:[
+["O movimento da Terra em torno de si mesma, que forma o dia e a noite, é a:",["Rotação","Translação","Precessão","Erupção"],"A rotação dura cerca de 24 horas.",1],
+["O movimento da Terra em torno do Sol, que dura cerca de um ano, é a:",["Translação","Rotação","Condensação","Fusão"],"Uma volta completa ao redor do Sol leva cerca de 365 dias.",1],
+["Qual é o satélite natural da Terra?",["Lua","Sol","Marte","Vênus"],"A Lua gira ao redor da Terra.",1],
+["A previsão do tempo informa:",["Como estará a atmosfera nos próximos dias","O clima de milhões de anos atrás","A idade das rochas","A distância até o Sol"],"Tempo é a condição da atmosfera em um momento; clima é o padrão de muitos anos.",1],
+["O aparelho que mede a temperatura do ar é o:",["Termômetro","Barômetro","Pluviômetro","Anemômetro"],"O pluviômetro mede chuva, o anemômetro mede vento e o barômetro mede pressão.",1],
+["Qual é a estrela mais próxima da Terra?",["Sol","Lua","Estrela-d'alva","Marte"],"O Sol é uma estrela; a estrela-d'alva é, na verdade, o planeta Vênus.",1],
+["Por que acontecem as estações do ano?",["Pela inclinação do eixo da Terra durante a translação","Porque a Terra se afasta muito do Sol no inverno","Porque a Lua bloqueia o Sol","Porque o Sol muda de tamanho"],"A inclinação faz cada hemisfério receber mais ou menos luz ao longo do ano.",2],
+["As fases da Lua acontecem porque:",["Vemos partes diferentes da face iluminada pelo Sol","A Lua muda de forma","A sombra da Terra cobre a Lua todo dia","A Lua tem luz própria que varia"],"Conforme a Lua gira ao redor da Terra, muda a parte iluminada que vemos.",2],
+["Um eclipse solar acontece quando:",["A Lua fica entre o Sol e a Terra","A Terra fica entre o Sol e a Lua","O Sol fica entre a Terra e a Lua","Marte cobre o Sol"],"A sombra da Lua cai sobre uma região da Terra.",2],
+["As marés dos oceanos são causadas principalmente:",["Pela atração gravitacional da Lua","Pelo vento","Pela rotação do Sol","Pelos terremotos"],"A gravidade da Lua puxa as águas dos oceanos.",2],
+["A diferença entre tempo e clima é que:",["Tempo é o estado atual da atmosfera; clima é o padrão de muitos anos","São a mesma coisa","Clima muda a cada hora","Tempo é medido em anos"],"Por isso dizemos que o Cerrado tem clima tropical, mas hoje o tempo está chuvoso.",2],
+["O aquecimento global está ligado principalmente:",["Ao aumento de gases do efeito estufa, como o gás carbônico","Ao aumento da camada de ozônio","Às fases da Lua","Ao movimento de rotação"],"A queima de combustíveis fósseis e as queimadas liberam gás carbônico.",2],
+["No solstício de verão do hemisfério Sul (dezembro):",["Acontece o dia mais longo do ano no Brasil","Dia e noite têm a mesma duração","Acontece a noite mais longa do ano","O Sol não nasce"],"O hemisfério Sul está mais voltado para o Sol nessa época.",3],
+["O efeito estufa natural é importante porque:",["Mantém a Terra aquecida o suficiente para a vida","Destrói a camada de ozônio","Esfria o planeta","Impede a chuva"],"Sem ele, a temperatura média da Terra seria muito mais baixa; o problema é o seu aumento.",3],
+["Por que no equador quase não há diferença entre as estações do ano?",["Porque recebe luz do Sol quase igual o ano todo","Porque lá não há translação","Porque a Lua fica sempre por cima","Porque não há atmosfera"],"Perto do equador os raios solares chegam quase perpendiculares o ano inteiro.",3],
+["Um eclipse lunar só pode acontecer na fase de:",["Lua cheia","Lua nova","Quarto crescente","Quarto minguante"],"É quando Terra fica entre o Sol e a Lua, e a Lua está com a face iluminada voltada para nós.",3],
+["Massas de ar frio que chegam do sul ao Brasil costumam provocar:",["Queda de temperatura e mudança do tempo","Aumento da temperatura","Eclipses","Marés altas"],"As frentes frias trazem chuva e depois tempo frio e seco.",3],
+["Desmatar grandes áreas da Amazônia pode diminuir as chuvas em outras regiões porque:",["As árvores liberam vapor de água que forma os chamados rios voadores","As árvores bloqueiam o Sol","Sem árvores a Terra gira mais rápido","As árvores produzem gelo"],"A transpiração da floresta leva umidade para o Centro-Oeste e o Sudeste.",3]],
+sorts:[
+{t:"Tempo ou clima?",g:["Tempo","Clima"],i:[["Hoje está chovendo",0,"Descreve o momento."],["Amanhã vai fazer 30 °C",0,"Previsão para um dia."],["Está ventando agora",0,"Condição atual."],["Frente fria chegando nesta semana",0,"Situação dos próximos dias."],["O Cerrado tem verão chuvoso e inverno seco",1,"Padrão de muitos anos."],["A Amazônia é quente e úmida o ano todo",1,"Característica que se repete."],["O Sul do Brasil tem invernos frios",1,"Padrão observado por décadas."],["O sertão tem chuvas irregulares",1,"Característica do clima semiárido."]]},
+{t:"Rotação ou translação?",g:["Rotação","Translação"],i:[["Dia e noite",0,"A Terra gira em torno de si."],["Dura cerca de 24 horas",0,"Uma volta completa no próprio eixo."],["O Sol parece nascer no leste",0,"Efeito da rotação."],["Fusos horários",0,"Cada região recebe luz numa hora diferente."],["Estações do ano",1,"Junto com a inclinação do eixo."],["Dura cerca de 365 dias",1,"Uma volta ao redor do Sol."],["Ano bissexto",1,"Ajuste das 6 horas extras da translação."],["Órbita ao redor do Sol",1,"Caminho da Terra em torno do Sol."]]}],
+words:[["ROTACAO","Movimento da Terra em torno de si mesma."],["TRANSLACAO","Movimento da Terra ao redor do Sol."],["ECLIPSE","Quando um astro encobre outro."],["SOLSTICIO","Dia mais longo ou mais curto do ano."],["EQUINOCIO","Dia e noite com a mesma duração."],["CLIMA","Padrão do tempo por muitos anos."],["ESTUFA","Efeito que mantém a Terra aquecida."],["MARE","Subida e descida do nível do mar."],["LUA","Satélite natural da Terra."],["ORBITA","Caminho de um astro ao redor de outro."]],
+seqs:[{t:"Fases da Lua, começando pela Lua nova",s:["Lua nova","Quarto crescente","Lua cheia","Quarto minguante"]},
+{t:"Estações do ano no Brasil, começando em dezembro",s:["Verão","Outono","Inverno","Primavera"]}],diag:[]},
+
+{id:"atomo",nome:"Átomos e transformações químicas",ano:"9º ano",
+quiz:[
+["A menor parte de um elemento químico que mantém suas características é o:",["Átomo","Tecido","Cristal","Grão"],"Toda a matéria é formada por átomos.",1],
+["As partículas com carga negativa do átomo são os:",["Elétrons","Prótons","Nêutrons","Núcleos"],"Os elétrons ficam na eletrosfera, ao redor do núcleo.",1],
+["O símbolo químico do oxigênio é:",["O","Ox","Og","Oi"],"Os símbolos vêm do nome do elemento, muitas vezes em latim.",1],
+["A tabela que organiza todos os elementos químicos se chama:",["Tabela periódica","Tabela nutricional","Tabela de Mendel","Tabela de preços"],"Ela foi organizada por Mendeleiev e depois ajustada pelo número atômico.",1],
+["A água é formada por quais elementos?",["Hidrogênio e oxigênio","Carbono e oxigênio","Sódio e cloro","Nitrogênio e hidrogênio"],"A fórmula da água é H2O: 2 hidrogênios e 1 oxigênio.",1],
+["O enferrujamento de um prego é um exemplo de:",["Transformação química","Mudança de estado físico","Mistura homogênea","Separação de mistura"],"Forma-se uma substância nova, a ferrugem.",1],
+["O número atômico de um elemento indica a quantidade de:",["Prótons no núcleo","Nêutrons","Moléculas","Átomos no corpo"],"Cada elemento tem um número atômico próprio.",2],
+["No modelo atômico de Rutherford, o átomo tem:",["Um núcleo pequeno e denso, com elétrons ao redor","Uma massa sem núcleo","Elétrons parados dentro do núcleo","Só nêutrons"],"Ele descobriu o núcleo bombardeando uma folha de ouro.",2],
+["O que se conserva em uma reação química, segundo Lavoisier?",["A massa total","A cor","O estado físico","O cheiro"],"Na natureza nada se cria, nada se perde, tudo se transforma.",2],
+["Os elementos da mesma coluna (família) da tabela periódica têm:",["Propriedades químicas parecidas","A mesma massa","O mesmo nome","A mesma cor"],"Eles têm o mesmo número de elétrons na última camada.",2],
+["O sal de cozinha (NaCl) é formado por:",["Sódio e cloro","Nitrogênio e cálcio","Sódio e carbono","Neônio e cloro"],"Na é o símbolo do sódio e Cl do cloro.",2],
+["Qual destes é um sinal de que houve uma transformação química?",["Liberação de gás e mudança de cor","Gelo derretendo","Água fervendo","Açúcar dissolvendo"],"Formação de gás, mudança de cor ou de cheiro indicam novas substâncias.",2],
+["Um átomo neutro tem 11 prótons. Quantos elétrons ele tem?",["11","22","0","5"],"No átomo neutro, o número de elétrons é igual ao de prótons.",3],
+["Se um átomo perde um elétron, ele se transforma em:",["Um íon positivo (cátion)","Um íon negativo (ânion)","Um nêutron","Outro elemento"],"Com menos elétrons, as cargas positivas ficam em maior número.",3],
+["Isótopos são átomos do mesmo elemento com diferente número de:",["Nêutrons","Prótons","Elétrons e prótons","Núcleos"],"O número de prótons não muda; por isso continua sendo o mesmo elemento.",3],
+["Na reação: hidrogênio + oxigênio → água, os reagentes são:",["Hidrogênio e oxigênio","A água","Só o oxigênio","Não há reagentes"],"Reagentes ficam antes da seta; produtos, depois.",3],
+["Queimando 12 g de carvão com 32 g de oxigênio, a massa de gás carbônico formada é:",["44 g","20 g","12 g","32 g"],"Pela lei de Lavoisier, 12 + 32 = 44 g.",3],
+["Os metais são bons condutores de eletricidade porque:",["Têm elétrons livres que se movem com facilidade","Não têm elétrons","Têm muitos nêutrons","São sempre líquidos"],"Esses elétrons livres formam a corrente elétrica.",3]],
+sorts:[
+{t:"Transformação física ou química?",g:["Física","Química"],i:[["Gelo derretendo",0,"Só muda o estado físico."],["Água fervendo",0,"Continua sendo água."],["Papel rasgado",0,"Muda só a forma."],["Açúcar dissolvido na água",0,"Dá para recuperar o açúcar."],["Ferro enferrujando",1,"Forma ferrugem, uma substância nova."],["Madeira queimando",1,"Forma cinzas e gases."],["Bolo assando",1,"Os ingredientes viram novas substâncias."],["Leite azedando",1,"Bactérias produzem novas substâncias."]]},
+{t:"Próton, elétron ou nêutron?",g:["Próton","Elétron","Nêutron"],i:[["Carga positiva",0,"Fica no núcleo."],["Define o número atômico",0,"Cada elemento tem um número próprio de prótons."],["Carga negativa",1,"Fica na eletrosfera."],["Fica na eletrosfera",1,"Gira ao redor do núcleo."],["É ganho ou perdido nos íons",1,"Por isso o íon tem carga."],["Sem carga elétrica",2,"É neutro."],["Varia nos isótopos",2,"Isótopos diferem no número de nêutrons."]]}],
+words:[["ATOMO","Menor parte de um elemento."],["PROTON","Partícula positiva do núcleo."],["ELETRON","Partícula negativa da eletrosfera."],["NEUTRON","Partícula sem carga do núcleo."],["NUCLEO","Centro do átomo."],["ISOTOPO","Mesmo elemento, nêutrons diferentes."],["MOLECULA","Átomos ligados entre si."],["REAGENTE","Substância que reage."],["PRODUTO","Substância formada na reação."],["ION","Átomo com carga elétrica."]],
+seqs:[{t:"Modelos atômicos, do mais antigo ao mais recente",s:["Dalton: esfera maciça","Thomson: pudim de passas","Rutherford: núcleo e eletrosfera","Bohr: elétrons em camadas"]},
+{t:"Do menor para o maior",s:["Elétron","Átomo","Molécula","Célula"]}],diag:[]},
+
+{id:"heranca",nome:"Hereditariedade e evolução",ano:"9º ano",
+quiz:[
+["As características passadas dos pais para os filhos são chamadas de:",["Hereditárias","Adquiridas","Climáticas","Artificiais"],"Elas são transmitidas pelos genes.",1],
+["Onde ficam guardadas as informações genéticas na célula?",["No DNA","Na parede celular","No sangue apenas","Na membrana"],"O DNA fica principalmente no núcleo, nos cromossomos.",1],
+["Quem é considerado o pai da genética, por seus estudos com ervilhas?",["Gregor Mendel","Charles Darwin","Louis Pasteur","Isaac Newton"],"Mendel cruzou ervilhas e descobriu padrões de herança.",1],
+["Quantos cromossomos tem uma célula do corpo humano?",["46","23","12","100"],"São 23 pares: metade vem do pai e metade da mãe.",1],
+["Os gametas humanos são:",["Óvulo e espermatozoide","Hemácias e plaquetas","Neurônios","Folhas e raízes"],"Cada gameta tem 23 cromossomos.",1],
+["Quem propôs a teoria da evolução por seleção natural?",["Charles Darwin","Mendel","Lamarck","Pasteur"],"Darwin publicou A Origem das Espécies em 1859.",1],
+["Um trecho do DNA que guarda a informação para uma característica é um:",["Gene","Tecido","Órgão","Nutriente"],"Os genes ficam nos cromossomos.",2],
+["Um alelo dominante:",["Manifesta a característica mesmo com uma só cópia","Só aparece com duas cópias","Nunca aparece","Só existe em plantas"],"O recessivo só aparece quando há duas cópias dele (aa).",2],
+["Na seleção natural, os indivíduos com mais chances de sobreviver e se reproduzir são os:",["Mais adaptados ao ambiente","Mais velhos","Maiores sempre","Que treinam mais"],"Eles passam suas características para mais descendentes.",2],
+["Os fósseis são importantes para a evolução porque:",["Mostram seres que viveram no passado e como mudaram","Produzem energia","Formam novas espécies","Servem de alimento"],"Eles são evidências da história da vida na Terra.",2],
+["Uma mutação é:",["Uma alteração no material genético","Uma doença sempre fatal","Um tipo de célula","Um hábito aprendido"],"Mutações geram variedade, que é a matéria-prima da evolução.",2],
+["Para Lamarck, a girafa tem pescoço longo porque:",["Esticava o pescoço e passava isso aos filhos (uso e desuso)","Nasceu por acaso","Foi criada por humanos","Comia pedras"],"Essa ideia não foi confirmada: características adquiridas não passam pelos genes.",2],
+["Cruzando dois pais Aa (heterozigotos), a chance de nascer um filho aa é:",["25%","50%","75%","0%"],"As combinações possíveis são AA, Aa, Aa e aa: 1 em 4.",3],
+["Por que irmãos dos mesmos pais não são iguais (exceto gêmeos idênticos)?",["Cada um recebe uma combinação diferente dos genes dos pais","Porque comem coisas diferentes","Porque nascem em dias diferentes","Porque os pais mudam de DNA"],"Na formação dos gametas, os genes se misturam de forma diferente.",3],
+["O uso exagerado de antibióticos pode selecionar:",["Bactérias resistentes","Vírus mais fracos","Bactérias que fazem fotossíntese","Pessoas mais altas"],"As bactérias resistentes sobrevivem e se multiplicam.",3],
+["Gêmeos idênticos têm o mesmo DNA porque:",["Vêm do mesmo óvulo fecundado que se dividiu","Vêm de dois óvulos diferentes","Têm pais diferentes","Nascem no mesmo dia"],"Já os gêmeos fraternos vêm de dois óvulos e dois espermatozoides.",3],
+["Estruturas homólogas, como o braço humano e a asa do morcego, indicam que:",["As espécies têm um ancestral comum","São a mesma espécie","Uma espécie criou a outra","Não há relação entre elas"],"Os ossos são parecidos, mesmo com funções diferentes.",3],
+["Uma nova espécie pode surgir quando populações ficam isoladas porque:",["Acumulam diferenças até não conseguirem mais se reproduzir entre si","Mudam de nome","Deixam de se alimentar","Param de ter mutações"],"Esse processo se chama especiação.",3]],
+sorts:[
+{t:"Característica hereditária ou adquirida?",g:["Hereditária","Adquirida"],i:[["Cor dos olhos",0,"Vem dos genes."],["Tipo sanguíneo",0,"Herdado dos pais."],["Cor natural do cabelo",0,"Determinada pelos genes."],["Formato do lóbulo da orelha",0,"Característica genética."],["Cicatriz",1,"Surge durante a vida."],["Músculos de academia",1,"Resultam do treino."],["Saber falar inglês",1,"É aprendido."],["Cabelo pintado",1,"Não passa para os filhos."]]},
+{t:"Ideia de Darwin ou de Lamarck?",g:["Darwin","Lamarck"],i:[["Seleção natural",0,"O ambiente seleciona os mais adaptados."],["Variação entre indivíduos",0,"Já existe antes da seleção."],["Ancestral comum",0,"Todas as espécies têm parentesco."],["Sobrevivem os mais adaptados",0,"E deixam mais descendentes."],["Lei do uso e desuso",1,"Órgãos usados se desenvolvem."],["Herança das características adquiridas",1,"Ideia não confirmada pela genética."],["Girafa esticando o pescoço",1,"Exemplo clássico de Lamarck."]]}],
+words:[["GENE","Trecho de DNA com uma informação."],["DNA","Molécula da hereditariedade."],["MENDEL","Estudou a herança com ervilhas."],["DARWIN","Propôs a seleção natural."],["MUTACAO","Alteração no material genético."],["ALELO","Forma diferente de um mesmo gene."],["FOSSIL","Vestígio de ser vivo do passado."],["GAMETA","Óvulo ou espermatozoide."],["CROMOSSOMO","Estrutura que carrega os genes."],["ESPECIE","Grupo que se reproduz entre si."]],
+seqs:[{t:"Do menor para o maior",s:["Gene","DNA (cromossomo)","Núcleo","Célula"]},
+{t:"Seleção natural em passos",s:["Os indivíduos de uma população são diferentes","O ambiente muda ou oferece desafios","Os mais adaptados sobrevivem e se reproduzem mais","Suas características ficam mais comuns na população"]}],diag:[]},
+
+{id:"bioquimica",nome:"Bioquímica e citologia",ano:"1º ano EM",
+quiz:[
+["Qual é a substância mais abundante nas células?",["Água","Proteína","Gordura","Vitamina"],"A água forma de 60% a 70% do corpo humano.",1],
+["A principal fonte de energia rápida para as células é:",["Glicose","Colesterol","Sal","DNA"],"A glicose é um carboidrato usado na respiração celular.",1],
+["As proteínas são formadas por unidades chamadas:",["Aminoácidos","Glicoses","Ácidos graxos","Nucleotídeos"],"A sequência de aminoácidos define cada proteína.",1],
+["Qual vitamina é produzida na pele com a luz do Sol?",["Vitamina D","Vitamina C","Vitamina A","Vitamina K"],"Ela ajuda a absorver cálcio para os ossos.",1],
+["As enzimas são, em geral:",["Proteínas que aceleram reações químicas","Gorduras de reserva","Sais minerais","Tipos de célula"],"Cada enzima atua em reações específicas.",1],
+["A organela que produz a maior parte do ATP da célula é a:",["Mitocôndria","Ribossomo","Lisossomo","Centríolo"],"Ali acontece a respiração celular aeróbica.",1],
+["Os lipídios têm como funções principais:",["Reserva de energia e formação das membranas","Guardar o DNA","Transportar oxigênio","Acelerar reações"],"Os fosfolipídios formam a membrana plasmática.",2],
+["A falta de ferro no organismo pode causar:",["Anemia","Escorbuto","Raquitismo","Bócio"],"O ferro faz parte da hemoglobina, que transporta oxigênio.",2],
+["A diferença básica entre DNA e RNA é que o RNA:",["Tem uracila no lugar da timina e geralmente uma fita só","Tem duas fitas sempre","Só existe em vírus","Não tem bases nitrogenadas"],"O DNA tem timina e duas fitas em dupla hélice.",2],
+["O modelo do mosaico fluido descreve:",["A membrana plasmática","O núcleo","A parede celular","O cromossomo"],"A membrana é uma bicamada de lipídios com proteínas que se movem.",2],
+["Na osmose, a água passa:",["Do meio menos concentrado para o mais concentrado","Do meio mais concentrado para o menos","Só com gasto de energia","Apenas em células vegetais"],"Por isso a salada murcha quando recebe sal.",2],
+["O retículo endoplasmático rugoso tem ribossomos e atua na:",["Produção de proteínas","Fotossíntese","Digestão de bactérias","Divisão celular"],"As proteínas seguem depois para o complexo golgiense.",2],
+["Por que uma febre muito alta pode ser perigosa para as reações do corpo?",["As enzimas podem se desnaturar e perder a função","As enzimas ficam mais rápidas para sempre","A água das células congela","O DNA vira proteína"],"O calor muda a forma das proteínas, e sua função depende da forma.",3],
+["A bomba de sódio e potássio é um exemplo de:",["Transporte ativo, com gasto de ATP","Difusão simples","Osmose","Fagocitose"],"Ela leva íons contra o gradiente de concentração.",3],
+["Se uma fita de DNA tem a sequência ATG CCA, a fita complementar é:",["TAC GGT","ATG CCA","UAC GGU","GCA TTG"],"A pareia com T e C pareia com G.",3],
+["Células do pâncreas, que produzem muitas enzimas, devem ter muito desenvolvido o:",["Retículo endoplasmático rugoso e o complexo golgiense","Cloroplasto","Vacúolo central","Parede celular"],"Essas organelas produzem e exportam proteínas.",3],
+["Na respiração celular aeróbica, a glicose é quebrada e libera:",["Gás carbônico, água e energia (ATP)","Oxigênio e glicose","Amido e proteína","Álcool e oxigênio"],"Glicose + oxigênio → gás carbônico + água + energia.",3],
+["Uma hemácia colocada em água destilada tende a:",["Inchar e estourar","Murchar","Ficar igual","Virar uma célula vegetal"],"A água entra por osmose; sem parede celular, a hemácia rompe.",3]],
+sorts:[
+{t:"Carboidrato, lipídio ou proteína?",g:["Carboidrato","Lipídio","Proteína"],i:[["Glicose",0,"Açúcar simples."],["Amido",0,"Reserva das plantas."],["Celulose",0,"Forma a parede celular vegetal."],["Glicogênio",0,"Reserva no fígado e nos músculos."],["Óleo de soja",1,"Gordura líquida."],["Colesterol",1,"Lipídio das membranas animais."],["Cera de abelha",1,"Lipídio impermeabilizante."],["Hemoglobina",2,"Transporta oxigênio."],["Queratina",2,"Forma cabelos e unhas."],["Insulina",2,"Hormônio proteico."]]},
+{t:"Transporte passivo ou ativo?",g:["Passivo","Ativo"],i:[["Difusão simples",0,"A favor do gradiente, sem gastar ATP."],["Osmose",0,"Passagem de água sem gasto de energia."],["Difusão facilitada",0,"Usa proteínas, mas não gasta ATP."],["Entrada de oxigênio na célula",0,"Por difusão."],["Bomba de sódio e potássio",1,"Gasta ATP."],["Fagocitose",1,"A célula engloba partículas grandes."],["Pinocitose",1,"Englobamento de líquidos."]]}],
+words:[["PROTEINA","Formada por aminoácidos."],["ENZIMA","Acelera reações químicas."],["LIPIDIO","Gordura, óleo ou cera."],["GLICOSE","Açúcar usado como energia."],["OSMOSE","Passagem de água pela membrana."],["ATP","Molécula que armazena energia."],["RIBOSSOMO","Fabrica proteínas."],["VITAMINA","Nutriente necessário em pouca quantidade."],["MEMBRANA","Controla o que entra e sai."],["RNA","Ácido nucleico com uracila."]],
+seqs:[{t:"Caminho de uma proteína para fora da célula",s:["O ribossomo produz a proteína","Ela passa pelo retículo endoplasmático rugoso","O complexo golgiense modifica e empacota","Uma vesícula leva até a membrana","A proteína sai da célula"]},
+{t:"Níveis de organização, do menor ao maior",s:["Átomo","Molécula","Organela","Célula","Tecido"]}],diag:[]},
+
+{id:"genetica",nome:"Genética e evolução (ENEM)",ano:"3º ano EM",
+quiz:[
+["Indivíduos com dois alelos iguais para um gene (AA ou aa) são chamados de:",["Homozigotos","Heterozigotos","Haploides","Híbridos sempre"],"Heterozigotos têm alelos diferentes (Aa).",1],
+["O conjunto de genes de um indivíduo é o:",["Genótipo","Fenótipo","Cariótipo","Ecótipo"],"O fenótipo é a característica que aparece, resultado do genótipo e do ambiente.",1],
+["A síndrome de Down é causada por:",["Um cromossomo 21 a mais","Falta de vitamina","Uma bactéria","Um vírus"],"É chamada de trissomia do 21.",1],
+["A técnica que identifica pessoas comparando o DNA é o:",["Teste de DNA (exame de paternidade)","Raio X","Hemograma","Eletrocardiograma"],"Cada pessoa tem um padrão de DNA único, exceto gêmeos idênticos.",1],
+["Os seres transgênicos são aqueles que:",["Receberam genes de outra espécie","Vivem só no mar","Não têm DNA","São sempre clones"],"Exemplo: milho com gene de bactéria resistente a insetos.",1],
+["A meiose é a divisão celular que forma:",["Gametas, com metade dos cromossomos","Células iguais à célula-mãe","Tecidos de cicatrização","Ribossomos"],"Na fecundação, o número normal de cromossomos é restabelecido.",1],
+["O daltonismo é mais comum em homens porque:",["O gene fica no cromossomo X, e eles têm só um X","Os homens enxergam menos cores por natureza","É transmitido só pelo pai","Está no cromossomo Y"],"Basta um alelo recessivo no único X para o homem ser daltônico.",2],
+["Uma pessoa com sangue tipo O pode doar para:",["Todos os tipos do sistema ABO","Só tipo AB","Só tipo A","Ninguém"],"Por não ter antígenos A nem B, é chamada doadora universal.",2],
+["Na segunda lei de Mendel, os genes para características diferentes:",["Segregam-se de forma independente","Sempre ficam juntos","Não passam para os filhos","Só atuam em plantas"],"Vale para genes em cromossomos diferentes.",2],
+["A resistência de insetos a inseticidas é explicada pela:",["Seleção de indivíduos que já eram resistentes","Vontade dos insetos de resistir","Criação de novos insetos pelo veneno","Lei do uso e desuso"],"O inseticida elimina os sensíveis, e os resistentes se multiplicam.",2],
+["A teoria sintética da evolução junta as ideias de Darwin com:",["A genética e as mutações","A astrologia","A teoria de Lamarck apenas","A química orgânica"],"Mutação, recombinação e seleção natural explicam a evolução.",2],
+["Órgãos análogos, como a asa da borboleta e a asa do pássaro, indicam:",["Convergência evolutiva: mesma função, origens diferentes","Parentesco próximo","Que são homólogos","Que vieram de mutação igual"],"Ambientes parecidos selecionaram soluções parecidas.",2],
+["Um casal Aa × Aa tem 3 filhos. A chance de os três serem aa é:",["1/64","1/4","3/4","1/16"],"Cada filho tem chance 1/4; para os três: 1/4 × 1/4 × 1/4 = 1/64.",3],
+["Um homem tipo A (IAi) e uma mulher tipo B (IBi) podem ter filhos com quais tipos sanguíneos?",["A, B, AB e O","Só AB","Só A e B","Só O"],"As combinações possíveis são IAIB, IAi, IBi e ii.",3],
+["Em um heredograma, pais normais têm um filho afetado. A doença é:",["Recessiva, e os pais são heterozigotos","Dominante, e os pais são AA","Causada só pelo ambiente","Ligada ao cromossomo Y"],"Os dois pais carregam o alelo recessivo sem manifestá-lo.",3],
+["A deriva genética tem efeito maior em populações:",["Pequenas","Muito grandes","Que não se reproduzem","De bactérias apenas"],"Em grupos pequenos, o acaso muda mais facilmente a frequência dos genes.",3],
+["A técnica CRISPR permite:",["Editar trechos específicos do DNA","Clonar animais por fotossíntese","Ver átomos ao microscópio óptico","Produzir vacinas sem proteínas"],"Funciona como uma tesoura molecular guiada por RNA.",3],
+["O isolamento reprodutivo é essencial para a especiação porque:",["Impede a troca de genes entre as populações","Aumenta a troca de genes","Elimina as mutações","Faz as populações ficarem iguais"],"Sem troca de genes, as diferenças se acumulam.",3]],
+sorts:[
+{t:"Genótipo ou fenótipo?",g:["Genótipo","Fenótipo"],i:[["Aa",0,"Combinação de alelos."],["IAIB",0,"Alelos do sistema ABO."],["XdY",0,"Genótipo de um homem daltônico."],["BB",0,"Homozigoto dominante."],["Olhos castanhos",1,"Característica observável."],["Sangue tipo AB",1,"O tipo sanguíneo é o fenótipo."],["Daltonismo",1,"Característica que se manifesta."],["Altura de uma pessoa",1,"Depende dos genes e do ambiente."]]},
+{t:"Evidência da evolução ou ideia errada?",g:["Evidência","Ideia errada"],i:[["Fósseis",0,"Registram seres do passado."],["Órgãos homólogos",0,"Indicam ancestral comum."],["Semelhanças no DNA",0,"Mostram parentesco entre espécies."],["Órgãos vestigiais",0,"Restos de estruturas de ancestrais."],["O ser vivo muda porque quer",1,"A evolução não tem intenção."],["Característica adquirida passa para os filhos",1,"Ideia de Lamarck não confirmada."],["O ser humano veio do macaco atual",1,"Humanos e macacos têm um ancestral comum."]]}],
+words:[["GENOTIPO","Conjunto de genes de um indivíduo."],["FENOTIPO","Característica que se manifesta."],["MEIOSE","Divisão que forma gametas."],["ALELO","Forma alternativa de um gene."],["MUTACAO","Fonte de novas variações."],["DERIVA","Mudança genética ao acaso."],["CLONE","Cópia genética idêntica."],["SELECAO","Mecanismo proposto por Darwin."],["HOMOZIGOTO","Tem dois alelos iguais."],["CRISPR","Técnica de edição genética."]],
+seqs:[{t:"Etapas da formação de uma nova espécie",s:["Uma população vive numa área","Uma barreira separa a população","Cada grupo sofre mutações e seleção diferentes","As diferenças se acumulam","Os grupos não conseguem mais se reproduzir entre si"]},
+{t:"Do genótipo ao fenótipo",s:["Gene no DNA","RNA mensageiro","Proteína","Característica (fenótipo)"]}],diag:[]}
+);
+
+/* ===== imagens das perguntas (desenhos em SVG) ===== */
+const QIMG={
+cel_veg:`<svg viewBox="0 0 320 200" role="img" aria-label="Desenho de uma célula"><rect x="40" y="18" width="240" height="164" rx="14" fill="#cfe9a8" stroke="#3d7a1f" stroke-width="8"/><rect x="52" y="30" width="216" height="140" rx="9" fill="#e9f7d2" stroke="#6aa83c" stroke-width="3"/><rect x="120" y="58" width="120" height="86" rx="34" fill="#bfe3f5" stroke="#4a9cc9" stroke-width="3"/><circle cx="86" cy="64" r="20" fill="#c79ae6" stroke="#7a3fb0" stroke-width="3"/><circle cx="82" cy="60" r="6" fill="#7a3fb0"/><g fill="#4fb04a" stroke="#22751f" stroke-width="2"><ellipse cx="80" cy="128" rx="17" ry="9"/><ellipse cx="250" cy="44" rx="15" ry="8" transform="rotate(-20 250 44)"/><ellipse cx="160" cy="160" rx="16" ry="8"/><ellipse cx="252" cy="152" rx="13" ry="7" transform="rotate(25 252 152)"/></g><g stroke="#1d5c1a" stroke-width="1.5"><path d="M68 128h24M70 124h20M70 132h20M152 160h16M154 156h12M154 164h12"/></g></svg>`,
+cel_mito:`<svg viewBox="0 0 320 200" role="img" aria-label="Célula animal com uma seta"><ellipse cx="160" cy="100" rx="140" ry="86" fill="#fde3cf" stroke="#c96a2b" stroke-width="5"/><circle cx="150" cy="96" r="34" fill="#c79ae6" stroke="#7a3fb0" stroke-width="3"/><circle cx="144" cy="90" r="10" fill="#7a3fb0"/><g transform="translate(232 120) rotate(-15)"><ellipse rx="34" ry="16" fill="#ff8f6b" stroke="#b5401f" stroke-width="3"/><path d="M-26 0c5-10 9 10 14 0s9 10 14 0 9 10 14 0 9 10 12 0" fill="none" stroke="#b5401f" stroke-width="3"/></g><g fill="#2f6fd6"><circle cx="80" cy="70" r="3.5"/><circle cx="92" cy="140" r="3.5"/><circle cx="200" cy="60" r="3.5"/><circle cx="104" cy="58" r="3.5"/></g><path d="M70 150c18 6 30 4 40-4" fill="none" stroke="#e0a400" stroke-width="5" stroke-linecap="round"/><g stroke="#111" stroke-width="5" stroke-linecap="round"><path d="M300 190L268 136"/><path d="M268 136l2 18M268 136l15 9"/></g></svg>`,
+cel_nucleo:`<svg viewBox="0 0 320 200" role="img" aria-label="Célula animal com uma seta"><ellipse cx="160" cy="100" rx="140" ry="86" fill="#fde3cf" stroke="#c96a2b" stroke-width="5"/><circle cx="160" cy="98" r="38" fill="#c79ae6" stroke="#7a3fb0" stroke-width="3"/><circle cx="153" cy="92" r="11" fill="#7a3fb0"/><g transform="translate(240 122) rotate(-15)"><ellipse rx="28" ry="13" fill="#ff8f6b" stroke="#b5401f" stroke-width="3"/></g><g transform="translate(78 120) rotate(20)"><ellipse rx="24" ry="11" fill="#ff8f6b" stroke="#b5401f" stroke-width="3"/></g><g fill="#2f6fd6"><circle cx="90" cy="68" r="3.5"/><circle cx="222" cy="66" r="3.5"/><circle cx="120" cy="150" r="3.5"/></g><g stroke="#111" stroke-width="5" stroke-linecap="round"><path d="M40 12L128 76"/><path d="M128 76l-17-2M128 76l-7-15"/></g></svg>`,
+pulmao:`<svg viewBox="0 0 320 200" role="img" aria-label="Órgão do corpo humano com uma seta"><path d="M160 14v58M160 72l-26 22M160 72l26 22" fill="none" stroke="#c9a8a0" stroke-width="12" stroke-linecap="round"/><g stroke="#9e2f3f" stroke-width="4"><path d="M134 82c-48-8-74 40-74 84 0 22 22 26 46 18 26-8 34-30 34-60 0-20-2-34-6-42z" fill="#f28b9b"/><path d="M186 82c48-8 74 40 74 84 0 22-22 26-46 18-26-8-34-30-34-60 0-20 2-34 6-42z" fill="#f28b9b"/></g><g fill="none" stroke="#c4566a" stroke-width="2.5"><path d="M128 100c-14 14-24 30-28 50M118 120c-10 4-18 10-24 18M192 100c14 14 24 30 28 50M202 120c10 4 18 10 24 18"/></g><g stroke="#111" stroke-width="5" stroke-linecap="round"><path d="M310 40L258 98"/><path d="M258 98l4-17M258 98l16-6"/></g></svg>`,
+cadeia:`<svg viewBox="0 0 320 120" role="img" aria-label="Cadeia alimentar: capim, gafanhoto, sapo e cobra"><g font-size="40" text-anchor="middle"><text x="34" y="62">🌱</text><text x="118" y="62">🦗</text><text x="202" y="62">🐸</text><text x="286" y="62">🐍</text></g><g stroke="#2a3b33" stroke-width="4" stroke-linecap="round" fill="none"><path d="M58 48h30M80 40l8 8-8 8M142 48h30M164 40l8 8-8 8M226 48h30M248 40l8 8-8 8"/></g><g font-size="13" font-weight="700" fill="#2a3b33" text-anchor="middle" font-family="sans-serif"><text x="34" y="100">capim</text><text x="118" y="100">gafanhoto</text><text x="202" y="100">sapo</text><text x="286" y="100">cobra</text></g></svg>`,
+filtro:`<svg viewBox="0 0 320 210" role="img" aria-label="Montagem de laboratório para separar uma mistura"><path d="M200 196V48M200 60h-34" stroke="#555" stroke-width="6" stroke-linecap="round"/><rect x="150" y="196" width="100" height="8" rx="3" fill="#555"/><path d="M96 40h120l-48 58v40h-24V98z" fill="#e8f4fb" stroke="#4a6f84" stroke-width="4" stroke-linejoin="round"/><path d="M106 46h100l-50 50z" fill="#fff" stroke="#b9a37a" stroke-width="3"/><path d="M120 54h72l-36 36z" fill="#b8865a"/><g fill="#7a5532"><circle cx="146" cy="62" r="3"/><circle cx="160" cy="70" r="3"/><circle cx="170" cy="60" r="3"/></g><path d="M128 120h56v76h-56z" fill="#eaf7ff" stroke="#4a6f84" stroke-width="4"/><path d="M130 160h52v34h-52z" fill="#9fd3f0"/><path d="M156 140v16" stroke="#6bb6e0" stroke-width="3" stroke-dasharray="4 4"/></svg>`,
+atomo3:`<svg viewBox="0 0 320 200" role="img" aria-label="Modelo de um átomo com núcleo e elétrons"><circle cx="160" cy="100" r="44" fill="none" stroke="#7a8fa3" stroke-width="2.5" stroke-dasharray="5 5"/><circle cx="160" cy="100" r="86" fill="none" stroke="#7a8fa3" stroke-width="2.5" stroke-dasharray="5 5"/><circle cx="160" cy="100" r="22" fill="#ff6b5a" stroke="#b8233a" stroke-width="3"/><text x="160" y="107" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#fff">3+</text><g fill="#2f6fd6" stroke="#123f8f" stroke-width="2"><circle cx="116" cy="100" r="9"/><circle cx="204" cy="100" r="9"/><circle cx="160" cy="14" r="9"/></g><g fill="#fff" font-family="sans-serif" font-weight="800" font-size="12" text-anchor="middle"><text x="116" y="104">−</text><text x="204" y="104">−</text><text x="160" y="18">−</text></g></svg>`,
+serie:`<svg viewBox="0 0 320 200" role="img" aria-label="Circuito com uma pilha e duas lâmpadas"><path d="M60 40h200v120H60z" fill="none" stroke="#2a3b33" stroke-width="5" stroke-linejoin="round"/><rect x="40" y="80" width="40" height="44" rx="6" fill="#ffd34d" stroke="#8a6d00" stroke-width="4"/><text x="60" y="108" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="16" fill="#5a4600">+ −</text><g><circle cx="130" cy="40" r="20" fill="#fff6b0" stroke="#c9a400" stroke-width="4"/><path d="M122 34l8 10 8-10" fill="none" stroke="#c9a400" stroke-width="3"/></g><g><circle cx="210" cy="40" r="20" fill="#fff6b0" stroke="#c9a400" stroke-width="4"/><path d="M202 34l8 10 8-10" fill="none" stroke="#c9a400" stroke-width="3"/></g><g stroke="#ffb020" stroke-width="3" stroke-linecap="round"><path d="M130 10v-6M108 18l-5-4M152 18l5-4M210 10v-6M188 18l-5-4M232 18l5-4"/></g></svg>`,
+eclipse:`<svg viewBox="0 0 320 160" role="img" aria-label="Sol, Lua e Terra alinhados"><circle cx="40" cy="80" r="56" fill="#ffd34d" stroke="#e08a00" stroke-width="4"/><text x="40" y="150" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#2a3b33">Sol</text><path d="M96 56L280 72V88L96 104z" fill="rgba(0,0,0,.08)"/><circle cx="180" cy="80" r="12" fill="#b9c0c7" stroke="#5f6b75" stroke-width="3"/><text x="180" y="120" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#2a3b33">Lua</text><path d="M186 74L280 78V82L186 86z" fill="rgba(0,0,0,.35)"/><circle cx="280" cy="80" r="28" fill="#3b8fe0" stroke="#1d5a9e" stroke-width="3"/><path d="M266 70c6-6 14-4 16 2s-6 8-10 12-10 0-8-6zM286 90c4-4 10-2 10 3s-6 6-9 4z" fill="#4fb04a"/><text x="280" y="134" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#2a3b33">Terra</text></svg>`,
+punnett:`<svg viewBox="0 0 320 200" role="img" aria-label="Quadro de cruzamento entre Aa e Aa"><g font-family="sans-serif" font-weight="800" text-anchor="middle"><text x="160" y="22" font-size="16" fill="#2a3b33">Aa × Aa</text><g font-size="20" fill="#7a3fb0"><text x="150" y="52">A</text><text x="230" y="52">a</text><text x="96" y="94">A</text><text x="96" y="164">a</text></g><g stroke="#2a3b33" stroke-width="3" fill="#f3f8ee"><rect x="112" y="62" width="76" height="62"/><rect x="190" y="62" width="76" height="62"/><rect x="112" y="126" width="76" height="62"/><rect x="190" y="126" width="76" height="62"/></g><g font-size="22" fill="#2a3b33"><text x="150" y="101">AA</text><text x="228" y="101">Aa</text><text x="150" y="165">Aa</text></g><rect x="190" y="126" width="76" height="62" fill="#ffd34d" stroke="#2a3b33" stroke-width="3"/><text x="228" y="166" font-size="28" fill="#b5482a">?</text></g></svg>`
+};
+const QIMG_QS={
+celula:[["Observe a imagem. Essa célula é animal ou vegetal?",["Vegetal, porque tem parede celular e cloroplastos","Animal, porque tem núcleo","Animal, porque tem membrana","Bacteriana, porque não tem núcleo"],"Parede celular, cloroplastos e um vacúolo grande são marcas da célula vegetal.",2,"cel_veg"],
+ ["Observe a imagem. A organela indicada pela seta é a:",["Mitocôndria","Núcleo","Ribossomo","Vacúolo"],"A mitocôndria tem formato alongado e dobras internas; ela faz a respiração celular.",2,"cel_mito"],
+ ["Observe a imagem. A estrutura indicada pela seta, que guarda o DNA, é o:",["Núcleo","Citoplasma","Lisossomo","Cloroplasto"],"O núcleo comanda a célula e guarda o material genético.",1,"cel_nucleo"]],
+corpo:[["Observe a imagem. O órgão indicado pela seta faz parte do sistema:",["Respiratório","Digestório","Nervoso","Excretor"],"São os pulmões, onde acontecem as trocas gasosas.",1,"pulmao"]],
+ecologia:[["Observe a imagem. Nessa cadeia alimentar, quem é o consumidor secundário?",["Sapo","Capim","Gafanhoto","Cobra"],"O sapo come o gafanhoto, que é o consumidor primário.",2,"cadeia"]],
+materia:[["Observe a imagem. Qual processo de separação de misturas ela mostra?",["Filtração","Destilação","Imantação","Catação"],"O papel de filtro no funil segura o sólido e deixa o líquido passar.",1,"filtro"]],
+atomo:[["Observe a imagem. Quantos elétrons tem esse átomo neutro?",["3","2","6","1"],"Há 3 prótons no núcleo (3+) e 3 elétrons na eletrosfera.",2,"atomo3"]],
+energia:[["Observe a imagem. Como as lâmpadas estão ligadas nesse circuito?",["Em série","Em paralelo","Sem ligação","Em curto-circuito"],"As lâmpadas estão no mesmo caminho da corrente, uma depois da outra.",2,"serie"]],
+astro:[["Observe a imagem. Qual fenômeno ela representa?",["Eclipse solar","Eclipse lunar","Lua cheia","Equinócio"],"A Lua está entre o Sol e a Terra, e sua sombra cai sobre a Terra.",3,"eclipse"]],
+heranca:[["Observe a imagem. Qual genótipo completa o quadro de cruzamento?",["aa","AA","Aa","AAa"],"O alelo a do pai com o alelo a da mãe forma aa: 1 chance em 4.",3,"punnett"]]};
+for(const t of THEMES){const x=QIMG_QS[t.id];if(x)t.quiz.push(...x)}
+const TICON={
+energia:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#fff3c4"/><path d="M68 10L28 68h28l-6 42 42-60H62z" fill="#ffc21a" stroke="#8a6d00" stroke-width="5" stroke-linejoin="round"/></svg>`,
+astro:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#1b2a5e"/><circle cx="44" cy="52" r="22" fill="#3b8fe0" stroke="#bfe0ff" stroke-width="3"/><path d="M34 44c6-6 14-4 16 2s-6 8-10 12-10 0-8-6z" fill="#4fb04a"/><circle cx="86" cy="80" r="11" fill="#d9dde1" stroke="#fff" stroke-width="2"/><circle cx="90" cy="30" r="3" fill="#fff"/><circle cx="24" cy="90" r="2" fill="#fff"/><circle cx="70" cy="100" r="2" fill="#fff"/></svg>`,
+atomo:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#efe1fb"/><g fill="none" stroke="#9a3fd1" stroke-width="5"><ellipse cx="60" cy="60" rx="44" ry="16"/><ellipse cx="60" cy="60" rx="44" ry="16" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="44" ry="16" transform="rotate(-60 60 60)"/></g><circle cx="60" cy="60" r="10" fill="#ff5a3c"/></svg>`,
+heranca:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#ffe0ea"/><path d="M42 14c0 30 36 30 36 46s-36 16-36 46M78 14c0 30-36 30-36 46s36 16 36 46" fill="none" stroke="#d6336c" stroke-width="6" stroke-linecap="round"/><g stroke="#2f6fd6" stroke-width="4" stroke-linecap="round"><path d="M48 28h24M52 44h16M52 76h16M48 92h24"/></g></svg>`,
+bioquimica:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#d6f5f1"/><g stroke="#0f6b62" stroke-width="5"><path d="M36 44L60 30l24 14v28L60 86 36 72z" fill="#5fd3c4"/><path d="M84 72l18 10M60 86v20M36 44L20 34"/></g><g fill="#ff5a3c"><circle cx="102" cy="82" r="8"/><circle cx="60" cy="106" r="8"/><circle cx="20" cy="34" r="8"/></g></svg>`,
+genetica:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#fde5dc"/><g font-family="sans-serif" font-weight="800" text-anchor="middle"><rect x="26" y="30" width="32" height="28" fill="#fff" stroke="#b5482a" stroke-width="4"/><rect x="62" y="30" width="32" height="28" fill="#fff" stroke="#b5482a" stroke-width="4"/><rect x="26" y="62" width="32" height="28" fill="#fff" stroke="#b5482a" stroke-width="4"/><rect x="62" y="62" width="32" height="28" fill="#ffd34d" stroke="#b5482a" stroke-width="4"/><text x="42" y="51" font-size="15" fill="#b5482a">AA</text><text x="78" y="51" font-size="15" fill="#b5482a">Aa</text><text x="42" y="83" font-size="15" fill="#b5482a">Aa</text><text x="78" y="83" font-size="15" fill="#b5482a">aa</text></g></svg>`};
+const svgUri=s=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(s);
+
 /* tema "Todos" junta tudo */
 THEMES.push({id:"todos",nome:"Todos os temas",ano:"revisão geral",quiz:THEMES.flatMap(t=>t.quiz),sorts:THEMES.flatMap(t=>t.sorts),words:THEMES.flatMap(t=>t.words),seqs:THEMES.flatMap(t=>t.seqs||[]),diag:["celula","digestorio"]});
 
@@ -990,6 +1356,7 @@ GAMES.push(
 {id:"memoria",noPartial:true,art:"cards",name:"Pares da memória",desc:"Vire as cartas e junte cada termo com o seu significado.",tag:"Jogo da memória",icon:ICON("#6a3fd1",""),start:memoria2},
 {id:"ordene",art:"steps",name:"Ordene a sequência",desc:"Coloque as etapas de cada processo na ordem certa.",tag:"Sequências e ciclos",icon:ICON("#ff6fa5",""),start:ordene},
 {id:"times",art:"teams",name:"Batalha de times",desc:"De 2 a 6 times no projetor, perguntas em rodízio e repasse. Quem fizer mais pontos vence!",tag:"Para a sala toda",icon:ICON("#2266c4",""),start:times,noRank:true},
+{id:"aovivo",art:"passa",name:"Ao vivo",desc:"Jogo ao vivo comandado pelo professor.",tag:"Ao vivo",icon:ICON("#ff5a3c",""),start:()=>{},hidden:true},
 {id:"passa",art:"passa",name:"Passa ou repassa",desc:"Times apertam o botão para pegar a pergunta, podem passar e repassar. Errou? Torta na cara!",tag:"Para a sala toda",icon:ICON("#e6283a",'<ellipse cx="32" cy="46" rx="20" ry="6" fill="#222"/><path d="M14 44a18 15 0 0 1 36 0z" fill="#fff"/><path d="M22 34a8 5 0 0 1 9-4" stroke="#e6283a" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="32" cy="14" r="5" fill="#ffd34d"/>'),start:passa,noRank:true},
 {id:"bingo",art:"bingo",name:"Bingo da turma",desc:"O professor sorteia as dicas e os alunos marcam as respostas na cartela do celular.",tag:"Para a sala toda",icon:ICON("#ff5a3c",""),start:bingo,noRank:true});
 
@@ -997,7 +1364,7 @@ GAMES.push(
 /* ================= TEMA ATUAL ================= */
 let themeId="todos";
 function TH(){return THEMES.find(t=>t.id===themeId)||THEMES[THEMES.length-1]}
-function gameOk(g,t){t=t||TH();if(g.id==="diagrama")return t.diag.length>0;if(g.id==="agrupar"||g.id==="caixa")return t.sorts.length>0;if(g.id==="toupeira")return moleRoundsOf(t).length>0;if(g.id==="caca"||g.id==="forca"||g.id==="memoria")return t.words.length>=4;if(g.id==="cruzada")return t.words.length>=5;if(g.id==="ordene")return (t.seqs||[]).length>0;if(g.id==="balao")return moleRoundsOf(t).length>0;if(g.id==="bingo")return t.quiz.length>=9;return t.quiz.length>=4}
+function gameOk(g,t){t=t||TH();if(g.id==="aovivo")return false;if(g.id==="diagrama")return t.diag.length>0;if(g.id==="agrupar"||g.id==="caixa")return t.sorts.length>0;if(g.id==="toupeira")return moleRoundsOf(t).length>0;if(g.id==="caca"||g.id==="forca"||g.id==="memoria")return t.words.length>=4;if(g.id==="cruzada")return t.words.length>=5;if(g.id==="ordene")return (t.seqs||[]).length>0;if(g.id==="balao")return moleRoundsOf(t).length>0;if(g.id==="bingo")return t.quiz.length>=9;return t.quiz.length>=4}
 function gameWhy(g){return g.id==="diagrama"?"Disponível nos temas Célula, Corpo humano e Todos":"Este tema não tem conteúdo para este jogo"}
 const TURMAS=[{t:"7º2",s:"7º ano",l:[1]},{t:"8º1",s:"8º ano",l:[1,2]},{t:"8º2",s:"8º ano",l:[1,2]},{t:"9º2",s:"9º ano",l:[2]},{t:"1º1",s:"1º ano EM",l:[2,3]},{t:"1º2",s:"1º ano EM",l:[2,3]},{t:"3º",s:"3º ano EM",l:[3]}];
 const turmaOf=t=>TURMAS.find(x=>norm(x.t)===norm(t||""));
@@ -1005,8 +1372,9 @@ const turmaLv=()=>{const x=turmaOf(player&&player.t);return x?x.l:[]};
 const lvName=l=>(Array.isArray(l)?l:[l]).filter(Boolean).map(k=>["","Fácil","Médio","Difícil"][k]).join(" e ")||"Misturado";
 const nivelOf=q=>[1,2,3].includes(q[3])?q[3]:2;
 const NIVEIS=["Misturado","Fácil","Médio","Difícil"];
-function quizFor(n,lvl){const all=TH().quiz;if(lvl===undefined)lvl=turmaLv();const L=(Array.isArray(lvl)?lvl:[lvl]).filter(Boolean);if(!L.length)return fill(shuffle(all),all,n);const dist=q=>Math.min(...L.map(l=>Math.abs(nivelOf(q)-l)));const pool=all.filter(q=>L.includes(nivelOf(q)));const rest=shuffle(all.filter(q=>!L.includes(nivelOf(q)))).sort((x,y)=>dist(x)-dist(y));const a=shuffle(pool);if(a.length<n)a.push(...rest.slice(0,n-a.length));return fill(a,all,n)}
-function fill(a,all,n){while(a.length<n)a.push(...shuffle(all));return a.slice(0,n)}
+function quizFor(n,lvl,img){const all=TH().quiz.filter(q=>img||!q[4]);if(lvl===undefined)lvl=turmaLv();const L=(Array.isArray(lvl)?lvl:[lvl]).filter(Boolean);if(!L.length)return fill(shuffle(all),all,n);const dist=q=>Math.min(...L.map(l=>Math.abs(nivelOf(q)-l)));const pool=all.filter(q=>L.includes(nivelOf(q)));const rest=shuffle(all.filter(q=>!L.includes(nivelOf(q)))).sort((x,y)=>dist(x)-dist(y));const a=shuffle(pool);if(a.length<n)a.push(...rest.slice(0,n-a.length));return fill(a,all,n)}
+function fill(a,all,n){if(!all.length)return [];while(a.length<n)a.push(...shuffle(all));return a.slice(0,n)}
+const qImg=k=>k&&typeof QIMG!=="undefined"&&QIMG[k]?`<div class="qimg">${QIMG[k]}</div>`:"";
 function nivelCount(l){return l?TH().quiz.filter(q=>nivelOf(q)===l).length:TH().quiz.length}
 const nivelSel=()=>{const v=+load("arenabio.nivel",0)||0;return `<label>Nível das perguntas<select id="tL">${NIVEIS.map((n,k)=>`<option value="${k}"${k===v?" selected":""}>${n}${k?` (${nivelCount(k)} perguntas)`:""}</option>`).join("")}</select></label>`};
 function moleRounds(){return moleRoundsOf(TH(),true)}
@@ -1046,7 +1414,7 @@ const gauge=(ctx,x,y,r,v,label)=>{v=Math.max(0,Math.min(1,v));ctx.save();ctx.fil
  ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(x,y,r*.1,0,7);ctx.fill();ctx.font=`800 ${Math.round(r*.36)}px "Baloo 2",sans-serif`;ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(label,x,y+r*.12);ctx.restore()};
 const holdBtn=(b,set)=>{const on=e=>{e.preventDefault();set(true);b.classList.add("on")},off=()=>{set(false);b.classList.remove("on")};b.addEventListener("pointerdown",on);["pointerup","pointerleave","pointercancel"].forEach(t=>b.addEventListener(t,off));b.addEventListener("contextmenu",e=>e.preventDefault())};
 function corrida(){
- const pool=TH().quiz;let order=shuffle(pool),qi=0;
+ const pool=quizFor(40);let order=pool.slice(),qi=0;
  const LC=["#d62839","#2266c4","#21915a"],LN=["A","B","C"],LP=["esquerda","meio","direita"],RC=["#ff5a3c","#2f7fe0","#f2c200"],NM=["Você","Rival azul","Rival amarelo"];
  stage(`<div class="rc-bars">${NM.map((n,k)=>`<div class="rc-row"><span>${n}</span><div class="rc-bar"><i id="rb${k}" style="background:${RC[k]}"></i></div></div>`).join("")}</div>
  <p class="small" id="rcN">Prepare-se!</p><p class="q" id="rcQ">Escolha a pista da resposta certa antes da placa chegar.</p><div class="mz-a rc-a" id="rcA"></div>
@@ -1061,10 +1429,10 @@ function corrida(){
  const rr=(x,y,w,h,r)=>{ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,w,h,r);else ctx.rect(x,y,w,h);ctx.fill()};
  const msg=(t,btn,cb)=>{const m=$("#mzMsg");m.classList.remove("hidden");m.innerHTML=`<p>${esc(t)}</p><button id="mzGo">${esc(btn)}</button>`;const b=$("#mzGo");b.focus();b.onclick=()=>{m.classList.add("hidden");cb()}};
  const nextQ=()=>{if(qi>=order.length){order=order.concat(shuffle(pool))}
-  const [q,o,ex]=order[qi++];const opts=shuffle([{t:o[0],ok:true},...shuffle(o.slice(1)).slice(0,2).map(t=>({t,ok:false}))]);
+  const [q,o,ex]=order[qi++];setQ(q);const opts=shuffle([{t:o[0],ok:true},...shuffle(o.slice(1)).slice(0,2).map(t=>({t,ok:false}))]);
   gate={y:-70,opts,res:-1,ex};$("#rcN").textContent=`Pergunta ${qi}`;$("#rcQ").textContent=q;
   $("#rcA").innerHTML=opts.map((x,k)=>`<p><b style="background:${LC[k]}">${LN[k]}</b>${esc(x.t)} <small>(${LP[k]})</small></p>`).join("");fit()};
- const resolve=()=>{const k=lane;gate.res=k;const ok=gate.opts[k].ok;const right=gate.opts.findIndex(o=>o.ok);
+ const resolve=()=>{const k=lane;gate.res=k;const ok=gate.opts[k].ok;logAns(ok);const right=gate.opts.findIndex(o=>o.ok);
   if(ok){hits++;setScore(score+100);speed=Math.min(1.4,speed+.08);sfx("ok");popAt(cv,"+100 · turbo!",true)}
   else{speed=Math.max(.6,speed-.3);crash=700;sfx("bad");popAt(cv,"Rodou!",false)}
   feedback(ok,(ok?"Certo! ":`Errado: a resposta era ${LN[right]}. `)+gate.ex);info(`Acertos: ${hits}`)};
@@ -1167,10 +1535,11 @@ const same=(a,b)=>a.n===b.n&&a.t===b.t&&a.g===b.g&&a.s===b.s&&a.d===b.d&&a.m===b
 const keyOf=r=>norm(r.n)+"|"+norm(r.t);
 
 /* ================= NAVEGAÇÃO ================= */
-const screens=["home","play","result","rank","prof"];
+const screens=["home","play","result","rank","prof","live"];
 function show(id){
  stopTimer();T.forEach(clearTimeout);T.clear();leave.forEach(f=>{try{f()}catch(e){}});leave=[];
  document.querySelectorAll(".reveal").forEach(x=>x.remove());
+ if(id!=="live"&&typeof live!=="undefined"&&live){try{liveStop()}catch(e){}}
  document.body.dataset.s=id;if(id!=="play"&&id!=="result")exitFs();
  screens.forEach(s=>$("#s-"+s).classList.toggle("hidden",s!==id));
  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.go===id));
@@ -1182,9 +1551,9 @@ document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()
 
 $("#pTurma").innerHTML=`<option value="">Escolha a turma</option>`+TURMAS.map(x=>`<option value="${x.t}">${x.t} · ${x.s}</option>`).join("");
 $("#pName").value=player.n;{const tt=turmaOf(player.t);$("#pTurma").value=tt?tt.t:"";if(!tt)player.t=""}
-function updWho(){player={n:$("#pName").value.trim(),t:$("#pTurma").value};save("arenabio.player",player);
+function updWho(){player={n:$("#pName").value.trim(),t:$("#pTurma").value,a:player.a||""};save("arenabio.player",player);if(typeof featOn!=="undefined"&&featOn){renderMe();renderWeek()}
  $("#pWho").style.color="";$("#pWho").textContent=player.n&&player.t?`Jogando como ${player.n} (${player.t}) · perguntas de nível ${lvName(turmaLv())}. Boa sorte!`:"Preencha nome e turma para seus pontos entrarem no ranking."}
-$("#pName").addEventListener("input",updWho);$("#pTurma").addEventListener("change",updWho);updWho();
+$("#pName").addEventListener("input",updWho);$("#pTurma").addEventListener("change",()=>{if(typeof featOn!=="undefined"&&featOn)fillNameSel();updWho();renderHome()});$("#pNameSel").addEventListener("change",()=>{$("#pName").value=$("#pNameSel").value;updWho()});updWho();
 
 /* ================= TEMAS CRIADOS PELO PROFESSOR ================= */
 let customs=load("arenabio.custom",[]);
@@ -1194,7 +1563,7 @@ const txt=(x,n)=>typeof x==="string"?x.replace(/\s+/g," ").trim().slice(0,n||160
 function cleanTheme(o){
  if(!o||typeof o!=="object")throw new Error("formato");
  const id=/^c-[a-z0-9]{3,20}$/.test(o.id)?o.id:"c-"+Date.now().toString(36);
- const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240),...([1,2,3].includes(+q[3])?[+q[3]]:[])]:null}).filter(Boolean).slice(0,30);
+ const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240),[1,2,3].includes(+q[3])?+q[3]:2]:null}).filter(Boolean).slice(0,30);
  const sorts=(Array.isArray(o.sorts)?o.sorts:[]).map(S=>{if(!S||!Array.isArray(S.g)||!Array.isArray(S.i))return null;const g=S.g.map(x=>txt(x,40)).filter(Boolean).slice(0,3);const i=S.i.map(x=>Array.isArray(x)?[txt(x[0],60),+x[1],txt(x[2],200)]:null).filter(x=>x&&x[0]&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<g.length).slice(0,14);return g.length>=2&&i.length>=4&&g.every((_,k)=>i.some(x=>x[1]===k))?{t:txt(S.t,80)||"Classifique",g,i}:null}).filter(Boolean).slice(0,5);
  const seen=new Set();const words=(Array.isArray(o.words)?o.words:[]).map(w=>Array.isArray(w)?[norm(w[0]).replace(/[0-9]/g,""),txt(w[1],160)]:null).filter(w=>w&&w[0].length>=3&&w[0].length<=11&&!seen.has(w[0])&&seen.add(w[0])).slice(0,12);
  const seqs=(Array.isArray(o.seqs)?o.seqs:[]).map(q=>q&&Array.isArray(q.s)?{t:txt(q.t,100)||"Coloque em ordem",s:q.s.map(x=>txt(x,90)).filter(Boolean).slice(0,8)}:null).filter(q=>q&&q.s.length>=3&&new Set(q.s).size===q.s.length).slice(0,5);
@@ -1240,9 +1609,9 @@ function queueScore(r){if(!srvUrl)return;queue.push(r);save("arenabio.queue",que
 let flushing=false;
 async function flush(){if(!srvUrl||!queue.length||flushing)return;flushing=true;
  try{while(queue.length){const send=queue.slice(0,100);const j=await apiPost({a:"scores",list:send});if(!j.ok)break;queue=queue.slice(send.length);save("arenabio.queue",queue)}}catch(e){}
- flushing=false}
+ flushing=false;if(typeof featOn!=="undefined"&&featOn)flushAns()}
 async function pullRank(){if(!srvUrl)return false;
- try{const j=await api({a:"rank"});if(j.ok&&Array.isArray(j.scores)){remote=j.scores.map(x=>({n:String(x.n).slice(0,30),t:String(x.t).slice(0,12),g:String(x.g),m:String(x.m||"todos"),s:+x.s||0,d:+x.d||0}));save("arenabio.remote",remote);online=true;lastSync=Date.now();return true}}catch(e){}
+ try{const j=await api({a:"rank"});if(j.ok&&Array.isArray(j.scores)){remote=j.scores.map(x=>({n:String(x.n).slice(0,30),t:String(x.t).slice(0,12),g:String(x.g),m:String(x.m||"todos"),s:+x.s||0,d:+x.d||0,a:String(x.a||"").slice(0,12)}));save("arenabio.remote",remote);online=true;lastSync=Date.now();return true}}catch(e){}
  online=false;return false}
 async function pullThemes(){if(!srvUrl)return;
  try{const j=await api({a:"temas"});if(!j.ok)return;const ids=new Set();
@@ -1259,16 +1628,19 @@ themeId=load("arenabio.theme","todos");if(!THEMES.some(t=>t.id===themeId))themeI
 let pinned=load("arenabio.pin",null);
 {const h=location.hash.slice(1).split("-");if(h.length===2&&GAMES.some(x=>x.id===h[0])&&THEMES.some(t=>t.id===h[1])){pinned={g:h[0],m:h[1]};save("arenabio.pin",pinned);themeId=h[1];save("arenabio.theme",themeId)}}
 const TART={celula:"t_celula",corpo:"t_corpo",seres:"t_seres",saude:"t_saude",materia:"t_materia",ecologia:"t_ecologia",todos:"mascot"};
-const TCOL={celula:"#3aa35a",corpo:"#e8546b",seres:"#7d55b8",saude:"#2266c4",materia:"#17a2a2",ecologia:"#c98a00",todos:"#0e3b2c"};
+const TCOL={celula:"#3aa35a",corpo:"#e8546b",seres:"#7d55b8",saude:"#2266c4",materia:"#17a2a2",ecologia:"#c98a00",todos:"#0e3b2c",energia:"#e0a400",astro:"#3b5bd6",atomo:"#9a3fd1",heranca:"#d6336c",bioquimica:"#0f9b8e",genetica:"#b5482a"};
 let homeStep="theme";
-const tArt=t=>ART[TART[t.id]]||ART.star;
+const tArt=t=>ART[TART[t.id]]||(typeof TICON!=="undefined"&&TICON[t.id]?svgUri(TICON[t.id]):ART.star);
+const serieOf=a=>{const m=String(a||"").match(/(\d)º/);return m?(/EM/.test(a)?"EM"+m[1]:m[1]):""};
 function renderHome(){
- $("#themeGrid").innerHTML=THEMES.map(t=>{const n=GAMES.filter(g=>gameOk(g,t)).length;return `<button class="game tcard${t.id===themeId?" sel":""}" data-t="${esc(t.id)}" style="--gc:${TCOL[t.id]||"#ff5a3c"}"><span class="art"><img src="${tArt(t)}" alt="" width="120" height="120"></span><span class="txt"><h3>${esc(t.nome)}</h3><p>${esc(t.ano)}${t.custom?" · criado pelo professor":""}</p><span class="tag">${n} jogos disponíveis</span></span></button>`}).join("");
+ const myS=(()=>{const x=turmaOf(player.t);return x?serieOf(x.s):""})();const mineT=t=>myS&&serieOf(t.ano)===myS;
+ const order=THEMES.slice().sort((a,b)=>(mineT(b)?1:0)-(mineT(a)?1:0));
+ $("#themeGrid").innerHTML=order.map(t=>{const n=GAMES.filter(g=>gameOk(g,t)).length;return `<button class="game tcard${t.id===themeId?" sel":""}${mineT(t)?" mine":""}" data-t="${esc(t.id)}" style="--gc:${TCOL[t.id]||"#ff5a3c"}"><span class="art"><img src="${tArt(t)}" alt="" width="120" height="120"></span><span class="txt"><h3>${esc(t.nome)}</h3><p>${esc(t.ano)}${t.custom?" · criado pelo professor":""}</p><span class="tag">${mineT(t)?"⭐ Da sua série · ":""}${n} jogos disponíveis</span></span></button>`}).join("");
  $("#curTheme").textContent=TH().nome;$("#curImg").src=tArt(TH());
  $("#gameList").innerHTML=GAMES.filter(g=>gameOk(g)).map(g=>{const c=(g.icon.match(/fill="(#[0-9a-fA-F]{6})"/)||[])[1]||"#0e3b2c";return `<button class="game" data-g="${g.id}" style="--gc:${c}"><span class="art"><img src="${ART[g.art]}" alt="" width="120" height="120"></span><span class="txt"><h3>${g.name}</h3><p>${g.desc}</p><span class="tag">${g.tag}</span></span></button>`}).join("");
  $("#stepTheme").classList.toggle("hidden",homeStep!=="theme");$("#stepGame").classList.toggle("hidden",homeStep!=="game");
  const ok=pinned&&GAMES.some(x=>x.id===pinned.g)&&THEMES.some(x=>x.id===pinned.m);$("#pinBox").classList.toggle("hidden",!ok);
- if(ok)$("#pinTxt").textContent=`${GAMES.find(x=>x.id===pinned.g).name} · ${THEMES.find(x=>x.id===pinned.m).nome}`}
+ if(ok)$("#pinTxt").textContent=`${GAMES.find(x=>x.id===pinned.g).name} · ${THEMES.find(x=>x.id===pinned.m).nome}`;if(ok&&typeof featOn!=="undefined"&&featOn)renderWeek()}
 const goStep=st=>{homeStep=st;renderHome();const el=$(st==="game"?"#stepGame":"#stepTheme");if(el&&document.body.dataset.s==="home")el.scrollIntoView({behavior:"smooth",block:"start"})};
 function tryStart(id){if(!player.n||!player.t){show("home");$("#pWho").textContent="Antes de jogar, escreva seu nome e sua turma.";$("#pWho").style.color="var(--bad)";(player.n?$("#pTurma"):$("#pName")).focus();return}startGame(id)}
 $("#themeGrid").addEventListener("click",e=>{const b=e.target.closest(".tcard");if(!b)return;themeId=b.dataset.t;save("arenabio.theme",themeId);sfx("pop");goStep("game")});
@@ -1292,7 +1664,7 @@ function timer(sec,onEnd){stopTimer();let end=Date.now()+sec*1000,total=sec*1000
  const f=()=>Math.ceil(Math.max(0,end-Date.now())/1000);f.add=s=>{end+=s*1000;total=Math.max(total,end-Date.now());tick()};return f}
 function startGame(id){saved=false;if(load("arenabio.fs",true))enterFs();current=GAMES.find(g=>g.id===id);show("play");$("#gTitle").textContent=current.name+" · "+TH().nome;setScore(0);info("");$("#ring").classList.add("hidden");current.start()}
 let saved=false;
-function saveScore(){if(saved||!current||current.noRank||!player.n)return null;saved=true;const r={n:player.n,t:player.t,g:current.id,s:score,d:Date.now(),m:themeId};scores.push(r);save("arenabio.scores",scores);queueScore(r);return r}
+function saveScore(){if(saved||!current||current.noRank||!player.n)return null;saved=true;const r={n:player.n,t:player.t,g:current.id,s:score,d:Date.now(),m:themeId,a:player.a||""};scores.push(r);save("arenabio.scores",scores);queueScore(r);return r}
 $("#quit").addEventListener("click",()=>{const r=score>0&&current&&!current.noPartial?saveScore():null;show("home");const w=$("#pWho");if(r&&w){w.textContent=`Seus ${r.s} pontos em ${current.name} foram salvos no ranking.`;w.style.color="var(--ok)"}});
 const stage=html=>$("#stage").innerHTML=html;
 
@@ -1304,6 +1676,12 @@ function finish(){
  $("#rTitle").textContent=current.name+" · "+TH().nome;{const el=$("#rScore"),t0=performance.now(),fin=score;const up=now=>{const k=Math.min(1,(now-t0)/1100);el.textContent=Math.round(fin*(1-(1-k)**3));if(k<1)requestAnimationFrame(up)};requestAnimationFrame(up)}
  $("#rMsg").textContent=(score>=best&&mine.length>1?"Novo recorde pessoal! ":`Seu recorde: ${best} pontos. `)+`Você está em ${pos}º lugar na turma ${r.t} neste jogo.`;
  $("#rCode").textContent=toCode(r);$("#rCopy").textContent="Copiar código";
+ {const above=pos>1?board[pos-2]:null;const myBest=board[pos-1]?board[pos-1].s:best;
+  $("#rRev").textContent=pos===1?"Você é o 1º da turma neste jogo! Jogue de novo para defender o posto.":above?`Faltam ${Math.max(1,above.s-myBest+1)} pontos para você passar ${above.n} (${pos-1}º lugar).`:"";
+  $("#rAgain").textContent=pos===1?"🔁 Defender o 1º lugar":above?`🔁 Revanche: passar ${above.n}`:"🔁 Tentar bater meu recorde";
+  const nm=featOn?newMedals():[];const mb=$("#rMedal");mb.classList.toggle("hidden",!nm.length);
+  if(nm.length){mb.innerHTML=`<p class="small" style="margin:0">Nova${nm.length>1?"s":""} medalha${nm.length>1?"s":""}!</p>`+nm.map(m=>`<span class="nmed"><i>${m.ic}</i><b>${esc(m.n)}</b></span>`).join("");setTimeout(()=>sfx("win"),900)}
+  if(featOn)renderMe()}
 }
 $("#rAgain").addEventListener("click",()=>startGame(current.id));
 $("#rRank").addEventListener("click",()=>{rankTab=current.id;show("rank")});
@@ -1311,13 +1689,13 @@ $("#rCopy").addEventListener("click",async()=>{try{await navigator.clipboard.wri
 
 /* ================= 1. SHOW DE PERGUNTAS ================= */
 function gameShow(){
- const qs=quizFor(12);let i=0,dbl=false;const life={h:1,t:1,d:1};
+ const qs=quizFor(12,undefined,true);let i=0,dbl=false;const life={h:1,t:1,d:1};
  const C=["#d62839","#2266c4","#c98a00","#21915a"],S=["▲","◆","●","■"];
  const next=()=>{
   if(i>=qs.length)return finish();
-  const [q,o,ex]=qs[i];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));info(`Pergunta ${i+1}/${qs.length}`);
+  const [q,o,ex,,im]=qs[i];setQ(q);const opts=shuffle(o.map((t,k)=>({t,ok:!k})));info(`Pergunta ${i+1}/${qs.length}`);
   stage(`<div class="qs-head"><p class="small">Pergunta ${i+1} de ${qs.length}</p><div class="life">${[["h","50/50"],["t","+10 segundos"],["d","Pontos em dobro"]].map(([k,n])=>`<button class="lf" data-l="${k}" ${life[k]?"":"disabled"}>${n}</button>`).join("")}</div></div>
-  <div class="qrow"><p class="q">${esc(q)}</p><img class="host" id="host" src="${ART.host}" alt=""></div><div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${S[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`);
+  <div class="qrow"><p class="q">${esc(q)}</p><img class="host" id="host" src="${ART.host}" alt=""></div>${qImg(im)}<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${S[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`);
   const btns=[...document.querySelectorAll(".qo")];let done=false;
   const t=timer(20,()=>answer(-1));
   btns.forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.k)));
@@ -1327,7 +1705,7 @@ function gameShow(){
    if(k==="d"){dbl=true;b.classList.add("on")}}));
   function answer(k){if(done)return;done=true;stopTimer();const sec=t();
    btns.forEach((b,j)=>{b.disabled=true;b.classList.add(opts[j].ok?"right":"off");if(j===k&&!opts[j].ok)b.classList.add("wrong")});
-   const ok=k>=0&&opts[k].ok;const pts=(100+sec*5)*(dbl?2:1);dbl=false;{const H=$("#host");if(H)H.classList.add(ok?"cheer":"sad")}
+   const ok=k>=0&&opts[k].ok;logAns(ok);const pts=(100+sec*5)*(dbl?2:1);dbl=false;{const H=$("#host");if(H)H.classList.add(ok?"cheer":"sad")}
    if(ok){setScore(score+pts);sfx("ok");popAt(btns[k],"+"+pts,true)}else sfx("bad");
    feedback(ok,(ok?`Certo! +${pts}. `:k<0?"O tempo acabou! ":"Não foi dessa vez. ")+ex);
    i++;const go=$("#go");go.classList.remove("hidden");go.textContent=i>=qs.length?"Ver resultado":"Próxima pergunta";go.focus();go.onclick=next}
@@ -1386,7 +1764,7 @@ function labirinto(){
  const end=()=>{running=false;if(lives>0)setScore(score+lives*50);finish()};
  const ask=()=>{
   if(qi>=qs.length||lives<=0)return end();
-  const [q,o]=qs[qi];opts=shuffle(o.map((t,k)=>({t,ok:!k})));
+  const [q,o]=qs[qi];setQ(q);opts=shuffle(o.map((t,k)=>({t,ok:!k})));
   $("#mzN").textContent=`Pergunta ${qi+1} de ${qs.length}`;$("#mzQ").textContent=q;
   $("#mzA").innerHTML=opts.map((x,k)=>`<p><b style="background:${ZC[L[k]]}">${L[k]}</b>${esc(x.t)}</p>`).join("");
   hearts(lives);reset();paused=false;fit()};
@@ -1394,7 +1772,7 @@ function labirinto(){
  const caught=()=>{paused=true;lives--;sfx("bad");hearts(lives);
   if(lives<=0)return msg("Os vírus pegaram você! Suas vidas acabaram.","Ver resultado",end);
   msg("Um vírus pegou você! Você perdeu 1 vida.","Continuar",()=>{reset();paused=false})};
- const reach=z=>{paused=true;const k=L.indexOf(z);const ok=opts[k].ok;const ex=qs[qi][2];const right=L[opts.findIndex(o=>o.ok)];
+ const reach=z=>{paused=true;const k=L.indexOf(z);const ok=opts[k].ok;logAns(ok);const ex=qs[qi][2];const right=L[opts.findIndex(o=>o.ok)];
   if(ok){setScore(score+100);sfx("ok")}else{lives--;sfx("bad");hearts(lives)}
   qi++;
   const t=(ok?"Certo! +100. ":`Errado: a resposta era a letra ${right}. −1 vida. `)+ex;
@@ -1560,12 +1938,12 @@ function moto(){
  const tBonus=()=>Math.max(0,Math.round((NQ*14/SPD-tempo)*2));
  const end=()=>{running=false;if(lives>0)setScore(score+lives*50+tBonus());finish()};
  const nextQ=()=>{if(qi>=NQ){paused=true;return msg(`Fim da trilha em ${Math.round(tempo)} segundos! Você acertou ${hits} de ${NQ}. Bônus pelas vidas: +${lives*50}. Bônus de tempo: +${tBonus()}.`,"Ver resultado",end)}
-  const [q,o,ex]=qs[qi++];const opts=shuffle([{t:o[0],ok:true},...shuffle(o.slice(1)).slice(0,2).map(t=>({t,ok:false}))]);
+  const [q,o,ex]=qs[qi++];setQ(q);const opts=shuffle([{t:o[0],ok:true},...shuffle(o.slice(1)).slice(0,2).map(t=>({t,ok:false}))]);
   rings={x:Wd*1.65,opts,ex,done:false};sel=-1;document.querySelectorAll(".mbtns [data-c]").forEach(b=>b.classList.remove("on"));
   $("#mtN").textContent=`Pergunta ${qi} de ${NQ} · escolha antes do salto`;$("#mtQ").textContent=q;
   $("#mtA").innerHTML=opts.map((x,k)=>`<p><b style="background:${LC[k]}">${LN[k]}</b>${esc(x.t)} <small>(${["baixa","do meio","alta"][k]})</small></p>`).join("");hearts(lives);fit()};
  const burst=(x,y,c,n)=>{for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=40+Math.random()*160;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-60,l:.7+Math.random()*.4,c})}};
- const judge=()=>{const r=rings;r.done=true;const ok=sel>=0&&r.opts[sel].ok;const right=r.opts.findIndex(o=>o.ok);
+ const judge=()=>{const r=rings;r.done=true;const ok=sel>=0&&r.opts[sel].ok;logAns(ok);const right=r.opts.findIndex(o=>o.ok);
   if(ok){hits++;combo++;const p=100+(combo-1)*20;setScore(score+p);sfx("ok");popAt(cv,"+"+p,true);burst(r.x,ground(r.x)-Ht*HL[sel],"#ffd34d",26);speed=Math.min(1.3,speed+.04);feedback(true,"Certo! "+r.ex)}
   else{combo=0;lives--;crash=1.3;sfx("bad");popAt(cv,"Capotou!",false);feedback(false,(sel<0?"Você não escolheu a argola. ":"")+`A resposta era ${LN[right]}. `+r.ex);hearts(lives)}};
  const step=dt=>{
@@ -1678,10 +2056,10 @@ function aviao(){
  const move=d=>{lane=Math.max(0,Math.min(2,lane+d))};
  const end=()=>{G.running=false;if(lives>0)setScore(score+lives*50);finish()};
  const nextQ=()=>{if(qi>=NQ){G.paused=true;return G.msg(`Pouso concluído! Você acertou ${hits} de ${NQ}. Bônus pelas vidas: +${lives*50}.`,"Ver resultado",end)}
-  const [q,o,ex]=qs[qi++];clouds={x:G.W*1.4,opts:three(o),ex,done:false};
+  const [q,o,ex]=qs[qi++];setQ(q);clouds={x:G.W*1.4,opts:three(o),ex,done:false};
   $("#avN").textContent=`Pergunta ${qi} de ${NQ}`;$("#avQ").textContent=q;$("#avA").innerHTML=answersHtml(clouds.opts,["em cima","no meio","embaixo"]);heartsHud(`Pergunta ${qi}/${NQ}`,lives);G.fit()};
  function step(s){scroll+=V()*s;shake=Math.max(0,shake-s);py+=(lane-py)*Math.min(1,s*8);
-  if(clouds){clouds.x-=V()*s;if(!clouds.done&&clouds.x<=px()){clouds.done=true;const ok=clouds.opts[lane].ok,right=clouds.opts.findIndex(o=>o.ok);
+  if(clouds){clouds.x-=V()*s;if(!clouds.done&&clouds.x<=px()){clouds.done=true;const ok=clouds.opts[lane].ok,right=clouds.opts.findIndex(o=>o.ok);logAns(ok);
     if(ok){hits++;combo++;const p=100+(combo-1)*20;setScore(score+p);sfx("ok");popAt(G.cv,"+"+p,true);G.burst(px(),laneY(lane),"#ffd34d",24);speed=Math.min(1.3,speed+.04);feedback(true,"Certo! "+clouds.ex)}
     else{combo=0;lives--;shake=.8;sfx("bad");popAt(G.cv,"Turbulência!",false);feedback(false,`A resposta era ${LN3[right]}. `+clouds.ex);heartsHud(`Pergunta ${qi}/${NQ}`,lives);if(lives<=0){G.paused=true;return G.msg("O avião precisou pousar: as vidas acabaram.","Ver resultado",end)}}}
    if(clouds.done&&clouds.x<-G.W*.2){clouds=null;gap=1.2;for(let i=0;i<3;i++)stars.push({x:G.W*(1.05+i*.12),l:Math.floor(Math.random()*3),got:false})}}
@@ -1746,15 +2124,15 @@ function defesa(){
  const {ctx}=G;const colX=k=>G.W*(.2+.3*k),baseY=()=>G.H*.88;
  const end=()=>{G.running=false;if(lives>0)setScore(score+lives*50);finish()};
  const nextQ=()=>{if(qi>=NQ){G.paused=true;return G.msg(`O corpo está protegido! Você acertou ${hits} de ${NQ}. Bônus pelas vidas: +${lives*50}.`,"Ver resultado",end)}
-  const [q,o,ex]=qs[qi++];wave={y:-G.H*.1,opts:three(o),ex,dead:[false,false,false],done:false};
+  const [q,o,ex]=qs[qi++];setQ(q);wave={y:-G.H*.1,opts:three(o),ex,dead:[false,false,false],done:false};
   $("#dfN").textContent=`Ataque ${qi} de ${NQ}`;$("#dfQ").textContent=q;$("#dfA").innerHTML=answersHtml(wave.opts);heartsHud(`Ataque ${qi}/${NQ}`,lives);G.fit()};
  const fireAt=k=>{if(!wave||wave.done||wave.dead[k]||cool>0)return;wx=(colX(k))/G.W;cool=.35;shots.push({x:colX(k),y:baseY()-30,k});sfx("pop")};
  const lose=msg=>{lives--;flash=.5;sfx("bad");heartsHud(`Ataque ${qi}/${NQ}`,lives);feedback(false,msg);if(lives<=0){G.paused=true;G.msg("Os vírus venceram desta vez: as vidas acabaram.","Ver resultado",end);return true}return false};
  function step(s){cool=Math.max(0,cool-s);flash=Math.max(0,flash-s);
-  if(wave){if(!wave.done){wave.y+=G.H*s*SPD/15;if(wave.y>=baseY()-G.H*.12){wave.done=true;const right=wave.opts.findIndex(o=>o.ok);if(lose(`O vírus ${LN3[right]} chegou! A resposta era ${LN3[right]}. `+wave.ex))return}}
+  if(wave){if(!wave.done){wave.y+=G.H*s*SPD/15;if(wave.y>=baseY()-G.H*.12){wave.done=true;logAns(false);const right=wave.opts.findIndex(o=>o.ok);if(lose(`O vírus ${LN3[right]} chegou! A resposta era ${LN3[right]}. `+wave.ex))return}}
    shots.forEach(sh=>{sh.y-=G.H*1.6*s;if(!sh.hit&&!wave.done&&sh.y<=wave.y+20){sh.hit=true;const k=sh.k;wave.dead[k]=true;G.burst(colX(k),wave.y,"#ff7a5c",20);
-     if(wave.opts[k].ok){wave.done=true;hits++;const p=100+Math.round((1-wave.y/G.H)*60);setScore(score+p);sfx("ok");popAt(G.cv,"+"+p,true);feedback(true,"Certo! "+wave.ex)}
-     else{const right=wave.opts.findIndex(o=>o.ok);if(lose(`Esse não! A resposta é ${LN3[right]}.`))return}}});
+     if(wave.opts[k].ok){logAns(true);wave.done=true;hits++;const p=100+Math.round((1-wave.y/G.H)*60);setScore(score+p);sfx("ok");popAt(G.cv,"+"+p,true);feedback(true,"Certo! "+wave.ex)}
+     else{logAns(false);const right=wave.opts.findIndex(o=>o.ok);if(lose(`Esse não! A resposta é ${LN3[right]}.`))return}}});
    shots=shots.filter(sh=>sh.y>-20&&!sh.hit);
    if(wave.done){gap-=s;if(gap<=0){wave=null;gap=.9}}}
   else{gap-=s;if(gap<=0){gap=1.4;nextQ()}}
@@ -1779,7 +2157,7 @@ function defesa(){
 function roleta(){
  const SEG=[{t:"100",v:100},{t:"300",v:300},{t:"Dobro",v:"x2"},{t:"200",v:200},{t:"Passa a vez",v:0},{t:"400",v:400},{t:"Bônus +150",v:"b"},{t:"250",v:250}];
  const SC=["#ff5a3c","#2266c4","#ffc83d","#21915a","#7b8a84","#a46bff","#ff8ad8","#3dbfd6"];
- const NR=8,qs=quizFor(NR+4);let round=0,qi=0,ang=0,spinning=false,doubled=false;
+ const NR=8,qs=quizFor(NR+4,undefined,true);let round=0,qi=0,ang=0,spinning=false,doubled=false;
  stage(`<div class="rl"><div class="rl-wheel"><canvas id="rw" width="440" height="440" role="img" aria-label="Roleta com valores"></canvas><div class="rl-pin" aria-hidden="true"></div></div>
  <div class="rl-side"><p class="small" id="rlN"></p><p class="q" id="rlQ">Gire a roleta para valer pontos!</p><div id="rlA"></div><div class="row"><button id="spin">Girar a roleta</button></div><p class="fb" id="fb"></p></div></div>`);
  const cv=$("#rw"),ctx=cv.getContext("2d");
@@ -1791,10 +2169,10 @@ function roleta(){
   ctx.fillStyle="#0e3b2c";ctx.beginPath();ctx.arc(c,c,34,0,7);ctx.fill();ctx.fillStyle="#b9e35a";ctx.font='800 18px "Baloo 2",sans-serif';ctx.textAlign="center";ctx.fillText("Bio",c,c+1)};
  draw();
  const upd=()=>{$("#rlN").textContent=`Rodada ${Math.min(round+1,NR)} de ${NR}`;info(`Rodada ${Math.min(round+1,NR)}/${NR}`)};upd();
- const ask=(val)=>{const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));const C=["#d62839","#2266c4","#c98a00","#21915a"];
-  $("#rlQ").textContent=q;$("#rlA").innerHTML=`<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div>`;
+ const ask=(val)=>{const [q,o,ex,,im]=qs[qi++];setQ(q);const opts=shuffle(o.map((t,k)=>({t,ok:!k})));const C=["#d62839","#2266c4","#c98a00","#21915a"];
+  $("#rlQ").textContent=q;$("#rlA").innerHTML=`${qImg(im)}<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div>`;
   const btns=[...document.querySelectorAll("#rlA .qo")];let done=false;const t=timer(20,()=>ans(-1));
-  const ans=k=>{if(done)return;done=true;stopTimer();btns.forEach((b,j)=>{b.disabled=true;b.classList.add(opts[j].ok?"right":"off")});const ok=k>=0&&opts[k].ok;
+  const ans=k=>{if(done)return;done=true;stopTimer();btns.forEach((b,j)=>{b.disabled=true;b.classList.add(opts[j].ok?"right":"off")});const ok=k>=0&&opts[k].ok;logAns(ok);
    if(ok){const p=val*(doubled?2:1);setScore(score+p);sfx("ok");popAt(btns[k],"+"+p,true);feedback(true,`Certo! +${p}. `+ex)}else{sfx("bad");feedback(false,(k<0?"O tempo acabou. ":"Não foi dessa vez. ")+ex)}
    doubled=false;nextRound()};
   btns.forEach(b=>b.addEventListener("click",()=>ans(+b.dataset.k)))};
@@ -1900,10 +2278,10 @@ function times(){
  const drawNames=()=>{const cur=[...document.querySelectorAll("#tNames input")].map(x=>x.value);$("#tNames").innerHTML=Array.from({length:nT},(_,k)=>`<label style="--c:${TC[k]}"><span><i class="tdot" style="background:${TC[k]}"></i>Time ${k+1}</span><input data-k="${k}" maxlength="20" value="${esc(cur[k]!==undefined?cur[k]:(names[k]||DN[k]))}"></label>`).join("")};
  drawNames();$("#tQ").onchange=()=>{nT=+$("#tQ").value;drawNames()};
  $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);save("arenabio.nivel",+$("#tL").value);battle(+$("#tN").value)};
- function battle(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL);let qi=0,turn=0;const pts=Array(N).fill(0);
+ function battle(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL,true);let qi=0,turn=0;const pts=Array(N).fill(0);
   const board=()=>`<div class="tb" style="--n:${N}">${names.map((n,k)=>`<div class="tb-t${turn===k?" on":""}" style="--c:${TC[k]}"><span>${esc(n)}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
-  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));let phase=0,tried=1,done=false;const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
-   const render=()=>{stage(`${board()}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b></p><p class="q">${esc(q)}</p><div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`)};
+  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex,,im]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));let phase=0,tried=1,done=false;const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
+   const render=()=>{stage(`${board()}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · vez do <b style="color:${TC[turn]}">${esc(names[turn])}</b></p><p class="q">${esc(q)}</p>${qImg(im)}<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`)};
    render();let btns=[...document.querySelectorAll(".qo")];
    const t0=()=>timer(phase?12:20,()=>pick(-1));let t=t0();
    const pick=k=>{if(done)return;stopTimer();const ok=k>=0&&opts[k].ok;
@@ -1930,13 +2308,13 @@ function passa(){
  const drawNames=()=>{const cur=[...document.querySelectorAll("#tNames input")].map(x=>x.value);$("#tNames").innerHTML=Array.from({length:nT},(_,k)=>`<label><span><i class="tdot" style="background:${TC[k]}"></i>Time ${k+1} · tecla ${k+1}</span><input data-k="${k}" maxlength="20" value="${esc(cur[k]!==undefined?cur[k]:(names[k]||DN[k]))}"></label>`).join("")};
  drawNames();$("#tQ").onchange=()=>{nT=+$("#tQ").value;drawNames()};
  $("#go").onclick=()=>{names=[...document.querySelectorAll("#tNames input")].map((x,k)=>x.value.trim()||DN[k]);save("arenabio.teams",names);save("arenabio.nteams",nT);save("arenabio.nivel",+$("#tL").value);game(+$("#tN").value)};
- function game(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL);let qi=0;const pts=Array(N).fill(0),pies=Array(N).fill(0);let keyFn=null;
+ function game(NQ){const LVL=+load("arenabio.nivel",0)||0,N=names.length,qs=quizFor(NQ,LVL,true);let qi=0;const pts=Array(N).fill(0),pies=Array(N).fill(0);let keyFn=null;
   const kd=e=>{if(keyFn&&!e.repeat)keyFn(e)};addEventListener("keydown",kd);onLeave(()=>{removeEventListener("keydown",kd);stopTimer()});
   const board=(on)=>`<div class="tb pr-tb" style="--n:${N}">${names.map((n,k)=>`<div class="tb-t${on===k?" on":""}" id="pt${k}" style="--c:${TC[k]}"><span>${esc(n)}${pies[k]?` <small class="pr-pies">${"🥧".repeat(Math.min(5,pies[k]))}</small>`:""}</span><b>${pts[k]}</b></div>`).join("")}</div>`;
-  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
+  const ask=()=>{if(qi>=NQ)return over();const [q,o,ex,,im]=qs[qi++];const opts=shuffle(o.map((t,k)=>({t,ok:!k})));const C=["#d62839","#2266c4","#c98a00","#21915a"];info(`Pergunta ${qi}/${NQ}`);
    let owner=-1,chain=[],repassed=false,done=false;
    /* fase 1: botão */
-   stage(`${board(-1)}<p class="small">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · leia em voz alta e quem apertar primeiro fica com ela!</p><p class="q">${esc(q)}</p>
+   stage(`${board(-1)}<p class="small">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}Pergunta ${qi} de ${NQ} · leia em voz alta e quem apertar primeiro fica com ela!</p><p class="q">${esc(q)}</p>${qImg(im)}
     <div class="pr-buzz">${names.map((n,k)=>`<button class="pr-b" data-k="${k}" style="--c:${TC[k]}"><i></i><span>${esc(n)}</span><small>tecla ${k+1}</small></button>`).join("")}</div>
     <div class="row" style="justify-content:center"><button id="sort" class="ghost">Sortear um time</button></div><p class="fb" id="fb"></p>`);
    $("#ring").classList.add("hidden");
@@ -1946,7 +2324,7 @@ function passa(){
    keyFn=e=>{const k=+e.key-1;if(k>=0&&k<N){e.preventDefault();grab(k)}};
    /* fase 2: responder, passar ou repassar */
    const play=()=>{const cur=owner;const canPass=!repassed&&chain.length===0,canRe=!repassed&&chain.length===1;
-    stage(`${board(cur)}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}<b style="color:${TC[cur]}">${esc(names[cur])}</b>${chain.length?` · ${repassed?"repassaram de volta: agora tem que responder!":`recebeu a pergunta do ${esc(names[chain[chain.length-1]])}`}`:" ficou com a pergunta"}</p><p class="q">${esc(q)}</p>
+    stage(`${board(cur)}<p class="small" id="tTurn">${LVL?`<span class="nv nv${LVL}">${NIVEIS[LVL]}</span> `:""}<b style="color:${TC[cur]}">${esc(names[cur])}</b>${chain.length?` · ${repassed?"repassaram de volta: agora tem que responder!":`recebeu a pergunta do ${esc(names[chain[chain.length-1]])}`}`:" ficou com a pergunta"}</p><p class="q">${esc(q)}</p>${qImg(im)}
      <div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${"ABCD"[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div>
      <div class="pr-acts">${canPass?(N===2?`<button class="pr-pass" data-to="${1-cur}">Passa ➜ ${esc(names[1-cur])}</button>`:`<span class="small">Passa para:</span>${names.map((n,k)=>k===cur?"":`<button class="pr-pass" data-to="${k}" style="--c:${TC[k]}">${esc(n)}</button>`).join("")}`):""}${canRe?`<button class="pr-pass re" data-to="${chain[0]}">Repassa ↩ ${esc(names[chain[0]])}</button>`:""}</div>
      <p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`);
@@ -1975,7 +2353,7 @@ function passa(){
 }
 /* ---------- 10. BINGO DA TURMA ---------- */
 function bingo(){
- const pool=(()=>{const all=TH().quiz.map(q=>({a:q[1][0],q:q[0]}));const seen=new Set();const u=all.filter(x=>{const k=norm(x.a);if(seen.has(k))return false;seen.add(k);return true});const short=u.filter(x=>x.a.length<=34);return short.length>=10?short:u})();
+ const pool=(()=>{const all=TH().quiz.filter(q=>!q[4]).map(q=>({a:q[1][0],q:q[0]}));const seen=new Set();const u=all.filter(x=>{const k=norm(x.a);if(seen.has(k))return false;seen.add(k);return true});const short=u.filter(x=>x.a.length<=34);return short.length>=10?short:u})();
  const cardOf=n=>sshuffle(pool.map((_,i)=>i),rngOf(hashStr(themeId+"|cartela|"+n))).slice(0,8);
  const drawOf=code=>sshuffle(pool.map((_,i)=>i),rngOf(hashStr(themeId+"|rodada|"+code)));
  const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
@@ -2005,13 +2383,16 @@ function bingo(){
 /* ================= RANKING ================= */
 let rankTab="geral";
 function bestPer(g,turma,tema){
- const pool=allScores();const inT=r=>(!turma||norm(r.t)===norm(turma))&&(!tema||(r.m||"todos")===tema)&&GAMES.some(x=>x.id===r.g);const m=new Map();
+ let since=0;if(typeof featOn==="undefined"||!featOn){/* antes de carregar */}else if(g==="semana"){if(!pinned)return [];g=pinned.g;tema=pinned.m;since=weekStart()}
+ const pool=allScores();const inT=r=>(!turma||norm(r.t)===norm(turma))&&(!tema||(r.m||"todos")===tema)&&GAMES.some(x=>x.id===r.g)&&(since?(r.d||0)>=since:(typeof featOn!=="undefined"&&featOn?inSeason(r):true));const m=new Map();
  if(g!=="geral"){for(const r of pool){if(!inT(r)||r.g!==g)continue;const k=keyOf(r);if(!m.has(k)||m.get(k).s<r.s)m.set(k,r)}}
  else{const per=new Map();for(const r of pool){if(!inT(r))continue;const k=keyOf(r)+"|"+r.g+"|"+(r.m||"todos");if(!per.has(k)||per.get(k).s<r.s)per.set(k,r)}
-  for(const r of per.values()){const k=keyOf(r);const o=m.get(k)||{n:r.n,t:r.t,s:0,c:0};o.s+=r.s;o.c++;m.set(k,o)}}
+  for(const r of per.values()){const k=keyOf(r);const o=m.get(k)||{n:r.n,t:r.t,s:0,c:0,a:""};o.s+=r.s;o.c++;if(r.a)o.a=r.a;m.set(k,o)}}
  return [...m.values()].sort((a,b)=>b.s-a.s)}
 function renderRank(){
- $("#rankTabs").innerHTML=[{id:"geral",name:"Geral"},...GAMES.filter(g=>!g.noRank)].map(g=>`<button data-t="${g.id}" aria-pressed="${g.id===rankTab}">${g.name}</button>`).join("");
+ if(rankTab==="semana"&&(!pinned||!featOn))rankTab="geral";
+ $("#rankTabs").innerHTML=[...(pinned?[{id:"semana",name:"🏆 Desafio da semana"}]:[]),{id:"geral",name:"Geral"},...GAMES.filter(g=>!g.noRank)].map(g=>`<button data-t="${g.id}" aria-pressed="${g.id===rankTab}">${g.name}</button>`).join("");
+ if(featOn){const fs=$("#fSeason");fs.innerHTML=`<option value="atual">${esc(cfg.season?cfg.season.nome:"Atual")}</option>`+(cfg.hist||[]).map((h,i)=>`<option value="${i}">${esc(h.nome)}</option>`).join("")+`<option value="tudo">Histórico completo</option>`;fs.value=[...fs.options].some(o=>o.value===rankSeason)?rankSeason:"atual";fs.disabled=rankTab==="semana"}
  const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.t)).map(r=>[norm(r.t),r.t])).values()].sort();const turmas=[...TURMAS.map(x=>x.t),...extra];
  $("#rankSt").textContent=!srvUrl?(inClaude?"Ranking deste aparelho. O ranking online funciona na versão instalada pelo GitHub Pages.":"Ranking deste computador. Para juntar todos os computadores, o professor configura o ranking online."):online?`Ranking online de todos os computadores · atualizado às ${new Date(lastSync).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}`+(queue.length?` · ${queue.length} resultado(s) deste computador aguardando envio`:""):"Sem conexão com o ranking online agora. Mostrando os últimos dados recebidos e os resultados deste computador.";
  const sel=$("#fTurma"),cur=sel.value;
@@ -2019,17 +2400,18 @@ function renderRank(){
  sel.value=!sel.dataset.ok?"*":(cur==="*"||cur===""||turmas.includes(cur)?cur:"*");sel.dataset.ok=1;
  const st=$("#fTema"),ct=st.value;
  st.innerHTML=`<option value="">Todos os temas</option>`+THEMES.map(t=>`<option value="${t.id}">${esc(t.id==="todos"?"Revisão geral (todos)":t.nome)}</option>`).join("");st.value=ct;
- const sub0=r=>rankTab==="geral"?`${r.c} jogo${r.c>1?"s":""}`:esc((THEMES.find(t=>t.id===(r.m||"todos"))||{nome:"Tema do professor"}).nome);
+const sub0=r=>rankTab==="geral"?`${r.c} jogo${r.c>1?"s":""}`:esc((THEMES.find(t=>t.id===(r.m||"todos"))||{nome:"Tema do professor"}).nome);
  if(sel.value==="*"){$("#podium").innerHTML="";const blocks=turmas.map(t=>{const L=bestPer(rankTab,t,st.value);if(!L.length)return "";const x=turmaOf(t),tp=L[0].s||1;
-   return `<div class="rk-turma"><h3>${esc(t)}${x?` <small>${x.s} · nível ${lvName(x.l)}</small>`:" <small>outra turma</small>"}<em>${L.length} aluno${L.length>1?"s":""}</em></h3>${L.map((r,j)=>`<div class="li"><span class="p">${j<3?["🥇","🥈","🥉"][j]:(j+1)+"º"}</span><span class="n">${esc(r.n)}<small>${sub0(r)}</small></span><span class="s">${r.s}</span><span class="barline"><i style="width:${Math.max(3,r.s/tp*100)}%"></i></span></div>`).join("")}</div>`}).join("");
+   return `<div class="rk-turma"><h3>${esc(t)}${x?` <small>${x.s} · nível ${lvName(x.l)}</small>`:" <small>outra turma</small>"}<em>${L.length} aluno${L.length>1?"s":""}</em></h3>${L.map((r,j)=>`<div class="li"><span class="p">${j<3?["🥇","🥈","🥉"][j]:(j+1)+"º"}</span><span class="n">${r.a?`<i class="rav">${esc(r.a)}</i>`:""}${esc(r.n)}<small>${sub0(r)}</small></span><span class="s">${r.s}</span><span class="barline"><i style="width:${Math.max(3,r.s/tp*100)}%"></i></span></div>`).join("")}</div>`}).join("");
    $("#rankList").innerHTML=blocks||`<p class="empty">Ainda não há pontuações aqui. Jogue uma partida ou cole os códigos dos alunos na Área do professor.</p>`;$("#rankList").classList.add("multi");return}
  $("#rankList").classList.remove("multi");
  const list=bestPer(rankTab,sel.value,st.value),top=list[0]?list[0].s||1:1;
  const sub=r=>`${esc(r.t)}${rankTab==="geral"?` · ${r.c} jogo${r.c>1?"s":""}`:` · ${esc((THEMES.find(t=>t.id===(r.m||"todos"))||{nome:"Tema do professor"}).nome)}`}`;
  $("#podium").innerHTML=list.length?[list[1],list[0],list[2]].map((r,j)=>r?`<div><small>${[2,1,3][j]}º lugar</small><span>${esc(r.n)}</span><b>${r.s}</b><small>${esc(r.t)}</small></div>`:"<span></span>").join(""):"";
- $("#rankList").innerHTML=list.length?list.map((r,j)=>`<div class="li"><span class="p">${j+1}º</span><span class="n">${esc(r.n)}<small>${sub(r)}</small></span><span class="s">${r.s}</span><span class="barline"><i style="width:${Math.max(3,r.s/top*100)}%"></i></span></div>`).join(""):`<p class="empty">Ainda não há pontuações aqui. Jogue uma partida ou cole os códigos dos alunos na Área do professor.</p>`;
+ $("#rankList").innerHTML=list.length?list.map((r,j)=>`<div class="li"><span class="p">${j+1}º</span><span class="n">${r.a?`<i class="rav">${esc(r.a)}</i>`:""}${esc(r.n)}<small>${sub(r)}</small></span><span class="s">${r.s}</span><span class="barline"><i style="width:${Math.max(3,r.s/top*100)}%"></i></span></div>`).join(""):`<p class="empty">Ainda não há pontuações aqui. Jogue uma partida ou cole os códigos dos alunos na Área do professor.</p>`;
 }
 $("#rankTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){rankTab=b.dataset.t;renderRank()}});
+$("#fSeason").addEventListener("change",()=>{rankSeason=$("#fSeason").value;renderRank()});
 /* ---- lista do ranking em PDF (gerado no próprio app, sem internet) ---- */
 function pdfBytes(pages){const W=595,H=842;const enc=t=>{let o="";for(const ch of String(t)){let c=ch.charCodeAt(0);if("–—".includes(ch))c=45;else if(ch==="•")c=183;else if(c>255)c=63;const x=String.fromCharCode(c);o+=(x==="("||x===")"||x==="\\")?"\\"+x:x}return o};
  const objs=[];const add=x=>{objs.push(x);return objs.length};
@@ -2085,12 +2467,12 @@ $("#rkPdf").addEventListener("click",()=>{if(!inClaude&&!unlocked){renderProf();
 function fillPk(){const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.t)).map(r=>[norm(r.t),r.t])).values()].sort();
  const keep=(id,html)=>{const el=$(id),v=el.value;el.innerHTML=html;if(v&&[...el.options].some(o=>o.value===v))el.value=v};
  keep("#pkTurma",`<option value="*">Uma página para cada turma</option><option value="">Todas as turmas juntas</option>`+[...TURMAS.map(x=>x.t),...extra].map(t=>{const x=turmaOf(t);return `<option value="${esc(t)}">${esc(t)}${x?` · ${x.s}`:""}</option>`}).join(""));
- keep("#pkJogo",`<option value="geral">Geral (todos os jogos)</option>`+GAMES.filter(g=>!g.noRank).map(g=>`<option value="${g.id}">${esc(g.name)}</option>`).join(""));
+ keep("#pkJogo",(pinned?`<option value="semana">Desafio da semana</option>`:"")+`<option value="geral">Geral (todos os jogos)</option>`+GAMES.filter(g=>!g.noRank).map(g=>`<option value="${g.id}">${esc(g.name)}</option>`).join(""));
  keep("#pkTema",`<option value="">Todos os temas</option>`+THEMES.map(t=>`<option value="${t.id}">${esc(t.id==="todos"?"Revisão geral (todos)":t.nome)}</option>`).join(""))}
 $("#fTurma").addEventListener("change",renderRank);$("#fTema").addEventListener("change",renderRank);
 
 /* ================= PROFESSOR ================= */
-$("#tGame").innerHTML=GAMES.map(g=>`<option value="${g.id}">${g.name}</option>`).join("");
+$("#tGame").innerHTML=GAMES.filter(g=>g.id!=="aovivo").map(g=>`<option value="${g.id}">${g.name}</option>`).join("");
 const tSel=()=>{const g=GAMES.find(x=>x.id===$("#tGame").value),t=THEMES.find(x=>x.id===$("#tTheme").value);const ok=gameOk(g,t);
  $("#tMsg").textContent=ok?`Selecionado: ${g.name}, tema ${t.nome}.`:gameWhy(g)+".";$("#tMsg").style.color=ok?"":"var(--bad)";return ok?{g,t}:null};
 $("#tGame").addEventListener("change",tSel);$("#tTheme").addEventListener("change",tSel);
@@ -2143,7 +2525,7 @@ function renderCustom(open){if(open!==undefined)openRv=open;
  if(!list.length){box.innerHTML="";return}
  box.innerHTML=`<h3 style="margin-top:18px;font-size:22px">Seus temas</h3>`+list.map(t=>`<div class="ct" data-id="${esc(t.id)}"><h4>${esc(t.nome)}</h4><p class="small">${esc(t.ano)} · ${t.quiz.length} perguntas · ${t.sorts.length} conjuntos para classificar · ${t.words.length} palavras · ${(t.seqs||[]).length} sequências</p>
  <div class="row"><button data-a="rv" class="ghost">${openRv===t.id?"Fechar revisão":"Revisar"}</button><button data-a="play">Jogar</button><button data-a="link" class="ghost">Copiar link para os alunos</button><button data-a="code" class="ghost">Copiar código</button>${srvUrl&&!inClaude?(t.server?`<span class="okb">Publicado para todos</span>`:`<button data-a="pub">Publicar para todos</button>`):""}<button data-a="del" class="ghost">Excluir</button></div>
- ${openRv===t.id?`<ul class="rv">${t.quiz.map((q,k)=>`<li><div><b>${esc(q[0])}</b><span>Certa: ${esc(q[1][0])} · Erradas: ${q[1].slice(1).map(esc).join(" / ")}</span></div><button data-a="dq" data-k="${k}" aria-label="Remover pergunta">Remover</button></li>`).join("")}${t.sorts.map((S,k)=>`<li><div><b>Classificar: ${esc(S.t)}</b><span>${S.g.map((g,j)=>`${esc(g)}: ${S.i.filter(x=>x[1]===j).map(x=>esc(x[0])).join(", ")}`).join(" | ")}</span></div><button data-a="ds" data-k="${k}" aria-label="Remover conjunto">Remover</button></li>`).join("")}<li><div><b>Palavras do caça-palavras</b><span>${t.words.map(w=>esc(w[0])).join(", ")}</span></div></li></ul>`:""}</div>`).join("")}
+ ${openRv===t.id?`<div class="row"><button data-a="nq" type="button">+ Nova pergunta</button></div><ul class="rv">${t.quiz.map((q,k)=>`<li><div><b>${esc(q[0])}</b><span>Certa: ${esc(q[1][0])} · Erradas: ${q[1].slice(1).map(esc).join(" / ")} · <i class="nv nv${nivelOf(q)}">${NIVEIS[nivelOf(q)]}</i></span></div><button data-a="eq" data-k="${k}" class="ghost" type="button">Editar</button><button data-a="dq" data-k="${k}" aria-label="Remover pergunta">Remover</button></li>`).join("")}${t.sorts.map((S,k)=>`<li><div><b>Classificar: ${esc(S.t)}</b><span>${S.g.map((g,j)=>`${esc(g)}: ${S.i.filter(x=>x[1]===j).map(x=>esc(x[0])).join(", ")}`).join(" | ")}</span></div><button data-a="ds" data-k="${k}" aria-label="Remover conjunto">Remover</button></li>`).join("")}<li><div><b>Palavras do caça-palavras</b><span>${t.words.map(w=>esc(w[0])).join(", ")}</span></div></li></ul>`:""}</div>`).join("")}
 $("#gList").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const card=b.closest(".ct");const t=THEMES.find(x=>x.id===card.dataset.id);if(!t)return;const a=b.dataset.a;
  if(a==="rv"){renderCustom(openRv===t.id?null:t.id)}
  if(a==="play"){themeId=t.id;save("arenabio.theme",themeId);homeStep="game";show("home");renderHome()}
@@ -2162,7 +2544,7 @@ $("#gImpBtn").addEventListener("click",async()=>{try{const t=await unpackTheme($
 fillTeacherSelects();renderCustom();
 {const hp=new URLSearchParams(location.hash.slice(1));const code=hp.get("tema");if(code)unpackTheme(code).then(t=>{addCustom(t);saveCustoms();themeId=t.id;save("arenabio.theme",themeId);const g=hp.get("jogo");if(GAMES.some(x=>x.id===g)&&gameOk(GAMES.find(x=>x.id===g),t)){pinned={g,m:t.id};save("arenabio.pin",pinned)}fillTeacherSelects();renderHome();renderCustom()}).catch(()=>{})}
 
-function renderProf(){const need=!inClaude&&!unlocked;if(!need)fillPk();$("#lock").classList.toggle("hidden",!need);$("#profBody").classList.toggle("hidden",need);
+function renderProf(){const need=!inClaude&&!unlocked;if(!need){fillPk();if(typeof featOn!=="undefined"&&featOn)fillProfExtras()}$("#lock").classList.toggle("hidden",!need);$("#profBody").classList.toggle("hidden",need);
  $("#logoutRow").classList.toggle("hidden",inClaude);if(!inClaude)$("#gImpBox").open=true;
  $("#srvIn").value=srvUrl;$("#srvSt").textContent=inClaude?"Dentro do Claude o ranking online não funciona. Aqui você gera os temas; depois publique pela versão instalada (GitHub Pages).":srvUrl?(online?"Conectado: os pontos de todos os computadores vão para a sua planilha.":"Configurado. Toque em Testar para conferir a conexão."):"Ainda não configurado: cada computador guarda o próprio ranking.";
  if(need)setTimeout(()=>$("#lockK").focus(),50)}
@@ -2202,6 +2584,311 @@ $("#clearNo").addEventListener("click",()=>closeClear(""));
 $("#clearYes").addEventListener("click",async()=>{scores=[];save("arenabio.scores",scores);queue=[];save("arenabio.queue",queue);
  if(srvUrl&&!inClaude){try{const j=await apiPost({a:"zerar",k:tKey()});if(j.ok){remote=[];save("arenabio.remote",remote);closeClear("Ranking zerado em todos os computadores.");return}closeClear("Este computador foi zerado, mas o ranking online recusou a chave do professor.");return}catch(e){closeClear("Este computador foi zerado, mas não consegui falar com o ranking online. Tente de novo com internet.");return}}
  closeClear("Ranking zerado.")});
+
+/* =====================================================================
+   MELHORIAS v3: medalhas, ofensiva, avatar, revanche, desafio da semana,
+   relatórios, temporadas, notas, lista de alunos, cópia de segurança,
+   modo projetor e jogo ao vivo
+   ===================================================================== */
+var featOn=false;
+const AVATARS=["🧬","🦠","🔬","🌱","🐸","🦋","🐢","🦉","🐝","🌍","⚡","🧪","🦊","🐬","🌵","🍄","🦖","🐙","🌻","🚀"];
+const dayKey=d=>{const x=new Date(d);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const prevSchoolDay=d=>{const x=new Date(d);do{x.setDate(x.getDate()-1)}while(x.getDay()===0||x.getDay()===6);return x};
+const weekStart=()=>{const x=new Date();x.setHours(0,0,0,0);const w=(x.getDay()+6)%7;x.setDate(x.getDate()-w);return x.getTime()};
+const meKey=()=>keyOf({n:player.n,t:player.t});
+const myScores=()=>player.n&&player.t?allScores().filter(r=>keyOf(r)===meKey()):[];
+function streakOf(list){const days=new Set(list.map(r=>dayKey(r.d)));let d=new Date();if(d.getDay()===0||d.getDay()===6)d=prevSchoolDay(d);
+ if(!days.has(dayKey(d)))d=prevSchoolDay(d);let n=0;for(let i=0;i<400&&days.has(dayKey(d));i++){n++;d=prevSchoolDay(d)}return n}
+
+/* ---------- registro de respostas (relatório de erros) ---------- */
+let curQ=null,ansLog=load("arenabio.ans",[]),ansQ=load("arenabio.ansq",[]),srvV=+load("arenabio.srvv",1)||1;
+function setQ(q){curQ=typeof q==="string"?q:null}
+function logAns(ok,who){if(!curQ)return;const q=curQ;curQ=null;
+ const w=who||{n:player.n,t:player.t};if(!w.n)return;
+ const r={n:w.n,t:w.t||"",m:themeId,q:q.slice(0,220),ok:ok?1:0,d:Date.now()};
+ ansLog.push(r);if(ansLog.length>5000)ansLog=ansLog.slice(-5000);save("arenabio.ans",ansLog);
+ if(srvUrl&&!inClaude){ansQ.push(r);if(ansQ.length>3000)ansQ=ansQ.slice(-3000);save("arenabio.ansq",ansQ)}}
+let flushingA=false;
+async function flushAns(){if(!srvUrl||inClaude||srvV<2||!ansQ.length||flushingA)return;flushingA=true;
+ try{while(ansQ.length){const send=ansQ.slice(0,300);const j=await apiPost({a:"resp",list:send});if(!j.ok)break;ansQ=ansQ.slice(send.length);save("arenabio.ansq",ansQ)}}catch(e){}flushingA=false}
+
+/* ---------- configurações do professor vindas do servidor ---------- */
+let cfg=load("arenabio.cfg",{})||{},alunos=load("arenabio.alunos",{})||{};
+async function pullExtras(){if(!srvUrl||inClaude)return;try{const j=await api({a:"temas"});if(!j.ok)return;
+  if("cfg" in j){srvV=2;save("arenabio.srvv",2);cfg=j.cfg||{};save("arenabio.cfg",cfg);alunos=j.alunos||{};save("arenabio.alunos",alunos);fillNameSel();renderMe();flushAns()}
+  else{srvV=1;save("arenabio.srvv",1)}}catch(e){}}
+async function saveCfg(){save("arenabio.cfg",cfg);if(srvUrl&&!inClaude&&srvV>=2){try{const j=await apiPost({a:"cfg",k:tKey(),cfg});return !!j.ok}catch(e){return false}}return !srvUrl}
+const seasonStart=()=>cfg.season&&cfg.season.start||0;
+let rankSeason="atual";
+function inSeason(r){if(rankSeason==="tudo")return true;if(rankSeason==="atual")return (r.d||0)>=seasonStart();const h=(cfg.hist||[])[+rankSeason];return h?(r.d||0)>=h.start&&(r.d||0)<h.end:true}
+
+/* ---------- lista de alunos: o aluno escolhe o nome ---------- */
+function fillNameSel(){const t=$("#pTurma").value,list=(alunos[t]||[]).slice().sort((a,b)=>a.localeCompare(b,"pt-BR"));const sel=$("#pNameSel"),inp=$("#pName");
+ if(list.length){sel.innerHTML=`<option value="">Escolha seu nome</option>`+list.map(n=>`<option>${esc(n)}</option>`).join("");sel.value=list.includes(inp.value)?inp.value:"";if(!list.includes(inp.value)){inp.value="";}sel.classList.remove("hidden");inp.classList.add("hidden")}
+ else{sel.classList.add("hidden");inp.classList.remove("hidden")}}
+
+/* ---------- medalhas ---------- */
+const MEDALS=[
+ {id:"m1",ic:"🎮",n:"Primeira partida",d:"Jogue 1 partida.",f:c=>c.n>=1},
+ {id:"m2",ic:"🔟",n:"Dedicação",d:"Jogue 10 partidas.",f:c=>c.n>=10},
+ {id:"m3",ic:"🏃",n:"Maratonista",d:"Jogue 50 partidas.",f:c=>c.n>=50},
+ {id:"m4",ic:"🧭",n:"Explorador",d:"Jogue 6 jogos diferentes.",f:c=>c.g>=6},
+ {id:"m5",ic:"🗂️",n:"Colecionador",d:"Jogue todos os jogos com ranking.",f:c=>c.g>=c.gAll},
+ {id:"m6",ic:"💯",n:"Mil pontos",d:"Faça 1.000 pontos numa partida.",f:c=>c.max>=1000},
+ {id:"m7",ic:"👑",n:"Recordista",d:"Fique em 1º lugar da turma em algum jogo.",f:c=>c.first},
+ {id:"m8",ic:"🔥",n:"Ofensiva de 3",d:"Jogue 3 dias de aula seguidos.",f:c=>c.st>=3},
+ {id:"m9",ic:"☄️",n:"Ofensiva de 7",d:"Jogue 7 dias de aula seguidos.",f:c=>c.st>=7},
+ {id:"m10",ic:"🎓",n:"Mestre do tema",d:"Some 3.000 pontos num mesmo tema.",f:c=>c.tema>=3000},
+ {id:"m11",ic:"🎯",n:"Mira certeira",d:"Acerte 10 perguntas seguidas.",f:c=>c.seq>=10},
+ {id:"m12",ic:"🌎",n:"Revisão geral",d:"Jogue com o tema Todos os temas.",f:c=>c.todos}];
+function medalCtx(){const mine=myScores(),ranked=GAMES.filter(g=>!g.noRank&&g.id!=="aovivo");
+ const per={};mine.forEach(r=>{per[r.m]=(per[r.m]||0)+r.s});
+ let seq=0,best=0;ansLog.filter(a=>norm(a.n)===norm(player.n)&&norm(a.t)===norm(player.t)).forEach(a=>{seq=a.ok?seq+1:0;best=Math.max(best,seq)});
+ const games=new Set(mine.map(r=>r.g));let first=false;
+ if(mine.length)for(const g of games){const b=bestPer(g,player.t);if(b[0]&&keyOf(b[0])===meKey()){first=true;break}}
+ return {n:mine.length,g:games.size,gAll:ranked.length,max:Math.max(0,...mine.map(r=>r.s)),first,st:streakOf(mine),tema:Math.max(0,...Object.values(per)),seq:best,todos:mine.some(r=>r.m==="todos")}}
+function earned(){if(!player.n||!player.t)return [];const c=medalCtx();return MEDALS.filter(m=>m.f(c)).map(m=>m.id)}
+function newMedals(){if(!player.n||!player.t)return [];const all=load("arenabio.medals",{});const k=meKey(),had=new Set(all[k]||[]),now=earned();all[k]=now;save("arenabio.medals",all);return now.filter(x=>!had.has(x)).map(id=>MEDALS.find(m=>m.id===id))}
+function renderMe(){const box=$("#meCard");if(!box)return;$("#pAv").textContent=player.a||"🙂";
+ if(!player.n||!player.t){box.classList.add("hidden");return}box.classList.remove("hidden");
+ const mine=myScores(),st=streakOf(mine),got=new Set(earned());
+ box.innerHTML=`<div class="me-top"><span class="me-av">${player.a||"🙂"}</span><div class="me-t"><b>${esc(player.n)}</b><small>${esc(player.t)} · ${mine.length} partida${mine.length===1?"":"s"}</small></div><span class="me-fire${st?"":" off"}" title="Dias de aula seguidos jogando">🔥 <b>${st}</b> <small>dia${st===1?"":"s"}</small></span></div>
+ <div class="me-med" role="list">${MEDALS.map(m=>`<span role="listitem" class="md${got.has(m.id)?" on":""}" title="${esc(m.n)}: ${esc(m.d)}">${m.ic}</span>`).join("")}</div>
+ <details class="me-more"><summary>${got.size} de ${MEDALS.length} medalhas · ver todas</summary><ul>${MEDALS.map(m=>`<li class="${got.has(m.id)?"on":""}"><span>${m.ic}</span><b>${esc(m.n)}</b><small>${esc(m.d)}</small></li>`).join("")}</ul></details>`}
+
+/* ---------- avatar ---------- */
+$("#pAv").addEventListener("click",()=>{const p=$("#avPick");p.classList.toggle("hidden");if(!p.classList.contains("hidden"))p.innerHTML=AVATARS.map(a=>`<button type="button" data-a="${a}" aria-label="Avatar ${a}" class="${a===player.a?"sel":""}">${a}</button>`).join("")});
+$("#avPick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;player.a=b.dataset.a;save("arenabio.player",player);$("#avPick").classList.add("hidden");sfx("pop");renderMe()});
+
+/* ---------- desafio da semana ---------- */
+function weekTop(t){if(!pinned)return [];const ws=weekStart();const m=new Map();
+ for(const r of allScores()){if(r.g!==pinned.g||(r.m||"todos")!==pinned.m||(r.d||0)<ws||(t&&norm(r.t)!==norm(t)))continue;const k=keyOf(r);if(!m.has(k)||m.get(k).s<r.s)m.set(k,r)}
+ return [...m.values()].sort((a,b)=>b.s-a.s)}
+function renderWeek(){const box=$("#pinBox");if(!box||box.classList.contains("hidden")||!pinned)return;const top=weekTop(player.t).slice(0,3);
+ $("#pinWeek").innerHTML=top.length?`<p class="small" style="margin:6px 0 2px">Top da semana${player.t?" na "+esc(player.t):""}:</p><ol class="wk">${top.map((r,j)=>`<li><span>${["🥇","🥈","🥉"][j]}</span>${esc(r.a||"")} ${esc(r.n)} <b>${r.s}</b></li>`).join("")}</ol>`:`<p class="small" style="margin:6px 0 0">Ninguém jogou o desafio desta semana ainda. Seja o primeiro!</p>`}
+
+/* ---------- arquivos (PDF / JSON) ---------- */
+async function saveFile(fname,data,mime,msgEl){const say=t=>{if(msgEl)msgEl.textContent=t};
+ if(inClaude){const d=await claude.use("downloads");if(!d){say("Esta visualização não permite baixar arquivos. Use o app pelo link tinyurl.com/arenabioprof.");return false}
+  try{await d.save({filename:fname,data});return true}catch(e){say(e&&e.code==="declined"?"Download cancelado.":"Não foi possível baixar aqui.");return false}}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:mime}));a.download=fname;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);return true}
+const slugf=x=>String(x).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+/* PDF de tabela genérico: groups=[{title,sub,rows:[[...]]}], cols=[{h,x,w,al,b,c}] */
+function tablePdf(groups,cols,foot){const enc=pdfBytes([]).enc;const rgb=h=>{const n=parseInt(h.slice(1),16);return [(n>>16&255)/255,(n>>8&255)/255,(n&255)/255].map(x=>x.toFixed(3)).join(" ")};
+ const hoje=new Date().toLocaleDateString("pt-BR"),hora=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});const pages=[];
+ const cut=(s,w,sz)=>{s=String(s);const max=Math.floor(w/(sz*.5));return s.length>max?s.slice(0,max-3)+"...":s};
+ groups.forEach(g=>{let i=0,part=1;do{const ops=[];const T=(x,y,sz,b,str,col="#1d2b26")=>ops.push(`BT /F${b?2:1} ${sz} Tf ${rgb(col)} rg ${x.toFixed(1)} ${y.toFixed(1)} Td (${enc(str)}) Tj ET`);const R=(x,y,w,h,col)=>ops.push(`${rgb(col)} rg ${x} ${y} ${w} ${h} re f`);
+  R(0,772,595,70,"#0e3b2c");R(0,768,595,4,"#c4e85a");T(40,810,20,1,"Arena Bio · Prof. Reinaldo","#ffffff");T(40,790,10,0,"EE Princesa Isabel · Caratinga-MG · Ciências e Biologia","#cfe6c4");T(470,810,10,1,hoje,"#ffffff");T(470,795,9,0,"às "+hora,"#cfe6c4");
+  T(40,735,20,1,g.title+(part>1?" (continuação)":""));if(g.sub)T(40,716,10.5,0,g.sub,"#4a5d55");
+  let y=688;R(40,y-6,515,24,"#e8f3dc");cols.forEach(c=>T(c.al==="r"?c.x+c.w-c.h.length*5.2:c.x,y+2,10,1,c.h));y-=26;
+  while(i<g.rows.length&&y>70){const row=g.rows[i];if(i%2)R(40,y-8,515,24,"#f6f8f4");
+   cols.forEach((c,k)=>{const v=row[k]==null?"":String(row[k]);const sz=c.sz||10.5;const tx=cut(v,c.w,sz);const col=typeof c.c==="function"?c.c(row):(c.c||"#1d2b26");T(c.al==="r"?c.x+c.w-tx.length*sz*.53:c.x,y,sz,c.b,tx,col)});
+   y-=24;i++}
+  if(!g.rows.length)T(40,y,11,0,"Sem dados para mostrar.","#6b7d75");
+  R(40,52,515,.8,"#c9d6cf");(foot||[]).forEach((f,k)=>T(40,38-k*12,8.5,0,f,"#6b7d75"));pages.push(ops);part++}while(i<g.rows.length)});
+ pages.forEach((ops,k)=>ops.push(`BT /F1 8.5 Tf ${rgb("#6b7d75")} rg 505 26 Td (${enc(`Página ${k+1} de ${pages.length}`)}) Tj ET`));
+ return pdfBytes(pages).b}
+
+/* ---------- relatórios ---------- */
+let repData=null;
+async function loadRep(){const msg=$("#repMsg");
+ if(srvUrl&&!inClaude&&srvV>=2){msg.textContent="Buscando respostas de todos os computadores…";try{const j=await api({a:"resp",k:tKey()});if(j.ok&&j.r){repData={q:j.r.q,a:j.r.a,src:"online"};return}}catch(e){}}
+ const q={},a={};ansLog.forEach(r=>{const kq=r.m+"|"+r.q+"|"+r.t;(q[kq]=q[kq]||{m:r.m,q:r.q,t:r.t,n:0,ok:0});q[kq].n++;q[kq].ok+=r.ok;
+  const ka=norm(r.n)+"|"+r.t+"|"+r.m;(a[ka]=a[ka]||{n:r.n,t:r.t,m:r.m,q:0,ok:0});a[ka].q++;a[ka].ok+=r.ok});
+ repData={q:Object.values(q),a:Object.values(a),src:"local"}}
+const temaNome=id=>id==="todos"?"Todos os temas":(THEMES.find(t=>t.id===id)||{nome:"Tema do professor"}).nome;
+const pct=(ok,n)=>n?Math.round(ok/n*100):0;
+function repRows(){const tipo=$("#repTipo").value,tu=$("#repTurma").value,te=$("#repTema").value;if(!repData)return {rows:[],tipo};
+ const fT=x=>!tu||norm(x.t)===norm(tu),fM=x=>!te||x.m===te;
+ if(tipo==="q"){const m=new Map();repData.q.filter(x=>fT(x)&&fM(x)).forEach(x=>{const k=x.m+"|"+x.q;const o=m.get(k)||{q:x.q,m:x.m,n:0,ok:0};o.n+=x.n;o.ok+=x.ok;m.set(k,o)});
+  return {tipo,rows:[...m.values()].filter(x=>x.n>=1).sort((a,b)=>pct(a.ok,a.n)-pct(b.ok,b.n)||b.n-a.n)}}
+ const m=new Map();repData.a.filter(x=>fT(x)&&fM(x)).forEach(x=>{const k=norm(x.n)+"|"+norm(x.t);const o=m.get(k)||{n:x.n,t:x.t,q:0,ok:0,tm:{}};o.q+=x.q;o.ok+=x.ok;const tm=o.tm[x.m]||(o.tm[x.m]={q:0,ok:0});tm.q+=x.q;tm.ok+=x.ok;m.set(k,o)});
+ const games=new Map();allScores().filter(r=>inSeason(r)&&(!tu||norm(r.t)===norm(tu))&&(!te||r.m===te)).forEach(r=>{const k=norm(r.n)+"|"+norm(r.t);games.set(k,(games.get(k)||0)+1);if(!m.has(k))m.set(k,{n:r.n,t:r.t,q:0,ok:0,tm:{}})});
+ return {tipo,rows:[...m.entries()].map(([k,o])=>{const weak=Object.entries(o.tm).filter(([,v])=>v.q>=3).sort((a,b)=>pct(a[1].ok,a[1].q)-pct(b[1].ok,b[1].q))[0];return {...o,par:games.get(k)||0,weak:weak?temaNome(weak[0])+" ("+pct(weak[1].ok,weak[1].q)+"%)":"—"}}).sort((a,b)=>a.t.localeCompare(b.t)||a.n.localeCompare(b.n,"pt-BR"))}}
+function renderRep(){const {tipo,rows}=repRows();const out=$("#repOut");
+ if(!repData){out.innerHTML="";return}
+ $("#repMsg").textContent=(repData.src==="online"?"Respostas de todos os computadores.":"Respostas registradas neste computador.")+(rows.length?"":" Ainda não há respostas com esses filtros.");
+ if(tipo==="q")out.innerHTML=rows.length?`<table class="rtab"><thead><tr><th>Pergunta</th><th>Tema</th><th>Respostas</th><th>Acertos</th></tr></thead><tbody>${rows.slice(0,60).map(r=>{const p=pct(r.ok,r.n);return `<tr><td>${esc(r.q)}</td><td>${esc(temaNome(r.m))}</td><td>${r.n}</td><td><span class="pbar ${p<50?"low":p<75?"mid":"hi"}"><i style="width:${p}%"></i></span><b>${p}%</b></td></tr>`}).join("")}</tbody></table>`:"";
+ else out.innerHTML=rows.length?`<table class="rtab"><thead><tr><th>Aluno</th><th>Turma</th><th>Partidas</th><th>Perguntas</th><th>Acertos</th><th>Tema mais fraco</th></tr></thead><tbody>${rows.map(r=>{const p=pct(r.ok,r.q);return `<tr><td>${esc(r.n)}</td><td>${esc(r.t)}</td><td>${r.par}</td><td>${r.q}</td><td>${r.q?`<span class="pbar ${p<50?"low":p<75?"mid":"hi"}"><i style="width:${p}%"></i></span><b>${p}%</b>`:"—"}</td><td>${esc(r.weak)}</td></tr>`}).join("")}</tbody></table>`:""}
+async function repPdf(){if(!repData)await loadRep();const {tipo,rows}=repRows();const tu=$("#repTurma").value,te=$("#repTema").value;
+ const sub=`Turma: ${tu||"todas"}   ·   Tema: ${te?temaNome(te):"todos"}`;let b;
+ if(tipo==="q")b=tablePdf([{title:"Perguntas mais erradas",sub,rows:rows.slice(0,200).map(r=>[r.q,temaNome(r.m),r.n,pct(r.ok,r.n)+"%"])}],[{h:"Pergunta",x:46,w:300,sz:9},{h:"Tema",x:350,w:110,sz:9},{h:"Resp.",x:462,w:36,al:"r"},{h:"Acertos",x:505,w:44,al:"r",b:1,c:r=>parseInt(r[3])<50?"#d2492a":"#21915a"}],["Ordenado da pergunta com menos acertos para a com mais acertos."]);
+ else{const by=new Map();rows.forEach(r=>{(by.get(r.t)||by.set(r.t,[]).get(r.t)).push(r)});b=tablePdf([...by.entries()].map(([t,L])=>({title:"Desempenho da turma "+t,sub:`Tema: ${te?temaNome(te):"todos"}`,rows:L.map(r=>[r.n,r.par,r.q,r.q?pct(r.ok,r.q)+"%":"—",r.weak])})),[{h:"Aluno",x:46,w:170},{h:"Partidas",x:220,w:50,al:"r"},{h:"Perguntas",x:278,w:56,al:"r"},{h:"Acertos",x:340,w:48,al:"r",b:1},{h:"Tema mais fraco",x:400,w:150,sz:9}],["Acertos: porcentagem das perguntas respondidas corretamente nos jogos de alternativas."])}
+ if(await saveFile(`relatorio-${tipo==="q"?"perguntas":"alunos"}-${tu?slugf(tu.replace("º","")):"todas"}.pdf`,b,"application/pdf",$("#repMsg")))$("#repMsg").textContent="PDF do relatório gerado. Veja na pasta Downloads."}
+
+/* ---------- notas ---------- */
+function notaRows(t){const max=+$("#ntMax").value||2,crit=$("#ntCrit").value,meta=Math.max(1,+$("#ntMeta").value||10);
+ const L=bestPer("geral",t),top=L[0]?L[0].s||1:1;const par=new Map();allScores().filter(r=>inSeason(r)&&norm(r.t)===norm(t)).forEach(r=>{const k=keyOf(r);par.set(k,(par.get(k)||0)+1)});
+ const names=new Map(L.map(r=>[keyOf(r),r]));(alunos[t]||[]).forEach(n=>{const k=keyOf({n,t});if(!names.has(k))names.set(k,{n,t,s:0,c:0})});
+ return [...names.values()].map(r=>{const p=par.get(keyOf(r))||0;const v=crit==="par"?Math.min(1,p/meta)*max:(r.s/top)*max;return {n:r.n,s:r.s,p,nota:Math.round(v*10)/10}}).sort((a,b)=>b.nota-a.nota||a.n.localeCompare(b.n,"pt-BR"))}
+function renderNotas(){const t=$("#ntTurma").value,rows=notaRows(t);$("#ntOut").innerHTML=rows.length?`<table class="rtab"><thead><tr><th>Aluno</th><th>Pontos</th><th>Partidas</th><th>Nota</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.n)}</td><td>${r.s}</td><td>${r.p}</td><td><b>${r.nota.toLocaleString("pt-BR",{minimumFractionDigits:1})}</b></td></tr>`).join("")}</tbody></table>`:`<p class="small">Ainda não há pontos nessa turma${cfg.season?" nesta temporada":""}.</p>`}
+async function notasPdf(){const max=+$("#ntMax").value||2,crit=$("#ntCrit").value,meta=+$("#ntMeta").value||10;const sel=$("#ntTurma").value;
+ const ts=sel==="*"?TURMAS.map(x=>x.t):[sel];const groups=ts.map(t=>({title:"Notas de participação · turma "+t,sub:`Nota máxima: ${max.toLocaleString("pt-BR")}   ·   Critério: ${crit==="par"?`meta de ${meta} partidas`:"proporcional ao 1º colocado da turma"}${cfg.season?`   ·   ${cfg.season.nome}`:""}`,rows:notaRows(t).map(r=>[r.n,r.s,r.p,r.nota.toLocaleString("pt-BR",{minimumFractionDigits:1})])})).filter(g=>g.rows.length||sel!=="*");
+ if(!groups.length){$("#ntMsg").textContent="Não há pontos para gerar as notas.";return}
+ const b=tablePdf(groups,[{h:"Aluno",x:46,w:260},{h:"Pontos",x:320,w:60,al:"r"},{h:"Partidas",x:392,w:60,al:"r"},{h:"Nota",x:470,w:70,al:"r",b:1,sz:12,c:()=>"#d2492a"}],["Pontos: soma do melhor resultado de cada jogo (ranking geral) na temporada."]);
+ if(await saveFile(`notas-${sel==="*"?"todas-as-turmas":slugf(sel.replace("º",""))}.pdf`,b,"application/pdf",$("#ntMsg")))$("#ntMsg").textContent="PDF das notas gerado. Veja na pasta Downloads."}
+
+/* ---------- caixas novas na Área do professor ---------- */
+function fillProfExtras(){const turmaOpts=(all)=>(all?`<option value="*">Todas as turmas (uma página cada)</option>`:"")+TURMAS.map(x=>`<option value="${x.t}">${x.t} · ${x.s}</option>`).join("");
+ const keep=(id,html)=>{const el=$(id),v=el.value;el.innerHTML=html;if(v&&[...el.options].some(o=>o.value===v))el.value=v};
+ keep("#alTurma",turmaOpts(false));keep("#ntTurma",turmaOpts(true));keep("#repTurma",`<option value="">Todas as turmas</option>`+turmaOpts(false));
+ keep("#repTema",`<option value="">Todos os temas</option>`+THEMES.filter(t=>t.id!=="todos").map(t=>`<option value="${t.id}">${esc(t.nome)}</option>`).join(""));
+ keep("#edBase",THEMES.filter(t=>!t.custom&&t.id!=="todos").map(t=>`<option value="${t.id}">${esc(t.nome)} (${esc(t.ano)})</option>`).join(""));
+ keep("#lvTema",THEMES.map(t=>`<option value="${t.id}">${esc(t.nome)} (${esc(t.ano)})</option>`).join(""));
+ $("#alTxt").value=(alunos[$("#alTurma").value]||[]).join("\n");
+ const s=cfg.season;$("#seNow").innerHTML=s?`Temporada atual: <b>${esc(s.nome)}</b>, desde ${new Date(s.start).toLocaleDateString("pt-BR")}.`:"Ainda não há temporada: o ranking mostra todos os pontos desde o começo.";
+ $("#seHist").innerHTML=(cfg.hist||[]).map(h=>`<li>${esc(h.nome)}: ${h.start?new Date(h.start).toLocaleDateString("pt-BR"):"início"} a ${new Date(h.end).toLocaleDateString("pt-BR")}</li>`).join("");
+ if(cfg.nota){$("#ntMax").value=cfg.nota.max;$("#ntCrit").value=cfg.nota.crit;$("#ntMeta").value=cfg.nota.meta}
+ $("#ntMetaL").classList.toggle("hidden",$("#ntCrit").value!=="par");
+ $("#lvBox").classList.toggle("off",!(srvUrl&&!inClaude&&srvV>=2));
+ $("#lvNeed").textContent=inClaude?"O jogo ao vivo funciona na versão instalada (tinyurl.com/arenabioprof), com o ranking online ligado.":!srvUrl?"Configure o ranking online para usar o jogo ao vivo.":srvV<2?"O servidor da planilha precisa ser atualizado para a versão 2 (veja o LEIA-ME).":"";
+ $("#srvV").textContent=srvUrl&&!inClaude?(srvV>=2?"Servidor da planilha: versão 2 (todas as funções).":"Servidor da planilha: versão 1. Atualize para a versão 2 para ter relatórios online, lista de alunos para todos e jogo ao vivo."):"";
+ renderNotas()}
+$("#alTurma").addEventListener("change",()=>{$("#alTxt").value=(alunos[$("#alTurma").value]||[]).join("\n");$("#alMsg").textContent=""});
+$("#alSave").addEventListener("click",async()=>{const t=$("#alTurma").value;const list=[...new Set($("#alTxt").value.split(/\n|;/).map(x=>x.trim().replace(/\s+/g," ")).filter(Boolean))].slice(0,80);
+ if(list.length)alunos[t]=list;else delete alunos[t];save("arenabio.alunos",alunos);$("#alTxt").value=list.join("\n");fillNameSel();
+ if(srvUrl&&!inClaude&&srvV>=2){$("#alMsg").textContent="Salvando para todos os computadores…";try{const j=await apiPost({a:"alunos",k:tKey(),alunos});$("#alMsg").textContent=j.ok?`Lista da turma ${t} salva (${list.length} alunos) para todos os computadores.`:"O servidor recusou a chave do professor."}catch(e){$("#alMsg").textContent="Salvo neste computador. Sem conexão com o servidor agora."}}
+ else $("#alMsg").textContent=`Lista da turma ${t} salva neste computador (${list.length} alunos).`+(srvUrl&&srvV<2?" Atualize o servidor para a versão 2 para valer em todos.":"")});
+$("#seNew").addEventListener("click",async()=>{const b=$("#seNew");const nome=$("#seNome").value.trim()||"Nova temporada";
+ if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Confirmar: começar "+nome;b.classList.add("danger");$("#seMsg").textContent="O ranking da tela volta a zero. Os pontos antigos ficam guardados no histórico.";return}
+ b.dataset.c="";b.textContent="Começar nova temporada";b.classList.remove("danger");const now=Date.now();
+ if(cfg.season)(cfg.hist=cfg.hist||[]).push({nome:cfg.season.nome,start:cfg.season.start,end:now});else if(allScores().length)(cfg.hist=cfg.hist||[]).push({nome:"Antes das temporadas",start:0,end:now});
+ cfg.hist=(cfg.hist||[]).slice(-12);cfg.season={nome,start:now};const ok=await saveCfg();$("#seNome").value="";fillProfExtras();renderHome();
+ $("#seMsg").textContent=`“${nome}” começou.`+(ok?"":" Valeu só neste computador: o servidor precisa estar na versão 2 para valer em todos.")});
+["#ntMax","#ntCrit","#ntMeta","#ntTurma"].forEach(id=>$(id).addEventListener("change",()=>{cfg.nota={max:+$("#ntMax").value||2,crit:$("#ntCrit").value,meta:+$("#ntMeta").value||10};save("arenabio.cfg",cfg);$("#ntMetaL").classList.toggle("hidden",$("#ntCrit").value!=="par");renderNotas()}));
+$("#ntSave").addEventListener("click",async()=>{cfg.nota={max:+$("#ntMax").value||2,crit:$("#ntCrit").value,meta:+$("#ntMeta").value||10};const ok=await saveCfg();$("#ntMsg").textContent=ok?"Critério de nota salvo.":"Critério salvo neste computador."});
+$("#ntPdf").addEventListener("click",notasPdf);
+$("#repGo").addEventListener("click",async()=>{await loadRep();renderRep()});
+["#repTipo","#repTurma","#repTema"].forEach(id=>$(id).addEventListener("change",()=>{if(repData)renderRep()}));
+$("#repPdf").addEventListener("click",repPdf);
+
+/* ---------- editor de perguntas ---------- */
+$("#edCopy").addEventListener("click",()=>{const base=THEMES.find(t=>t.id===$("#edBase").value);if(!base)return;
+ const t={id:"c-"+Date.now().toString(36),nome:(base.nome+" (editável)").slice(0,40),ano:base.ano,quiz:base.quiz.map(q=>q.slice(0,4).map(x=>Array.isArray(x)?x.slice():x)),sorts:JSON.parse(JSON.stringify(base.sorts)),words:base.words.map(w=>w.slice()),seqs:JSON.parse(JSON.stringify(base.seqs||[])),diag:[],custom:true,server:false};
+ addCustom(t);saveCustoms();fillTeacherSelects();renderHome();renderCustom(t.id);gMsg(`Cópia “${t.nome}” criada. Edite as perguntas abaixo e depois publique para todos.`);$("#gList").scrollIntoView({behavior:"smooth"})});
+function edForm(t,k){const q=k>=0?t.quiz[k]:["",["","","",""],"",2];
+ return `<form class="edf" data-k="${k}"><label>Pergunta<textarea name="q" rows="2" maxlength="220" required>${esc(q[0])}</textarea></label>
+ <div class="edg"><label class="okl">Resposta certa<input name="o0" maxlength="120" required value="${esc(q[1][0])}"></label><label>Errada 1<input name="o1" maxlength="120" required value="${esc(q[1][1])}"></label><label>Errada 2<input name="o2" maxlength="120" required value="${esc(q[1][2])}"></label><label>Errada 3<input name="o3" maxlength="120" required value="${esc(q[1][3])}"></label></div>
+ <div class="edg"><label>Explicação (aparece depois da resposta)<input name="ex" maxlength="240" value="${esc(q[2]||"")}"></label><label>Nível<select name="lv">${[1,2,3].map(l=>`<option value="${l}"${nivelOf(q)===l?" selected":""}>${NIVEIS[l]}</option>`).join("")}</select></label></div>
+ <div class="row"><button type="submit">Salvar pergunta</button><button type="button" data-a="edx" class="ghost">Cancelar</button></div><p class="small edmsg"></p></form>`}
+$("#gList").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const card=b.closest(".ct");if(!card)return;const t=THEMES.find(x=>x.id===card.dataset.id);if(!t)return;
+ if(b.dataset.a==="eq"||b.dataset.a==="nq"){e.stopImmediatePropagation();card.querySelectorAll(".edf").forEach(f=>f.remove());const k=b.dataset.a==="eq"?+b.dataset.k:-1;
+  const host=b.dataset.a==="eq"?b.closest("li"):card.querySelector(".rv");host.insertAdjacentHTML(b.dataset.a==="eq"?"beforeend":"afterbegin",edForm(t,k));host.querySelector(".edf textarea").focus()}
+ if(b.dataset.a==="edx"){e.stopImmediatePropagation();b.closest(".edf").remove()}},true);
+$("#gList").addEventListener("submit",e=>{const f=e.target.closest(".edf");if(!f)return;e.preventDefault();const card=f.closest(".ct");const t=THEMES.find(x=>x.id===card.dataset.id);if(!t)return;
+ const v=n=>f.elements[n].value.trim();const op=[v("o0"),v("o1"),v("o2"),v("o3")];
+ if(!v("q")||op.some(x=>!x)){f.querySelector(".edmsg").textContent="Preencha a pergunta e as quatro alternativas.";return}
+ if(new Set(op.map(x=>x.toLowerCase())).size<4){f.querySelector(".edmsg").textContent="As quatro alternativas precisam ser diferentes.";return}
+ const q=[v("q").slice(0,220),op.map(x=>x.slice(0,120)),v("ex").slice(0,240),+f.elements.lv.value];const k=+f.dataset.k;
+ if(k>=0)t.quiz[k]=q;else t.quiz.unshift(q);t.server=false;saveCustoms();renderCustom(t.id);renderHome();gMsg((k>=0?"Pergunta atualizada.":"Pergunta adicionada.")+(srvUrl&&!inClaude?" Use “Publicar para todos” para enviar a mudança.":""))});
+
+/* ---------- cópia de segurança ---------- */
+$("#bkSave").addEventListener("click",async()=>{let srv=null;$("#bkMsg").textContent="Preparando a cópia…";
+ if(srvUrl&&!inClaude&&srvV>=2){try{const j=await api({a:"backup",k:tKey()});if(j.ok)srv=j}catch(e){}}
+ const data={app:"Arena Bio",versao:3,data:new Date().toISOString(),pontuacoes:allScores(),temas:THEMES.filter(t=>t.custom).map(t=>({id:t.id,nome:t.nome,ano:t.ano,quiz:t.quiz,sorts:t.sorts,words:t.words,seqs:t.seqs||[]})),alunos,cfg,respostas:srv&&srv.respostas||ansLog};
+ if(await saveFile(`arena-bio-copia-${dayKey(Date.now())}.json`,JSON.stringify(data),"application/json",$("#bkMsg")))$("#bkMsg").textContent=`Cópia salva: ${data.pontuacoes.length} pontuações, ${data.temas.length} temas criados, ${Object.keys(alunos).length} listas de alunos${srv?" (com os dados da planilha)":""}.`});
+$("#bkFile").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(d.app!=="Arena Bio")throw 0;let nS=0,nT=0;
+ (d.pontuacoes||[]).forEach(r=>{if(!r||!r.n||!r.g)return;const x={n:String(r.n).slice(0,30),t:String(r.t||"").slice(0,12),g:String(r.g),s:+r.s||0,d:+r.d||Date.now(),m:String(r.m||"todos"),a:String(r.a||"")};if(allScores().some(y=>same(y,x)))return;scores.push(x);queueScore(x);nS++});save("arenabio.scores",scores);
+ (d.temas||[]).forEach(raw=>{try{const t=cleanTheme(raw);if(!THEMES.some(x=>x.id===t.id)){addCustom(t);nT++}}catch(err){}});saveCustoms();
+ if(d.alunos&&typeof d.alunos==="object"){alunos={...alunos,...d.alunos};save("arenabio.alunos",alunos)}if(d.cfg&&typeof d.cfg==="object"){cfg={...d.cfg};save("arenabio.cfg",cfg)}
+ fillTeacherSelects();renderHome();renderCustom();fillProfExtras();fillNameSel();$("#bkMsg").textContent=`Cópia restaurada: ${nS} pontuações novas e ${nT} temas.`}catch(err){$("#bkMsg").textContent="Este arquivo não é uma cópia do Arena Bio."}e.target.value=""});
+
+/* ---------- modo projetor e som ---------- */
+const applyProj=()=>{document.body.classList.toggle("proj",!!load("arenabio.proj",false));$("#projBtn").setAttribute("aria-pressed",!!load("arenabio.proj",false))};
+$("#projBtn").addEventListener("click",()=>{save("arenabio.proj",!load("arenabio.proj",false));applyProj();sfx("pop")});
+const applySnd=()=>{$("#sndBtn").textContent=muted?"🔇 Som desligado":"🔊 Som ligado";$("#sndBtn").setAttribute("aria-pressed",!muted);setMute()};
+$("#sndBtn").addEventListener("click",()=>{muted=!muted;save("arenabio.mute",muted);applySnd();sfx("pop")});
+if($("#mute"))$("#mute").addEventListener("click",()=>setTimeout(applySnd,0));
+applyProj();applySnd();
+
+/* ======================= JOGO AO VIVO ======================= */
+const LVC=["#d62839","#2266c4","#c98a00","#21915a"],LVS=["▲","◆","●","■"];
+let live=null;
+const liveStop=()=>{if(live&&live.tm)clearInterval(live.tm);if(live&&live.cd)clearInterval(live.cd);live=null};
+function liveScreen(html){show("live");$("#liveBox").innerHTML=html}
+const linkBaseLive=()=>linkBase().replace(/#.*$/,"");
+async function loadQR(){if(window.QRCode)return true;return new Promise(r=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";s.onload=()=>r(true);s.onerror=()=>r(false);document.head.append(s)})}
+/* --- professor --- */
+$("#lvNew").addEventListener("click",async()=>{if(!(srvUrl&&!inClaude&&srvV>=2)){$("#lvMsg").textContent=$("#lvNeed").textContent||"Indisponível aqui.";return}
+ const tema=$("#lvTema").value,NQ=+$("#lvN").value,dur=+$("#lvT").value,LV=+$("#lvL").value;$("#lvMsg").textContent="Criando a sala…";
+ let j;try{j=await apiPost({a:"livenew",k:tKey()})}catch(e){$("#lvMsg").textContent="Sem conexão com o servidor.";return}
+ if(!j.ok){$("#lvMsg").textContent="O servidor recusou a chave do professor.";return}$("#lvMsg").textContent="";
+ const old=themeId;themeId=tema;const qs=quizFor(NQ,LV,true);themeId=old;
+ liveStop();live={role:"prof",c:j.c,tema,qs,NQ,dur,qi:-1,pl:{},sc:{},ph:"lobby",log:[]};hostLobby()});
+async function lvSet(st){live.st=st;try{await apiPost({a:"livest",k:tKey(),c:live.c,st})}catch(e){}}
+async function hostLobby(){const L=live;const url=linkBaseLive()+"#live="+L.c;
+ liveScreen(`<div class="lv-lobby"><div class="lv-join"><p class="lv-k">Entre pelo celular</p><div id="lvQR" class="lv-qr"></div><p class="lv-url">${esc(url.replace(/^https?:\/\//,""))}</p><p class="lv-k">ou abra o app, toque em <b>Jogo ao vivo</b> e digite o código</p><div class="lv-code">${L.c}</div></div>
+ <div class="lv-side"><h2>${esc(temaNome(L.tema))}</h2><p class="small">${L.NQ} perguntas · ${L.dur} s cada</p><p class="lv-cnt"><b id="lvCount">0</b> alunos na sala</p><div id="lvPl" class="lv-pl"></div><div class="row"><button id="lvStart" disabled>Começar o jogo</button><button id="lvEnd" class="ghost">Fechar sala</button></div></div></div>`);
+ lvSet({ph:"lobby",tema:temaNome(L.tema),n:L.NQ});
+ if(await loadQR()){try{new QRCode($("#lvQR"),{text:url,width:260,height:260,correctLevel:QRCode.CorrectLevel.M})}catch(e){}}else $("#lvQR").innerHTML=`<p class="small">QR Code indisponível sem internet. Use o código ao lado.</p>`;
+ $("#lvEnd").onclick=()=>{lvSet({ph:"closed"});liveStop();show("prof")};$("#lvStart").onclick=()=>hostNext();
+ L.tm=setInterval(async()=>{if(live!==L)return;try{const j=await api({a:"livep",k:tKey(),c:L.c,q:-1});if(!j.ok||live!==L)return;L.pl=j.pl||{};const ids=Object.keys(L.pl);
+  if($("#lvCount")){$("#lvCount").textContent=ids.length;$("#lvPl").innerHTML=ids.map(id=>`<span>${esc(L.pl[id][2]||"🙂")} ${esc(L.pl[id][0])}</span>`).join("");$("#lvStart").disabled=!ids.length}}catch(e){}},2000)}
+function lvTop(n){const L=live;return Object.entries(L.sc).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([id,s])=>[L.pl[id]?L.pl[id][0]:"?",s,L.pl[id]?L.pl[id][2]:""])}
+function lvRanks(){const L=live;const order=Object.keys(L.pl).sort((a,b)=>(L.sc[b]||0)-(L.sc[a]||0));const out={};order.forEach((id,i)=>out[id]=[L.sc[id]||0,(L.gain||{})[id]||0,i+1]);return out}
+async function hostNext(){const L=live;if(L.tm)clearInterval(L.tm);L.qi++;if(L.qi>=L.qs.length)return hostEnd();
+ const [q,o,ex,,im]=L.qs[L.qi];const order=shuffle([0,1,2,3]);L.opts=order.map(k=>o[k]);L.right=order.indexOf(0);L.ans={};L.t0=Date.now();
+ await lvSet({ph:"q",qi:L.qi,n:L.qs.length,q,o:L.opts,img:im||"",dur:L.dur});
+ liveScreen(`<div class="lv-q"><div class="lv-top"><span class="lv-badge">Pergunta ${L.qi+1} de ${L.qs.length}</span><span class="lv-timer" id="lvTimer">${L.dur}</span><span class="lv-badge"><b id="lvAns">0</b>/${Object.keys(L.pl).length} responderam</span></div>
+  <h2 class="lv-qt">${esc(q)}</h2>${im&&QIMG[im]?`<div class="qimg lv-img">${QIMG[im]}</div>`:""}
+  <div class="lv-opts">${L.opts.map((t,k)=>`<div class="lv-o" style="--c:${LVC[k]}"><span>${LVS[k]}</span>${esc(t)}</div>`).join("")}</div>
+  <div class="row" style="justify-content:center"><button id="lvSkip" class="ghost">Encerrar o tempo</button></div></div>`);
+ $("#lvSkip").onclick=()=>hostReveal();
+ L.cd=setInterval(()=>{const left=Math.max(0,Math.ceil((L.t0+L.dur*1000-Date.now())/1000));const el=$("#lvTimer");if(el)el.textContent=left;if(left<=0){hostReveal()}},250);
+ L.tm=setInterval(async()=>{if(live!==L||L.ph==="r")return;try{const j=await api({a:"livep",k:tKey(),c:L.c,q:L.qi});if(!j.ok||live!==L)return;L.pl=j.pl||L.pl;L.ans=j.ans||{};const na=Object.keys(L.ans).length,np=Object.keys(L.pl).length;const el=$("#lvAns");if(el)el.textContent=na;if(np&&na>=np)hostReveal()}catch(e){}},1500);L.ph="q"}
+async function hostReveal(){const L=live;if(!L||L.ph!=="q")return;L.ph="r";clearInterval(L.cd);clearInterval(L.tm);
+ try{const j=await api({a:"livep",k:tKey(),c:L.c,q:L.qi});if(j.ok){L.ans=j.ans||L.ans;L.pl=j.pl||L.pl}}catch(e){}
+ const [q,,ex]=L.qs[L.qi];const cnt=[0,0,0,0];L.gain={};
+ Object.entries(L.ans).forEach(([id,[k,ms]])=>{if(k>=0&&k<4)cnt[k]++;const ok=k===L.right;const g=ok?Math.round(1000-500*Math.min(1,ms/(L.dur*1000))):0;L.gain[id]=g;L.sc[id]=(L.sc[id]||0)+g;
+  const p=L.pl[id];if(p)L.log.push({n:p[0],t:p[1],m:L.tema,q:q.slice(0,220),ok:ok?1:0,d:Date.now()})});
+ Object.keys(L.pl).forEach(id=>{if(!(id in L.sc))L.sc[id]=0});
+ const top=lvTop(5);await lvSet({ph:"r",qi:L.qi,n:L.qs.length,q,o:L.opts,right:L.right,ex,cnt,top,sc:lvRanks()});
+ const mx=Math.max(1,...cnt);sfx("win");
+ liveScreen(`<div class="lv-q"><div class="lv-top"><span class="lv-badge">Pergunta ${L.qi+1} de ${L.qs.length}</span></div><h2 class="lv-qt">${esc(q)}</h2>
+  <div class="lv-bars">${L.opts.map((t,k)=>`<div class="lv-bar${k===L.right?" ok":""}" style="--c:${LVC[k]}"><b>${cnt[k]}</b><i style="height:${Math.round(cnt[k]/mx*100)}%"></i><span>${LVS[k]} ${esc(t)}${k===L.right?" ✔":""}</span></div>`).join("")}</div>
+  <p class="lv-ex">${esc(ex||"")}</p><div class="lv-rank"><h3>Placar</h3><ol>${top.map(r=>`<li><span>${esc(r[2]||"🙂")} ${esc(r[0])}</span><b>${r[1]}</b></li>`).join("")}</ol></div>
+  <div class="row" style="justify-content:center"><button id="lvNext">${L.qi+1>=L.qs.length?"Ver o pódio":"Próxima pergunta"}</button></div></div>`);
+ $("#lvNext").onclick=()=>hostNext()}
+async function hostEnd(){const L=live;L.ph="end";const top=lvTop(50);await lvSet({ph:"end",top:top.slice(0,10),sc:lvRanks()});sfx("win");confetti();
+ const recs=Object.entries(L.sc).map(([id,s])=>{const p=L.pl[id];return p?{n:p[0],t:p[1],g:"aovivo",s,d:Date.now(),m:L.tema,a:p[2]||""}:null}).filter(Boolean);
+ recs.forEach(r=>{scores.push(r);queueScore(r)});save("arenabio.scores",scores);
+ if(L.log.length){ansQ.push(...L.log);ansLog.push(...L.log);save("arenabio.ansq",ansQ);save("arenabio.ans",ansLog.slice(-5000));flushAns()}
+ liveScreen(`<div class="lv-end"><img class="trophy" src="${ART.trophy}" alt=""><h2>Pódio</h2><div class="lv-pod">${[1,0,2].map(i=>top[i]?`<div class="p${i+1}"><span class="av">${esc(top[i][2]||"🙂")}</span><b>${esc(top[i][0])}</b><em>${top[i][1]}</em><i>${i+1}º</i></div>`:"<div></div>").join("")}</div>
+  <ol class="lv-all" start="4">${top.slice(3).map(r=>`<li>${esc(r[0])} <b>${r[1]}</b></li>`).join("")}</ol><p class="small">Os pontos de cada aluno entraram no ranking, no jogo “Ao vivo”.</p><div class="row" style="justify-content:center"><button id="lvBack">Voltar à Área do professor</button></div></div>`);
+ $("#lvBack").onclick=()=>{liveStop();show("prof")}}
+/* --- aluno --- */
+async function joinLive(code){code=String(code||"").replace(/\D/g,"").slice(0,4);if(code.length!==4){$("#jvMsg").textContent="Digite o código de 4 números que aparece na tela do professor.";return}
+ if(!player.n||!player.t){show("home");$("#pWho").textContent="Antes de entrar no jogo ao vivo, escolha sua turma e seu nome.";$("#pWho").style.color="var(--bad)";return}
+ if(!srvUrl||inClaude){$("#jvMsg").textContent="O jogo ao vivo funciona no app instalado, com internet.";return}
+ const ids=load("arenabio.liveid",{});const id=ids[code]||Math.random().toString(36).slice(2,12);ids[code]=id;save("arenabio.liveid",ids);
+ $("#jvMsg").textContent="Entrando…";let j;try{j=await apiPost({a:"join",c:code,id,n:player.n,t:player.t,av:player.a||""})}catch(e){$("#jvMsg").textContent="Sem conexão. Confira a internet.";return}
+ if(!j.ok){$("#jvMsg").textContent=j.erro==="sala"?"Não encontrei essa sala. Confira o código.":j.erro==="acao"?"O servidor da planilha ainda não tem o jogo ao vivo.":"Não deu para entrar.";return}
+ $("#jvMsg").textContent="";liveStop();live={role:"aluno",c:code,id,v:"",qi:-1,sent:-1};
+ liveScreen(`<div class="lv-st" id="lvSt"><span class="av">${esc(player.a||"🙂")}</span><h2>Você entrou!</h2><p>${esc(player.n)} · ${esc(player.t)}</p><p class="small">Aguarde o professor começar. Olhe para a tela da sala.</p></div>`);
+ const L=live;L.tm=setInterval(()=>pollLive(L),1800);pollLive(L)}
+async function pollLive(L){if(live!==L||L.busy)return;L.busy=true;try{const j=await api({a:"live",c:L.c});if(live!==L)return;const st=j&&j.st;if(!st){L.busy=false;return}
+ const sig=st.ph+":"+(st.qi==null?"":st.qi);if(sig===L.v){L.busy=false;return}L.v=sig;const me=st.sc&&st.sc[L.id];
+ if(st.ph==="closed"){liveScreen(`<div class="lv-st"><h2>A sala foi fechada.</h2><button id="lvHome">Voltar</button></div>`);$("#lvHome").onclick=()=>{liveStop();show("home")};liveStop()}
+ else if(st.ph==="lobby"){}
+ else if(st.ph==="q"){L.qi=st.qi;L.t0=performance.now();setQ(st.q);
+  liveScreen(`<div class="lv-st q"><p class="small">Pergunta ${st.qi+1} de ${st.n}</p><h2 class="lv-sq">${esc(st.q)}</h2><div class="lv-sb">${st.o.map((t,k)=>`<button data-k="${k}" style="--c:${LVC[k]}"><span>${LVS[k]}</span>${esc(t)}</button>`).join("")}</div><p class="fb" id="lvFb"></p></div>`);
+  document.querySelectorAll(".lv-sb button").forEach(b=>b.addEventListener("click",async()=>{if(L.sent===L.qi)return;L.sent=L.qi;const k=+b.dataset.k,ms=Math.round(performance.now()-L.t0);
+   document.querySelectorAll(".lv-sb button").forEach(x=>{x.disabled=true;x.classList.toggle("pick",x===b)});$("#lvFb").textContent="Resposta enviada! Aguarde…";sfx("pop");L.pick=k;
+   try{await apiPost({a:"ans",c:L.c,id:L.id,q:L.qi,k,ms})}catch(e){$("#lvFb").textContent="Falhou o envio. Confira a internet."}}))}
+ else if(st.ph==="r"){const ok=L.sent===st.qi&&L.pick===st.right;if(L.sent===st.qi)logAns(ok);else curQ=null;sfx(ok?"ok":"bad");
+  liveScreen(`<div class="lv-st ${ok?"good":"badr"}"><h2>${ok?"Acertou!":L.sent===st.qi?"Errou!":"Não respondeu"}</h2>${me?`<p class="lv-gain">+${me[1]}</p><p>Total: <b>${me[0]}</b> pontos · <b>${me[2]}º</b> lugar</p>`:""}<p class="small">Resposta certa: ${LVS[st.right]} ${esc(st.o[st.right])}</p>${st.ex?`<p class="small">${esc(st.ex)}</p>`:""}</div>`)}
+ else if(st.ph==="end"){sfx("win");if(me&&me[2]<=3)confetti();liveScreen(`<div class="lv-st end"><h2>Fim do jogo!</h2>${me?`<p class="lv-gain">${me[2]}º lugar</p><p>${me[0]} pontos</p>`:""}<button id="lvHome">Voltar aos jogos</button></div>`);$("#lvHome").onclick=()=>{liveStop();show("home")};liveStop()}
+ }catch(e){}L.busy=false}
+$("#jvGo").addEventListener("click",()=>joinLive($("#jvCode").value));
+$("#jvCode").addEventListener("keydown",e=>{if(e.key==="Enter")joinLive($("#jvCode").value)});
+$("#jvOpen").addEventListener("click",()=>{$("#jvBox").classList.toggle("hidden");if(!$("#jvBox").classList.contains("hidden"))$("#jvCode").focus()});
+{const hp=new URLSearchParams(location.hash.slice(1));const c=hp.get("live");if(c){$("#jvBox").classList.remove("hidden");$("#jvCode").value=c;if(player.n&&player.t)setTimeout(()=>joinLive(c),400);else{$("#pWho").textContent="Escolha sua turma e seu nome e toque em Entrar no jogo ao vivo.";$("#pWho").style.color="var(--bad)"}}}
+
+/* ---------- ligações finais ---------- */
+featOn=true;fillNameSel();renderMe();renderHome();pullExtras().then(()=>{if(document.body.dataset.s==="prof")fillProfExtras()});
+setInterval(()=>{flushAns();if(document.body.dataset.s==="home")pullExtras()},45000);
+addEventListener("online",flushAns);
+
 }
 </script>
 </body>
