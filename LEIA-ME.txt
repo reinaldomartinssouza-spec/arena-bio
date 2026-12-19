@@ -67,3 +67,14 @@ NOVIDADES DA VERSÃO 3 DO APP
   editor de perguntas, cópia de segurança e jogo ao vivo com QR Code.
 - Conteúdo: temas de 8º, 9º e Ensino Médio e perguntas com imagem.
 - Sala: botão de som e modo projetor no topo da tela.
+
+NOVIDADES (dezembro de 2026, parte 2)
+- Habilidades da BNCC em cada pergunta e relatório "Por habilidade da BNCC" (tela e PDF).
+- Caderno de erros: o aluno revisa as perguntas que errou até acertar; elas aparecem mais nos jogos.
+- Botão 🔈 no topo do jogo lê a pergunta e as alternativas em voz alta.
+- Loja de recompensas: moedas ganhas jogando compram avatares, cores e veículos especiais.
+- Jogos novos: Mito ou verdade, Quem quer ser cientista?, Sala de fuga e Detetive da ciência.
+- Criar tema a partir de um texto colado (livro, apostila ou resumo).
+- Gráfico de evolução semanal por turma e por aluno.
+- O código da planilha (planilha/codigo-da-planilha.gs) ganhou os dados semanais do gráfico:
+  ao atualizar o servidor para a versão 2, use este arquivo.

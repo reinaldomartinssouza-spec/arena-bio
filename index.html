@@ -278,6 +278,56 @@ body.rc-full #s-play .stage{max-width:none;padding:10px}
 @media (min-width:801px){.vpk-g{grid-template-columns:repeat(7,minmax(0,1fr))}}
 
 .vpk-row{display:flex;gap:10px;justify-content:center;align-items:center}.vpk-row .ghost{background:transparent!important;color:#fff!important;border:2px solid rgba(255,255,255,.4)!important}
+
+/* ===== v4 ===== */
+#ttsBtn{font-size:20px}#ttsBtn.on{background:var(--lime)!important;color:#0e3b2c!important}
+.me-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.me-coin{font:800 18px "Baloo 2",sans-serif;background:linear-gradient(#ffe27a,#e9b824);color:#5a4600;border-radius:999px;padding:4px 14px}
+.me-act .ghost{padding:6px 14px;font-size:14px}.me-n{font-style:normal;background:var(--coral);color:#fff;border-radius:999px;padding:0 8px;margin-left:4px}
+.shopbox{max-width:760px}.shopbox h4{margin:10px 0 4px;font:800 18px "Baloo 2",sans-serif;justify-self:start}
+.sh-bal{margin:0;font-size:18px}.sh-bal b{color:#ffd34d}
+.sh-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;width:100%}
+.sh-it{display:grid;justify-items:center;gap:3px;padding:8px 6px;border-radius:14px;background:rgba(255,255,255,.1)!important;color:#fff!important;border:3px solid transparent!important;box-shadow:none;min-height:0}
+.sh-it em{font-style:normal;font-weight:800;font-size:13px;color:#ffd34d}.sh-it.own em{color:#b9e35a}.sh-it.poor{opacity:.6}.sh-it.ask{border-color:#ffd34d!important}
+.sh-it .sh-av{font-size:36px;line-height:1.1}.sh-cor{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.5)}.sh-it canvas{width:90px;height:auto}.sh-it span{font-size:13px}
+.sh-msg{min-height:1.3em;color:#ffd34d}
+.vpk-g button.lock{opacity:.55}
+.avpick button.prem{border-color:#ffd34d!important}
+.mv{max-width:640px;margin:0 auto;display:grid;gap:12px}
+.mv-top{display:flex;justify-content:space-between;align-items:center}.mv-streak{font:800 18px "Baloo 2",sans-serif;color:var(--coral)}
+.mv-card{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:clamp(18px,4vw,34px);min-height:200px;display:grid;align-content:center;gap:14px;text-align:center;touch-action:pan-y;cursor:grab;user-select:none;border:4px solid transparent}
+.mv-card.in{animation:mvIn .3s ease-out}.mv-card.out.r{animation:mvR .38s ease-in forwards}.mv-card.out.l{animation:mvL .38s ease-in forwards}
+.mv-card.good{border-color:#21915a}.mv-card.bad{border-color:#d9382a}
+@keyframes mvIn{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}@keyframes mvR{to{transform:translateX(70%) rotate(14deg);opacity:0}}@keyframes mvL{to{transform:translateX(-70%) rotate(-14deg);opacity:0}}
+.mv-q{font:800 clamp(20px,2.6vw,30px)/1.25 "Baloo 2",sans-serif;margin:0}.mv-a{font-size:clamp(18px,2.2vw,24px);margin:0;padding:10px;border-radius:14px;background:var(--bg)}.mv-a b{color:var(--coral)}
+.mv-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mv-b{min-height:70px;font:800 24px "Baloo 2",sans-serif;border-radius:18px}.mv-b.mito{background:#d9382a!important;color:#fff!important}.mv-b.verd{background:#21915a!important;color:#fff!important}
+.qq{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:16px;align-items:start}
+@media(max-width:760px){.qq{grid-template-columns:1fr}.qq-lad{order:-1;display:flex!important;flex-wrap:wrap;gap:4px}.qq-lad li{padding:2px 6px!important;font-size:12px}}
+.qq-lad{list-style:none;margin:0;padding:8px;display:grid;gap:3px;flex-direction:column-reverse;background:var(--card);border-radius:18px;box-shadow:var(--shadow)}
+.qq-lad{display:flex;flex-direction:column-reverse}.qq-lad li{display:flex;justify-content:space-between;padding:4px 10px;border-radius:10px;font-weight:800;color:var(--soft)}
+.qq-lad li.safe{color:var(--ink)}.qq-lad li.safe b::after{content:" 🔒"}.qq-lad li.ok{color:#21915a}.qq-lad li.on{background:var(--coral);color:#fff}
+.qo{position:relative;overflow:hidden}.qq-pc{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:800;background:rgba(255,255,255,.85);color:#1d2b26;border-radius:999px;padding:0 8px}.qq-pc:empty{display:none}
+.ef{display:grid;gap:12px}.ef-st{font-weight:800;font-size:18px;margin:0}
+.ef-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.ef-l{display:grid;justify-items:center;gap:4px;padding:16px;border-radius:20px;background:var(--card)!important;color:var(--ink)!important;box-shadow:var(--shadow);border:3px solid var(--line)!important;min-height:140px}
+.ef-l.ok{border-color:#21915a!important;opacity:1}.ef-ic{font-size:40px}.ef-l small{color:var(--soft);font-weight:700}.ef-d{font:800 26px "Baloo 2",sans-serif;color:var(--coral)}
+.ef-door{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:14px;border-radius:20px;background:color-mix(in srgb,#8a5a30 30%,transparent)}
+.ef-door>span{font:800 20px "Baloo 2",sans-serif}.ef-code{display:flex;gap:6px}.ef-code span{width:44px;height:54px;display:grid;place-items:center;border-radius:10px;background:#1d2b33;color:#b9e35a;font:800 30px "Baloo 2",monospace}
+#efIn,#efW{min-height:48px;border:2px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--bg);color:var(--ink);font:800 22px "Baloo 2",sans-serif;text-align:center;width:min(100%,240px)}
+.ef-items,.ef-gr{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.ef-it{background:var(--card)!important;color:var(--ink)!important;border:2px solid var(--line)!important;border-radius:14px;padding:10px 14px}.ef-it.sel{border-color:var(--coral)!important;transform:scale(1.05)}
+.ef-g2{background:#2266c4!important;color:#fff!important;border-radius:14px;padding:12px 18px;font-weight:800}
+.ef-scr{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.ef-scr span{width:44px;height:50px;display:grid;place-items:center;border-radius:10px;background:#ffd34d;color:#5a4600;font:800 26px "Baloo 2",sans-serif;box-shadow:0 4px 0 #b38f00}
+.ef-hint{text-align:center;font-weight:700}.ef-done{margin:0 auto;font-weight:700}.ef-back{justify-self:start;padding:6px 14px}.ef-big{font-size:64px;margin:0}
+.dt{display:grid;gap:12px;max-width:760px;margin:0 auto}
+.dt-file{background:#f6ecd2;color:#3a2a12;border-radius:6px 22px 22px 22px;padding:18px 20px;box-shadow:var(--shadow);border-left:10px solid #c9a96b}
+.dt-h{font:800 22px "Baloo 2",sans-serif;margin:0 0 8px}.dt-clue{font-size:clamp(16px,2vw,20px);font-weight:700;margin:6px 0;padding:8px 12px;background:rgba(255,255,255,.6);border-radius:10px;animation:medPop .4s both}
+.dt-file .ghost{color:#3a2a12!important;border-color:#c9a96b!important}
+.dt-s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dt-s button{min-height:64px;font:800 18px "Baloo 2",sans-serif;border-radius:16px;background:var(--card)!important;color:var(--ink)!important;border:3px solid var(--line)!important}
+.dt-s button:disabled{opacity:.4;text-decoration:line-through}.dt-s button.right{opacity:1;text-decoration:none;border-color:#21915a!important;background:#21915a!important;color:#fff!important}
+.hab{color:var(--coral)}
+.evo{width:100%;max-width:760px;height:auto;background:var(--bg);border-radius:16px;margin-top:10px}.evo .g{stroke:var(--line);stroke-width:1}.evo .ax{fill:var(--soft);font:700 12px Inter,sans-serif}
+.evo .bar{fill:color-mix(in srgb,var(--lime) 45%,transparent)}.evo .ln{fill:none;stroke:var(--coral);stroke-width:4;stroke-linejoin:round}.evo .dot{fill:var(--coral);stroke:#fff;stroke-width:2}.evo .vl{fill:var(--ink);font:800 12px Inter,sans-serif}
+.evleg span{display:inline-block;width:14px;height:10px;border-radius:3px;margin:0 4px 0 10px;vertical-align:middle}.evleg .k1{background:var(--coral)}.evleg .k2{background:color-mix(in srgb,var(--lime) 60%,transparent)}
 </style>
 </head>
 <body data-s="home">
@@ -395,6 +445,7 @@ main{padding-block:24px 48px}
   <button id="quit" class="ib" aria-label="Sair do jogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
   <div class="hud-t"><h2 id="gTitle"></h2><span id="gInfo"></span></div>
   <div class="ring hidden" id="ring" aria-label="Tempo restante"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" class="rb"/><circle cx="22" cy="22" r="19" class="rf" id="ringF"/></svg><b id="ringN"></b></div>
+  <button id="ttsBtn" class="ib hidden" type="button" aria-label="Ler a pergunta em voz alta" title="Ler a pergunta em voz alta">🔈</button>
   <button id="fsBtn" class="ib" aria-label="Tela cheia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fs-in" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="fs-out" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <div class="pts" id="pts"><small>pontos</small><b id="gScore">0</b></div>
   <button id="mute" class="ib" aria-pressed="false" aria-label="Som ligado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="slash" d="M16 9l6 6M22 9l-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -590,6 +641,7 @@ main{padding-block:24px 48px}
    <h3>Criar jogos com um tema novo</h3>
    <p>Escreva o tema e, se quiser, o que deve ser cobrado. O app cria perguntas, conjuntos para classificar, palavras e sequências, que passam a funcionar em todos os jogos (menos o diagrama). Revise antes de usar com a turma.</p>
    <div class="tsel"><label>Tema<input id="gTema" maxlength="120" placeholder="Ex.: Sistema circulatório"></label><label>Turma<select id="gAno"><option>6º ano</option><option selected>7º ano</option><option>8º ano</option><option>9º ano</option><option>1º ano do Ensino Médio</option><option>2º ano do Ensino Médio</option><option>3º ano do Ensino Médio</option></select></label></div>
+   <label class="glab">Ou cole um texto do livro, apostila ou resumo (opcional): as perguntas serão criadas só a partir dele<textarea id="gTxt" rows="4" maxlength="12000" placeholder="Cole aqui o texto que você trabalhou em sala…"></textarea></label>
    <label class="glab">O que cobrar (opcional)<textarea id="gDet" rows="2" maxlength="500" placeholder="Ex.: coração, vasos sanguíneos, pequena e grande circulação"></textarea></label>
    <div class="row"><button id="gGo">Gerar jogos</button></div>
    <div class="msg" id="gMsg" role="status"></div>
@@ -613,8 +665,14 @@ main{padding-block:24px 48px}
   <div class="pbox">
    <h3>📊 Relatórios</h3>
    <p>Veja quais perguntas a turma mais erra, para retomar em aula, e o desempenho de cada aluno.</p>
-   <div class="tsel"><label>Relatório<select id="repTipo"><option value="q">Perguntas mais erradas</option><option value="a">Desempenho por aluno</option></select></label><label>Turma<select id="repTurma"></select></label><label>Tema<select id="repTema"></select></label></div>
+   <div class="tsel"><label>Relatório<select id="repTipo"><option value="q">Perguntas mais erradas</option><option value="h">Por habilidade da BNCC</option><option value="a">Desempenho por aluno</option></select></label><label>Turma<select id="repTurma"></select></label><label>Tema<select id="repTema"></select></label></div>
    <div class="row"><button id="repGo">Ver relatório</button><button id="repPdf" class="ghost">Baixar em PDF</button></div><div class="msg" id="repMsg" role="status"></div><div id="repOut" class="repout"></div>
+  </div>
+  <div class="pbox">
+   <h3>📈 Evolução</h3>
+   <p>Veja, semana a semana, o percentual de acertos e quantas partidas a turma (ou um aluno) jogou.</p>
+   <div class="tsel"><label>Turma<select id="evTurma"></select></label><label>Aluno<select id="evAluno"><option value="">Turma inteira</option></select></label></div>
+   <div class="row"><button id="evGo">Ver gráfico</button></div><div class="msg" id="evMsg" role="status"></div><div id="evOut" class="evout"></div>
   </div>
   <div class="pbox">
    <h3>📝 Notas da participação</h3>
@@ -1423,7 +1481,7 @@ const turmaLv=()=>{const x=turmaOf(player&&player.t);return x?x.l:[]};
 const lvName=l=>(Array.isArray(l)?l:[l]).filter(Boolean).map(k=>["","Fácil","Médio","Difícil"][k]).join(" e ")||"Misturado";
 const nivelOf=q=>[1,2,3].includes(q[3])?q[3]:2;
 const NIVEIS=["Misturado","Fácil","Médio","Difícil"];
-function quizFor(n,lvl,img){const all=TH().quiz.filter(q=>img||!q[4]);if(lvl===undefined)lvl=turmaLv();const L=(Array.isArray(lvl)?lvl:[lvl]).filter(Boolean);if(!L.length)return fill(shuffle(all),all,n);const dist=q=>Math.min(...L.map(l=>Math.abs(nivelOf(q)-l)));const pool=all.filter(q=>L.includes(nivelOf(q)));const rest=shuffle(all.filter(q=>!L.includes(nivelOf(q)))).sort((x,y)=>dist(x)-dist(y));const a=shuffle(pool);if(a.length<n)a.push(...rest.slice(0,n-a.length));return fill(a,all,n)}
+function quizFor(n,lvl,img){const all=TH().quiz.filter(q=>img||!q[4]);if(lvl===undefined)lvl=turmaLv();const L=(Array.isArray(lvl)?lvl:[lvl]).filter(Boolean);if(!L.length)return fill(cadMix(shuffle(all),all,n),all,n);const dist=q=>Math.min(...L.map(l=>Math.abs(nivelOf(q)-l)));const pool=all.filter(q=>L.includes(nivelOf(q)));const rest=shuffle(all.filter(q=>!L.includes(nivelOf(q)))).sort((x,y)=>dist(x)-dist(y));const a=cadMix(shuffle(pool),pool,n);if(a.length<n)a.push(...rest.slice(0,n-a.length));return fill(a,all,n)}
 function fill(a,all,n){if(!all.length)return [];while(a.length<n)a.push(...shuffle(all));return a.slice(0,n)}
 const qImg=k=>k&&typeof QIMG!=="undefined"&&QIMG[k]?`<div class="qimg">${QIMG[k]}</div>`:"";
 function nivelCount(l){return l?TH().quiz.filter(q=>nivelOf(q)===l).length:TH().quiz.length}
@@ -1531,14 +1589,14 @@ function drawMoto(c,m,col,w){c.save();c.scale(w,w);c.lineCap="round";c.lineJoin=
  c.fillStyle=col;c.beginPath();c.ellipse(.06,-.12,.13,.07,-.15,0,7);c.fill();c.strokeStyle=ol;c.lineWidth=.025;c.stroke();c.fillStyle="#222";c.beginPath();c.ellipse(-.14,-.1,.14,.035,0,0,7);c.fill();
  line([[-.04,.04],[.1,.04],[.16,-.04]],"#999",.05);line([[-.06,.06],[-.38,.0]],"#aaa",.04);rider(-.04,-.38,[-.14,-.14],[.15,-.21],[.02,.06]);c.restore()}
 /* escolha do veículo no início do jogo */
-function vehPick(kind,txt,btn,cb){document.querySelectorAll(".vpk-modal").forEach(x=>x.remove());const m=document.createElement("div");m.className="vpk-modal";m.setAttribute("role","dialog");m.setAttribute("aria-label",kind==="car"?"Escolha seu carro":"Escolha sua moto");document.body.append(m);onLeave(()=>m.remove());let cur=vehGet(kind);const L=VEH[kind];
- m.innerHTML=`<div class="vpk"><h3>${kind==="car"?"Escolha seu carro":"Escolha sua moto"}</h3><div class="vpk-g">${L.map(v=>`<button type="button" data-m="${v.id}" class="${v.id===cur.m?"on":""}"><canvas width="140" height="${kind==="car"?130:96}"></canvas><span>${esc(v.n)}</span></button>`).join("")}</div>
- <div class="vpk-c" role="radiogroup" aria-label="Cor">${VCOR.map(cc=>`<button type="button" data-c="${cc}" style="--vc:${cc}" class="${cc===cur.c?"on":""}" aria-label="Cor ${cc}"></button>`).join("")}</div><p>${esc(txt)}</p><div class="vpk-row"><button type="button" id="vpkBack" class="ghost">Voltar</button><button id="vpkGo" class="vpk-go">${esc(btn)}</button></div></div>`;m.querySelector("#vpkBack").onclick=()=>{m.remove();$("#quit").click()};
+function vehPick(kind,txt,btn,cb){document.querySelectorAll(".vpk-modal").forEach(x=>x.remove());const own=id=>typeof owns==="function"&&owns(id);const COR=[...VCOR,...(typeof SHOP!=="undefined"?SHOP.cor.filter(x=>own(x.id)).map(x=>x.c):[])];const m=document.createElement("div");m.className="vpk-modal";m.setAttribute("role","dialog");m.setAttribute("aria-label",kind==="car"?"Escolha seu carro":"Escolha sua moto");document.body.append(m);onLeave(()=>m.remove());let cur=vehGet(kind);const L=VEH[kind];{const it=L.find(v=>v.id===cur.m);if(!it||it.shop&&!own(it.shop))cur.m=L[0].id;if(!COR.includes(cur.c))cur.c=VCOR[kind==="car"?0:2]}
+ m.innerHTML=`<div class="vpk"><h3>${kind==="car"?"Escolha seu carro":"Escolha sua moto"}</h3><div class="vpk-g">${L.map(v=>{const lk=v.shop&&!own(v.shop);return `<button type="button" data-m="${v.id}" class="${v.id===cur.m?"on":""}${lk?" lock":""}"${lk?` data-lock="1"`:""}><canvas width="140" height="${kind==="car"?130:96}"></canvas><span>${lk?"🔒 ":""}${esc(v.n)}</span></button>`}).join("")}</div>
+ <div class="vpk-c" role="radiogroup" aria-label="Cor">${COR.map(cc=>`<button type="button" data-c="${cc}" style="--vc:${cc}" class="${cc===cur.c?"on":""}" aria-label="Cor ${cc}"></button>`).join("")}</div><p>${esc(txt)}</p><div class="vpk-row"><button type="button" id="vpkBack" class="ghost">Voltar</button><button id="vpkGo" class="vpk-go">${esc(btn)}</button></div></div>`;m.querySelector("#vpkBack").onclick=()=>{m.remove();$("#quit").click()};
  const paint=()=>{m.querySelectorAll(".vpk-g button").forEach(b=>{const cv=b.querySelector("canvas"),c=cv.getContext("2d");c.clearRect(0,0,cv.width,cv.height);c.save();
   if(kind==="car"){c.translate(cv.width/2,cv.height/2);c.rotate(-Math.PI/2);if(b.dataset.m==="classico"&&IMG.car&&IMG.car.naturalWidth){const w=58,h=w*1.57;c.drawImage(IMG.car,-w/2,-h/2,w,h)}else drawCarTop(c,b.dataset.m,cur.c,62)}
   else{c.translate(cv.width/2,cv.height/2+4);if(b.dataset.m==="classica"&&IMG.bike&&IMG.bike.naturalWidth){const w=118,h=w*IMG.bike.naturalHeight/IMG.bike.naturalWidth;c.drawImage(IMG.bike,-w/2,-h/2,w,h)}else drawMoto(c,b.dataset.m,cur.c,118)}c.restore()})};
  paint();
- m.querySelector(".vpk-g").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur.m=b.dataset.m;vehSet(kind,cur);m.querySelectorAll(".vpk-g button").forEach(x=>x.classList.toggle("on",x===b));sfx("pop")});
+ m.querySelector(".vpk-g").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.lock){popAt(b,"Compre na Loja (🪙 400)",false);sfx("bad");return}cur.m=b.dataset.m;vehSet(kind,cur);m.querySelectorAll(".vpk-g button").forEach(x=>x.classList.toggle("on",x===b));sfx("pop")});
  m.querySelector(".vpk-c").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur.c=b.dataset.c;vehSet(kind,cur);m.querySelectorAll(".vpk-c button").forEach(x=>x.classList.toggle("on",x===b));paint();sfx("pop")});
  m.scrollTop=0;const go=m.querySelector("#vpkGo");go.focus({preventScroll:true});go.onclick=()=>{m.remove();cb(cur)}}
 const gauge=(ctx,x,y,r,v,label)=>{v=Math.max(0,Math.min(1,v));ctx.save();ctx.fillStyle="rgba(10,30,24,.72)";ctx.beginPath();ctx.arc(x,y,r*1.18,Math.PI,0);ctx.lineTo(x+r*1.18,y+r*.32);ctx.lineTo(x-r*1.18,y+r*.32);ctx.fill();
@@ -1697,7 +1755,7 @@ const txt=(x,n)=>typeof x==="string"?x.replace(/\s+/g," ").trim().slice(0,n||160
 function cleanTheme(o){
  if(!o||typeof o!=="object")throw new Error("formato");
  const id=/^c-[a-z0-9]{3,20}$/.test(o.id)?o.id:"c-"+Date.now().toString(36);
- const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240),[1,2,3].includes(+q[3])?+q[3]:2]:null}).filter(Boolean).slice(0,30);
+ const quiz=(Array.isArray(o.quiz)?o.quiz:[]).map(q=>{if(!Array.isArray(q)||!Array.isArray(q[1]))return null;const op=q[1].map(x=>txt(x,120)).filter(Boolean);return txt(q[0],220)&&op.length===4&&new Set(op).size===4?[txt(q[0],220),op,txt(q[2],240),[1,2,3].includes(+q[3])?+q[3]:2,...(/^[A-Z0-9]{4,12}$/.test(String(q[5]||""))?["",String(q[5])]:[])]:null}).filter(Boolean).slice(0,30);
  const sorts=(Array.isArray(o.sorts)?o.sorts:[]).map(S=>{if(!S||!Array.isArray(S.g)||!Array.isArray(S.i))return null;const g=S.g.map(x=>txt(x,40)).filter(Boolean).slice(0,3);const i=S.i.map(x=>Array.isArray(x)?[txt(x[0],60),+x[1],txt(x[2],200)]:null).filter(x=>x&&x[0]&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<g.length).slice(0,14);return g.length>=2&&i.length>=4&&g.every((_,k)=>i.some(x=>x[1]===k))?{t:txt(S.t,80)||"Classifique",g,i}:null}).filter(Boolean).slice(0,5);
  const seen=new Set();const words=(Array.isArray(o.words)?o.words:[]).map(w=>Array.isArray(w)?[norm(w[0]).replace(/[0-9]/g,""),txt(w[1],160)]:null).filter(w=>w&&w[0].length>=3&&w[0].length<=11&&!seen.has(w[0])&&seen.add(w[0])).slice(0,12);
  const seqs=(Array.isArray(o.seqs)?o.seqs:[]).map(q=>q&&Array.isArray(q.s)?{t:txt(q.t,100)||"Coloque em ordem",s:q.s.map(x=>txt(x,90)).filter(Boolean).slice(0,8)}:null).filter(q=>q&&q.s.length>=3&&new Set(q.s).size===q.s.length).slice(0,5);
@@ -1706,7 +1764,7 @@ function cleanTheme(o){
 function fromAI(o,tema,ano){
  const S=x=>typeof x==="string"?x:"";
  return cleanTheme({nome:S(o&&o.nome)||tema,ano,
-  quiz:(o&&Array.isArray(o.quiz)?o.quiz:[]).map(q=>[S(q&&q.p),[S(q&&q.certa),...((q&&Array.isArray(q.erradas))?q.erradas:[]).map(S).slice(0,3)],S(q&&q.exp),Number(q&&q.nivel)||2]),
+  quiz:(o&&Array.isArray(o.quiz)?o.quiz:[]).map(q=>[S(q&&q.p),[S(q&&q.certa),...((q&&Array.isArray(q.erradas))?q.erradas:[]).map(S).slice(0,3)],S(q&&q.exp),Number(q&&q.nivel)||2,"",String(q&&q.habilidade||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,12)]),
   sorts:(o&&Array.isArray(o.grupos)?o.grupos:[]).map(s=>({t:S(s&&s.titulo),g:(s&&Array.isArray(s.grupos)?s.grupos:[]).map(S),i:(s&&Array.isArray(s.itens)?s.itens:[]).map(x=>[S(x&&x.t),Number(x&&x.g),S(x&&x.exp)])})),
   words:(o&&Array.isArray(o.palavras)?o.palavras:[]).map(w=>[S(w&&w.p),S(w&&w.d)]),
   seqs:(o&&Array.isArray(o.sequencias)?o.sequencias:[]).map(q=>({t:S(q&&q.titulo),s:(q&&Array.isArray(q.etapas)?q.etapas:[]).map(S)}))})}
@@ -1812,6 +1870,7 @@ function finish(){
  $("#rCode").textContent=toCode(r);$("#rCopy").textContent="Copiar código";
  {const above=pos>1?board[pos-2]:null;const myBest=board[pos-1]?board[pos-1].s:best;
   $("#rRev").textContent=pos===1?"Você é o 1º da turma neste jogo! Jogue de novo para defender o posto.":above?`Faltam ${Math.max(1,above.s-myBest+1)} pontos para você passar ${above.n} (${pos-1}º lugar).`:"";
+  if(featOn&&r.n&&!current.noRank){const cg=Math.floor(score/20);if(cg)$("#rRev").textContent+=` Você ganhou 🪙 ${cg} moedas para a Loja.`}
   $("#rAgain").textContent=pos===1?"🔁 Defender o 1º lugar":above?`🔁 Revanche: passar ${above.n}`:"🔁 Tentar bater meu recorde";
   const nm=featOn?newMedals():[];const mb=$("#rMedal");mb.classList.toggle("hidden",!nm.length);
   if(nm.length){mb.innerHTML=`<p class="small" style="margin:0">Nova${nm.length>1?"s":""} medalha${nm.length>1?"s":""}!</p>`+nm.map(m=>`<span class="nmed"><i>${m.ic}</i><b>${esc(m.n)}</b></span>`).join("");setTimeout(()=>sfx("win"),900)}
@@ -2606,7 +2665,7 @@ function fillPk(){const extra=[...new Map(allScores().filter(r=>r.t&&!turmaOf(r.
 $("#fTurma").addEventListener("change",renderRank);$("#fTema").addEventListener("change",renderRank);
 
 /* ================= PROFESSOR ================= */
-$("#tGame").innerHTML=GAMES.filter(g=>g.id!=="aovivo").map(g=>`<option value="${g.id}">${g.name}</option>`).join("");
+$("#tGame").innerHTML=GAMES.filter(g=>!g.hidden).map(g=>`<option value="${g.id}">${g.name}</option>`).join("");
 const tSel=()=>{const g=GAMES.find(x=>x.id===$("#tGame").value),t=THEMES.find(x=>x.id===$("#tTheme").value);const ok=gameOk(g,t);
  $("#tMsg").textContent=ok?`Selecionado: ${g.name}, tema ${t.nome}.`:gameWhy(g)+".";$("#tMsg").style.color=ok?"":"var(--bad)";return ok?{g,t}:null};
 $("#tGame").addEventListener("change",tSel);$("#tTheme").addEventListener("change",tSel);
@@ -2643,7 +2702,7 @@ Regras:
 - Conteúdo cientificamente correto, linguagem clara e adequada à turma indicada, em português do Brasil.`}
 $("#gGo").addEventListener("click",async()=>{
  const tema=$("#gTema").value.trim(),ano=$("#gAno").value,det=$("#gDet").value.trim();
- if(tema.length<3){gMsg("Escreva o tema que você quer trabalhar.");$("#gTema").focus();return}
+ if(tema.length<3&&$("#gTxt").value.trim().length<80){gMsg("Escreva o tema ou cole um texto (com pelo menos algumas frases).");$("#gTema").focus();return}
  const btn=$("#gGo");btn.disabled=true;gMsg("Gerando os jogos… isso pode levar até um minuto.",true);
  let sample=null;try{if(window.claude&&window.claude.use)sample=await window.claude.use("sample")}catch(e){}
  if(!sample){btn.disabled=false;gMsg("A geração com IA acontece no app aberto pelo Claude. Gere o tema lá, toque em “Copiar código” e cole aqui em “Importar tema”: ele vai para todos os computadores.");$("#gImpBox").open=true;return}
@@ -2740,6 +2799,7 @@ function setQ(q){curQ=typeof q==="string"?q:null}
 function logAns(ok,who){if(!curQ)return;const q=curQ;curQ=null;
  const w=who||{n:player.n,t:player.t};if(!w.n)return;
  const r={n:w.n,t:w.t||"",m:themeId,q:q.slice(0,220),ok:ok?1:0,d:Date.now()};
+ if(!who)cadUpd(q,ok,themeId);
  ansLog.push(r);if(ansLog.length>5000)ansLog=ansLog.slice(-5000);save("arenabio.ans",ansLog);
  if(srvUrl&&!inClaude){ansQ.push(r);if(ansQ.length>3000)ansQ=ansQ.slice(-3000);save("arenabio.ansq",ansQ)}}
 let flushingA=false;
@@ -2826,7 +2886,7 @@ function tablePdf(groups,cols,foot){const enc=pdfBytes([]).enc;const rgb=h=>{con
 /* ---------- relatórios ---------- */
 let repData=null;
 async function loadRep(){const msg=$("#repMsg");
- if(srvUrl&&!inClaude&&srvV>=2){msg.textContent="Buscando respostas de todos os computadores…";try{const j=await api({a:"resp",k:tKey()});if(j.ok&&j.r){repData={q:j.r.q,a:j.r.a,src:"online"};return}}catch(e){}}
+ if(srvUrl&&!inClaude&&srvV>=2){msg.textContent="Buscando respostas de todos os computadores…";try{const j=await api({a:"resp",k:tKey()});if(j.ok&&j.r){repData={q:j.r.q,a:j.r.a,e:j.r.e||null,src:"online"};return}}catch(e){}}
  const q={},a={};ansLog.forEach(r=>{const kq=r.m+"|"+r.q+"|"+r.t;(q[kq]=q[kq]||{m:r.m,q:r.q,t:r.t,n:0,ok:0});q[kq].n++;q[kq].ok+=r.ok;
   const ka=norm(r.n)+"|"+r.t+"|"+r.m;(a[ka]=a[ka]||{n:r.n,t:r.t,m:r.m,q:0,ok:0});a[ka].q++;a[ka].ok+=r.ok});
  repData={q:Object.values(q),a:Object.values(a),src:"local"}}
@@ -2894,7 +2954,7 @@ $("#ntSave").addEventListener("click",async()=>{cfg.nota={max:+$("#ntMax").value
 $("#ntPdf").addEventListener("click",notasPdf);
 $("#repGo").addEventListener("click",async()=>{await loadRep();renderRep()});
 ["#repTipo","#repTurma","#repTema"].forEach(id=>$(id).addEventListener("change",()=>{if(repData)renderRep()}));
-$("#repPdf").addEventListener("click",repPdf);
+$("#repPdf").addEventListener("click",()=>repPdf());
 
 /* ---------- editor de perguntas ---------- */
 $("#edCopy").addEventListener("click",()=>{const base=THEMES.find(t=>t.id===$("#edBase").value);if(!base)return;
@@ -3022,6 +3082,282 @@ $("#jvOpen").addEventListener("click",()=>{$("#jvBox").classList.toggle("hidden"
 featOn=true;fillNameSel();renderMe();renderHome();pullExtras().then(()=>{if(document.body.dataset.s==="prof")fillProfExtras()});
 setInterval(()=>{flushAns();if(document.body.dataset.s==="home")pullExtras()},45000);
 addEventListener("online",flushAns);
+
+
+/* =====================================================================
+   MELHORIAS v4: habilidades BNCC, caderno de erros, leitura em voz alta,
+   loja de recompensas, 4 jogos novos, tema a partir de texto, evolução
+   ===================================================================== */
+/* ---------- 1. habilidades da BNCC ---------- */
+const HAB={EF05CI06:"Sistemas digestório e respiratório na nutrição",EF05CI07:"Sistema circulatório e transporte de nutrientes",
+ EF06CI01:"Misturas homogêneas e heterogêneas",EF06CI02:"Transformações químicas",EF06CI03:"Separação de misturas",EF06CI05:"Célula como unidade da vida",EF06CI06:"Níveis de organização dos seres vivos",EF06CI07:"Sistema nervoso",
+ EF07CI07:"Ecossistemas brasileiros e suas formas de vida",EF07CI09:"Saúde, saneamento e indicadores de saúde",EF07CI10:"Vacinação e saúde pública",EF07CI13:"Efeito estufa",
+ EF08CI01:"Fontes e tipos de energia",EF08CI02:"Circuitos elétricos",EF08CI03:"Equipamentos e transformações de energia",EF08CI04:"Consumo de energia elétrica",EF08CI05:"Uso consciente de energia",EF08CI06:"Geração de energia elétrica",
+ EF08CI12:"Fases da Lua e eclipses",EF08CI13:"Movimentos da Terra e estações do ano",EF08CI14:"Clima e circulação atmosférica",EF08CI15:"Previsão do tempo",EF08CI16:"Mudanças climáticas e ação humana",
+ EF09CI01:"Estados físicos e modelo de partículas",EF09CI02:"Transformações químicas e conservação da massa",EF09CI03:"Modelos atômicos e estrutura da matéria",EF09CI08:"Hereditariedade e gametas",EF09CI09:"Ideias de Mendel",EF09CI10:"Lamarck e Darwin",EF09CI11:"Seleção natural e evolução",
+ CLASS:"Classificação dos seres vivos (CRMG)",EMBIO:"Ensino Médio: bioquímica celular",EMCIT:"Ensino Médio: citologia",EMGEN:"Ensino Médio: genética",EMEVO:"Ensino Médio: evolução",OUTRA:"Tema criado pelo professor"};
+const HABR={celula:[[/tecido|órg[aã]o|organiza|níve/,"EF06CI06"],[null,"EF06CI05"]],
+ corpo:[[/neurôn|nervos|cérebro|cerebelo|encéfalo|reflexo|medula/,"EF06CI07"],[/coração|sangue|circula/,"EF05CI07"],[null,"EF05CI06"]],
+ seres:[[null,"CLASS"]],saude:[[/vacin|soro|jenner|antibió|imun/,"EF07CI10"],[null,"EF07CI09"]],
+ materia:[[/químic|enferruj|queim|fermenta|vaporiza|derret|gelo/,"EF06CI02"],[/homogên|heterogên|fases|substância pura/,"EF06CI01"],[null,"EF06CI03"]],
+ ecologia:[[/efeito estufa/,"EF07CI13"],[null,"EF07CI07"]],
+ energia:[[/circuito|série|paralelo|condut|isolante|fusível|disjuntor|tensão/,"EF08CI02"],[/kwh|consom|consumo|gasta/,"EF08CI04"],[/usina|hidrel|eólica|nuclear|renováv/,"EF08CI06"],[/led|incandesc/,"EF08CI05"],[/pilha|lâmpada|aparelho/,"EF08CI03"],[null,"EF08CI01"]],
+ astro:[[/lua|eclipse|maré/,"EF08CI12"],[/estaç|solstíc|equinóc|translação|rotação|equador|eixo|estrela/,"EF08CI13"],[/aquecimento|estufa|desmat|rios voadores/,"EF08CI16"],[/previsão|termômetro|frente fria|massas de ar|tempo e clima|tempo informa/,"EF08CI15"],[null,"EF08CI14"]],
+ atomo:[[/lavoisier|massa total|reação|reagente|enferruj|transforma|queimando/,"EF09CI02"],[null,"EF09CI03"]],
+ heranca:[[/darwin|lamarck|girafa/,"EF09CI10"],[/seleção|fóss|espécie|antibió|homólog|evolu/,"EF09CI11"],[/mendel|dominante|recessiv|aa|alelo|genótipo/,"EF09CI09"],[null,"EF09CI08"]],
+ bioquimica:[[/organela|membrana|retículo|golg|mitocôn|ribossom|osmose|transporte|bomba|mosaico|hemácia|célula/,"EMCIT"],[null,"EMBIO"]],
+ genetica:[[/evolu|seleção|darwin|deriva|especia|isolamento|análog|homólog|inseticida|resistên/,"EMEVO"],[null,"EMGEN"]]};
+let qIndex=null;
+function qFind(text){if(!qIndex){qIndex=new Map();THEMES.forEach(t=>{if(t.id==="todos")return;t.quiz.forEach(q=>{if(!qIndex.has(q[0]))qIndex.set(q[0],{t,q})})})}return qIndex.get(text)||null}
+function habOf(text,m){const f=qFind(text);if(f&&typeof f.q[5]==="string"&&f.q[5])return f.q[5];const tid=f?f.t.id:m;const R=HABR[tid];if(!R)return "OUTRA";
+ const s=(text+" "+(f?f.q[1][0]:"")).toLowerCase();for(const [re,c] of R){if(!re||re.test(s))return c}return "OUTRA"}
+const habName=c=>HAB[c]||c;
+const habLabel=c=>/^EF\d/.test(c)?`${c} · ${habName(c)}`:habName(c);
+
+/* ---------- 2. caderno de erros ---------- */
+const cadAll=()=>load("arenabio.erros",{})||{};
+const cadMine=()=>player.n&&player.t?(cadAll()[keyOf({n:player.n,t:player.t})]||{}):{};
+function cadUpd(q,ok,m){if(!player.n||!player.t)return;const all=cadAll(),k=keyOf({n:player.n,t:player.t});const e=all[k]||(all[k]={});
+ if(ok){if(e[q])delete e[q];else return}else{const f=qFind(q);e[q]={m:f?f.t.id:m,c:((e[q]&&e[q].c)||0)+1,d:Date.now()}}
+ const ks=Object.keys(e);if(ks.length>150)ks.sort((a,b)=>e[a].d-e[b].d).slice(0,ks.length-150).forEach(x=>delete e[x]);save("arenabio.erros",all);if(typeof featOn!=="undefined"&&featOn)try{renderMe()}catch(err){}}
+function cadMix(a,all,n){try{const e=cadMine();const mine=all.filter(q=>e[q[0]]);if(!mine.length)return a;const take=shuffle(mine).slice(0,Math.max(1,Math.ceil(n*.3)));const set=new Set(take.map(q=>q[0]));
+ const rest=a.filter(q=>!set.has(q[0]));const out=rest.slice();take.forEach(q=>out.splice(Math.floor(Math.random()*Math.min(out.length+1,n)),0,q));return out}catch(err){return a}}
+function revisao(){const e=cadMine();const list=shuffle(Object.keys(e).map(t=>qFind(t)).filter(Boolean)).slice(0,15);let i=0,hits=0;
+ if(!list.length){stage(`<div class="intro"><p class="q">Seu caderno de erros está vazio! 🎉</p><p>Quando você errar uma pergunta nos jogos, ela aparece aqui para você revisar até acertar.</p><div class="row" style="justify-content:center"><button id="go">Voltar aos jogos</button></div></div>`);$("#go").onclick=()=>show("home");return}
+ const C=["#d62839","#2266c4","#c98a00","#21915a"],S=["▲","◆","●","■"];
+ const next=()=>{if(i>=list.length){const left=Object.keys(cadMine()).length;stage(`<div class="intro"><img class="trophy" src="${ART.trophy}" alt=""><p class="q">Revisão concluída!</p><p>Você acertou ${hits} de ${list.length}. ${left?`Ainda restam ${left} no caderno: elas também vão aparecer mais nos jogos.`:"Seu caderno ficou vazio. Parabéns!"}</p><div class="row" style="justify-content:center"><button id="go">${left?"Revisar de novo":"Voltar aos jogos"}</button><button id="out" class="ghost">Sair</button></div></div>`);$("#go").onclick=()=>left?startGame("revisao"):show("home");$("#out").onclick=()=>show("home");sfx("win");if(hits)confetti();return}
+  const {t,q:Q}=list[i];const [q,o,ex,,im]=Q;setQ(q);const opts=shuffle(o.map((x,k)=>({t:x,ok:!k})));info(`Revisão ${i+1}/${list.length}`);
+  stage(`<p class="small">📒 Caderno de erros · ${esc(t.nome)} · errada ${e[q]?e[q].c:1} vez${e[q]&&e[q].c>1?"es":""}</p><div class="qrow"><p class="q">${esc(q)}</p></div>${qImg(im)}<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${S[k]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div>`);
+  const btns=[...document.querySelectorAll(".qo")];let done=false;
+  btns.forEach(b=>b.addEventListener("click",()=>{if(done)return;done=true;const k=+b.dataset.k,ok=opts[k].ok;logAns(ok);btns.forEach((x,j)=>{x.disabled=true;x.classList.add(opts[j].ok?"right":"off");if(j===k&&!ok)x.classList.add("wrong")});
+   if(ok){hits++;setScore(score+10);sfx("ok");popAt(b,"Saiu do caderno!",true)}else sfx("bad");feedback(ok,(ok?"Certo! ":"Ainda não. ")+ex);i++;const go=$("#go");go.classList.remove("hidden");go.textContent=i>=list.length?"Ver resumo":"Próxima";go.focus();go.onclick=next}))};
+ next()}
+
+/* ---------- 4. leitura em voz alta ---------- */
+const TTS="speechSynthesis" in window;
+function ttsText(){const vis=el=>el&&el.offsetParent!==null;const root=document.querySelector("#s-play")||document;
+ const q=[...root.querySelectorAll("#stage .q, #rcQ, .rc-q, .mv-q, .dt-clue")].find(vis);const opts=[...root.querySelectorAll(".qo, .rc-o, .mv-a, .dt-s button")].filter(vis).map(b=>b.innerText.replace(/\s+/g," ").trim());
+ let t=q?q.innerText.trim():"";if(opts.length)t+=". Alternativas: "+opts.map(x=>x.replace(/^[▲◆●■]\s*/,"")).join("; ")+".";return t}
+function ttsSay(t){if(!TTS||!t)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="pt-BR";u.rate=.95;const v=speechSynthesis.getVoices().find(x=>/^pt(-|_)BR/i.test(x.lang))||speechSynthesis.getVoices().find(x=>/^pt/i.test(x.lang));if(v)u.voice=v;
+ const b=$("#ttsBtn");if(b){b.classList.add("on");u.onend=u.onerror=()=>b.classList.remove("on")}speechSynthesis.speak(u)}
+if(TTS){$("#ttsBtn").classList.remove("hidden");$("#ttsBtn").addEventListener("click",()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();$("#ttsBtn").classList.remove("on");return}const t=ttsText();if(t)ttsSay(t);else popAt($("#ttsBtn"),"Nenhuma pergunta na tela",false)});speechSynthesis.getVoices()}
+
+/* ---------- 7. loja de recompensas ---------- */
+const SHOP={av:["🦄","🐉","🦁","🐯","🤖","👽","🐧","🦈","🦩","🐼"].map(a=>({id:"av:"+a,a,p:150})),
+ cor:[{id:"cor:#d4af37",c:"#d4af37",n:"Dourado",p:250},{id:"cor:#c0c6cc",c:"#c0c6cc",n:"Prata",p:250},{id:"cor:#00e5ff",c:"#00e5ff",n:"Neon azul",p:250},{id:"cor:#39ff14",c:"#39ff14",n:"Neon verde",p:250}],
+ veh:[{id:"car:foguete",k:"car",m:"foguete",n:"Foguete",p:400},{id:"car:monstro",k:"car",m:"monstro",n:"Monstro 4x4",p:400},{id:"moto:hover",k:"moto",m:"hover",n:"Hoverbike",p:400},{id:"moto:trike",k:"moto",m:"trike",n:"Triciclo",p:400}]};
+const shopAll=()=>load("arenabio.shop",{})||{};
+const shopMe=()=>{const k=player.n&&player.t?keyOf({n:player.n,t:player.t}):"";const a=shopAll();return k?(a[k]||{spent:0,items:[]}):{spent:0,items:[]}};
+const owns=id=>shopMe().items.includes(id);
+function coins(){if(!player.n||!player.t)return 0;const pts=myScores().reduce((s,r)=>s+(r.s||0),0);let med=0;try{med=earned().length}catch(e){}return Math.max(0,Math.floor(pts/20)+med*25-shopMe().spent)}
+function buy(it){if(owns(it.id))return "owned";if(coins()<it.p)return "poor";const a=shopAll(),k=keyOf({n:player.n,t:player.t});const me=a[k]||(a[k]={spent:0,items:[]});me.spent+=it.p;me.items.push(it.id);save("arenabio.shop",a);return "ok"}
+function openShop(){document.querySelectorAll(".vpk-modal").forEach(x=>x.remove());const m=document.createElement("div");m.className="vpk-modal shop";m.setAttribute("role","dialog");m.setAttribute("aria-label","Loja de recompensas");document.body.append(m);
+ const draw=()=>{const c=coins();const btn=(it,inner)=>`<button type="button" class="sh-it${owns(it.id)?" own":c<it.p?" poor":""}" data-id="${it.id}">${inner}<em>${owns(it.id)?"✔ Seu":"🪙 "+it.p}</em></button>`;
+  m.innerHTML=`<div class="vpk shopbox"><h3>🛒 Loja de recompensas</h3><p class="sh-bal">Você tem <b>🪙 ${c}</b> moedas</p><p class="small" style="color:#cfe6c4">Ganhe moedas jogando: cada 20 pontos valem 1 moeda, e cada medalha vale 25.</p>
+  <h4>Avatares</h4><div class="sh-g">${SHOP.av.map(it=>btn(it,`<span class="sh-av">${it.a}</span>`)).join("")}</div>
+  <h4>Cores especiais</h4><div class="sh-g">${SHOP.cor.map(it=>btn(it,`<span class="sh-cor" style="background:${it.c}"></span><span>${it.n}</span>`)).join("")}</div>
+  <h4>Veículos especiais</h4><div class="sh-g">${SHOP.veh.map(it=>btn(it,`<canvas width="120" height="${it.k==="car"?110:86}"></canvas><span>${it.n}</span>`)).join("")}</div>
+  <p class="sh-msg" id="shMsg" role="status"></p><button type="button" id="shClose" class="vpk-go">Fechar</button></div>`;
+  m.querySelectorAll(".sh-it canvas").forEach(cv=>{const it=SHOP.veh.find(x=>x.id===cv.closest("button").dataset.id);const g=cv.getContext("2d");g.translate(cv.width/2,cv.height/2);if(it.k==="car"){g.rotate(-Math.PI/2);drawCarTop(g,it.m,"#d4af37",52)}else drawMoto(g,it.m,"#d4af37",104)});
+  m.querySelector("#shClose").onclick=()=>{m.remove();renderMe()}};
+ draw();m.addEventListener("click",e=>{const b=e.target.closest(".sh-it");if(!b)return;const it=[...SHOP.av,...SHOP.cor,...SHOP.veh].find(x=>x.id===b.dataset.id);if(!it)return;
+  if(!player.n||!player.t){m.querySelector("#shMsg").textContent="Escolha sua turma e seu nome para usar a loja.";return}
+  if(owns(it.id)){m.querySelector("#shMsg").textContent=it.id.startsWith("av:")?"Já é seu: escolha no botão do avatar.":it.id.startsWith("cor:")?"Já é sua: aparece na escolha do carro e da moto.":"Já é seu: aparece na escolha do veículo.";return}
+  if(b.dataset.c!=="1"){m.querySelectorAll(".sh-it").forEach(x=>{x.dataset.c="";x.classList.remove("ask")});b.dataset.c="1";b.classList.add("ask");m.querySelector("#shMsg").textContent=coins()<it.p?`Faltam 🪙 ${it.p-coins()} moedas. Continue jogando!`:`Toque de novo para comprar por 🪙 ${it.p}.`;return}
+  const r=buy(it);if(r==="ok"){sfx("win");confetti();if(it.id.startsWith("av:")){player.a=it.a;save("arenabio.player",player)}draw();m.querySelector("#shMsg").textContent="Comprado! "+(it.id.startsWith("av:")?"O avatar já está no seu perfil.":"Escolha na tela de largada do jogo.")}else{m.querySelector("#shMsg").textContent=`Faltam 🪙 ${it.p-coins()} moedas.`}});
+}
+/* veículos e cores da loja na escolha de veículo */
+VEH.car.push({id:"foguete",n:"Foguete",shop:"car:foguete"},{id:"monstro",n:"Monstro 4x4",shop:"car:monstro"});
+VEH.moto.push({id:"hover",n:"Hoverbike",shop:"moto:hover"},{id:"trike",n:"Triciclo",shop:"moto:trike"});
+/* avatares comprados no seletor */
+$("#pAv").addEventListener("click",()=>{const p=$("#avPick");if(p.classList.contains("hidden"))return;const extra=SHOP.av.filter(it=>owns(it.id)).map(it=>it.a);if(extra.length)p.insertAdjacentHTML("beforeend",extra.map(a=>`<button type="button" data-a="${a}" aria-label="Avatar ${a}" class="prem${a===player.a?" sel":""}">${a}</button>`).join(""))});
+
+/* ---------- 8. jogos novos ---------- */
+const C4=["#d62839","#2266c4","#c98a00","#21915a"],S4=["▲","◆","●","■"];
+const normW=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");
+/* a) Mito ou verdade */
+function mito(){const qs=quizFor(30);let i=0,streak=0,hits=0,done=false,cur=null;
+ stage(`<div class="mv"><div class="mv-top"><span class="small" id="mvN"></span><span class="mv-streak" id="mvS"></span></div><div class="mv-card" id="mvC"></div>
+ <div class="mv-btns"><button class="mv-b mito" data-v="0">❌ Mito</button><button class="mv-b verd" data-v="1">✅ Verdade</button></div><p class="fb" id="fb">Leia a pergunta e a resposta. Ela está certa (verdade) ou errada (mito)? Use também as setas ← e →.</p></div>`);
+ const card=$("#mvC");
+ const show1=()=>{if(i>=qs.length)return end();const [q,o,ex]=qs[i];const v=Math.random()<.5;cur={q,a:v?o[0]:pickOne(o.slice(1)),v,ex,right:o[0]};setQ(q);
+  card.className="mv-card in";card.innerHTML=`<p class="mv-q">${esc(q)}</p><p class="mv-a">Resposta: <b>${esc(cur.a)}</b></p>`;$("#mvN").textContent=`Afirmação ${i+1}`;$("#mvS").textContent=streak>1?`🔥 ${streak} seguidas`:""};
+ const judge=val=>{if(done||!cur)return;const ok=(val===1)===cur.v;logAns(ok);const c=cur;cur=null;
+  if(ok){streak++;hits++;const p=Math.min(150,50+(streak-1)*10);setScore(score+p);sfx("ok");popAt(card,"+"+p,true);feedback(true,`Certo! ${c.v?"É verdade.":"É mito: a resposta certa é "+c.right+"."}`)}
+  else{streak=0;sfx("bad");feedback(false,`${c.v?"Era verdade!":"Era mito! A certa é "+c.right+"."} ${c.ex}`)}
+  card.className="mv-card out "+(val?"r":"l")+(ok?" good":" bad");i++;info(`Acertos: ${hits}`);setTimeout(show1,ok?380:1300)};
+ document.querySelectorAll(".mv-b").forEach(b=>b.addEventListener("click",()=>judge(+b.dataset.v)));
+ const key=e=>{if(e.key==="ArrowLeft"){e.preventDefault();judge(0)}else if(e.key==="ArrowRight"){e.preventDefault();judge(1)}};addEventListener("keydown",key);
+ let sx=null;card.addEventListener("pointerdown",e=>{sx=e.clientX;card.setPointerCapture(e.pointerId)});card.addEventListener("pointermove",e=>{if(sx==null)return;const dx=e.clientX-sx;card.style.transform=`translateX(${dx}px) rotate(${dx/20}deg)`});
+ card.addEventListener("pointerup",e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;card.style.transform="";if(Math.abs(dx)>60)judge(dx>0?1:0)});
+ const end=()=>{if(done)return;done=true;stopTimer();removeEventListener("keydown",key);finish()};
+ onLeave(()=>{done=true;removeEventListener("keydown",key)});timer(60,end);show1()}
+/* b) Quem quer ser cientista? */
+function cientista(){const LAD=[100,200,300,500,800,1200,1600,2000,2500,3200,4000,5000],SAFE=[3,7];
+ const qs=[...quizFor(4,1,true),...quizFor(4,2,true),...quizFor(4,3,true)],extra=quizFor(6,3,true);let lvl=0,help={h:1,u:1,p:1},done=false;
+ const ladder=()=>`<ol class="qq-lad">${LAD.map((v,k)=>`<li class="${k===lvl?"on":""}${k<lvl?" ok":""}${SAFE.includes(k)?" safe":""}"><span>${k+1}</span><b>${v}</b></li>`).join("")}</ol>`;
+ const safeVal=()=>{let v=0;SAFE.forEach(k=>{if(lvl>k)v=LAD[k]});return v};
+ const ask=()=>{if(lvl>=LAD.length)return win();const [q,o,ex,,im]=qs[lvl];setQ(q);const opts=shuffle(o.map((x,k)=>({t:x,ok:!k})));info(`Pergunta ${lvl+1} de 12 · valendo ${LAD[lvl]}`);
+  stage(`<div class="qq"><div class="qq-main"><div class="qs-head"><p class="small">Pergunta ${lvl+1} valendo <b>${LAD[lvl]}</b> pontos${lvl?` · garantido: ${Math.max(safeVal(),lvl?LAD[lvl-1]:0)} se parar`:""}</p>
+   <div class="life"><button class="lf" data-l="h" ${help.h?"":"disabled"}>50/50</button><button class="lf" data-l="u" ${help.u?"":"disabled"}>📊 Turma</button><button class="lf" data-l="p" ${help.p?"":"disabled"}>⏭ Pular</button></div></div>
+   <div class="qrow"><p class="q">${esc(q)}</p></div>${qImg(im)}<div class="qs-opts">${opts.map((x,k)=>`<button class="qo" style="--c:${C4[k]}" data-k="${k}"><span class="sh" aria-hidden="true">${S4[k]}</span><span>${esc(x.t)}</span><i class="qq-pc"></i></button>`).join("")}</div>
+   <p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button>${lvl?`<button id="stop" class="ghost">Parar e levar ${LAD[lvl-1]}</button>`:""}</div></div>${ladder()}</div>`);
+  const btns=[...document.querySelectorAll(".qo")];let ans=false;const t=timer(30,()=>pick(-1));
+  btns.forEach(b=>b.addEventListener("click",()=>pick(+b.dataset.k)));
+  if($("#stop"))$("#stop").onclick=()=>{if(ans)return;ans=true;stopTimer();setScore(LAD[lvl-1]);curQ=null;feedback(true,`Você parou e levou ${LAD[lvl-1]} pontos!`);over()};
+  document.querySelectorAll(".lf").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.l;if(ans||!help[k])return;help[k]=0;b.disabled=true;sfx("pop");
+   if(k==="h")shuffle(btns.filter((x,j)=>!opts[j].ok)).slice(0,2).forEach(x=>{x.classList.add("dim");x.disabled=true});
+   if(k==="u"){const r=opts.findIndex(x=>x.ok);let pc=opts.map((x,j)=>j===r?0:5+Math.random()*20);const right=Math.max(38,100-pc.reduce((a,b)=>a+b,0)-(lvl>7?18:0));pc[r]=right;const s=pc.reduce((a,b)=>a+b,0);pc=pc.map(v=>Math.round(v/s*100));btns.forEach((x,j)=>{x.querySelector(".qq-pc").textContent=pc[j]+"%";x.querySelector(".qq-pc").style.setProperty("--p",pc[j]+"%")})}
+   if(k==="p"){stopTimer();ans=true;curQ=null;qs[lvl]=extra.shift()||qs[lvl];ask()}}));
+  function pick(k){if(ans)return;ans=true;stopTimer();const ok=k>=0&&opts[k].ok;logAns(ok);btns.forEach((b,j)=>{b.disabled=true;b.classList.add(opts[j].ok?"right":"off");if(j===k&&!ok)b.classList.add("wrong")});
+   if(ok){sfx("ok");setScore(LAD[lvl]);popAt(btns[k],"+"+LAD[lvl],true);feedback(true,"Certo! "+ex);lvl++;const go=$("#go");go.classList.remove("hidden");go.textContent=lvl>=LAD.length?"Ver o prêmio":"Próxima pergunta";go.focus();go.onclick=ask;if($("#stop"))$("#stop").remove()}
+   else{sfx("bad");const v=safeVal();setScore(v);feedback(false,(k<0?"O tempo acabou! ":"Resposta errada. ")+ex+` Você fica com ${v} pontos garantidos.`);if($("#stop"))$("#stop").remove();over()}}};
+ const over=()=>{if(done)return;done=true;const go=$("#go");go.classList.remove("hidden");go.textContent="Ver resultado";go.focus();go.onclick=finish};
+ const win=()=>{done=true;sfx("win");confetti();setScore(LAD[LAD.length-1]);stage(`<div class="intro"><img class="trophy" src="${ART.trophy}" alt=""><p class="q">Você é cientista! 🏆</p><p>Acertou as 12 perguntas e levou ${LAD[LAD.length-1]} pontos.</p><div class="row" style="justify-content:center"><button id="go">Ver resultado</button></div></div>`);$("#go").onclick=finish};
+ ask()}
+/* c) Sala de fuga */
+function fuga(){const T=TH();const code=Array.from({length:4},()=>Math.floor(Math.random()*10));const solved=[false,false,false,false];let done=false;const qs=quizFor(12);let qi=0,need=3;
+ const sort=T.sorts.length?pickOne(T.sorts):null,word=T.words.length?pickOne(T.words.filter(w=>w[0].length>=4&&w[0].length<=11))||T.words[0]:null,seq=(T.seqs||[]).length?pickOne(T.seqs):null;
+ const LK=[{n:"Cofre das perguntas",ic:"🧪",d:"Acerte 3 perguntas."},sort?{n:"Armário de classificação",ic:"🗄️",d:"Classifique os frascos."}:{n:"Cofre extra",ic:"🧫",d:"Acerte mais 2 perguntas."},
+  word?{n:"Palavra embaralhada",ic:"🔤",d:"Descubra a palavra."}:{n:"Cofre extra",ic:"🔬",d:"Acerte mais 2 perguntas."},seq?{n:"Sequência do experimento",ic:"🧬",d:"Coloque na ordem certa."}:{n:"Cofre extra",ic:"⚗️",d:"Acerte mais 2 perguntas."}];
+ const t=timer(300,()=>lose());
+ const hub=()=>{if(done)return;info(`Cadeados abertos: ${solved.filter(Boolean).length}/4`);
+  stage(`<div class="ef"><p class="ef-st">🚪 Vocês estão trancados no laboratório! Abram os 4 cadeados para descobrir o código da porta antes do tempo acabar.</p>
+  <div class="ef-g">${LK.map((l,k)=>`<button class="ef-l${solved[k]?" ok":""}" data-k="${k}" ${solved[k]?"disabled":""}><span class="ef-ic">${solved[k]?"🔓":l.ic}</span><b>${esc(l.n)}</b><small>${solved[k]?`Dígito ${k+1}: <span class="ef-d">${code[k]}</span>`:esc(l.d)}</small></button>`).join("")}</div>
+  <div class="ef-door"><span>🚪 Código da porta</span><div class="ef-code">${code.map((d,k)=>`<span>${solved[k]?d:"?"}</span>`).join("")}</div>${solved.every(Boolean)?`<input id="efIn" inputmode="numeric" maxlength="4" placeholder="Digite o código" aria-label="Código da porta"><button id="efGo">Abrir a porta</button>`:""}</div><p class="fb" id="fb"></p></div>`);
+  document.querySelectorAll(".ef-l").forEach(b=>b.addEventListener("click",()=>openLock(+b.dataset.k)));
+  if($("#efGo")){const go=()=>{if($("#efIn").value.replace(/\D/g,"")===code.join(""))escape();else{sfx("bad");feedback(false,"Código errado! Confira os dígitos na ordem dos cadeados (1, 2, 3, 4).");t.add(-10)}};$("#efGo").onclick=go;$("#efIn").addEventListener("keydown",e=>{if(e.key==="Enter")go()});$("#efIn").focus()}};
+ const solve=k=>{solved[k]=true;setScore(score+200);sfx("win");popAt($("#stage"),`Cadeado ${k+1} aberto! Dígito: ${code[k]}`,true);setTimeout(hub,900)};
+ const back=`<button class="ghost ef-back" id="efBack">← Voltar ao laboratório</button>`;
+ const quizLock=(k,n)=>{let got=0;const ask=()=>{if(qi>=qs.length)qi=0;const [q,o,ex]=qs[qi++];setQ(q);const opts=shuffle(o.map((x,j)=>({t:x,ok:!j})));
+   stage(`${back}<p class="small">${esc(LK[k].n)} · acertos ${got}/${n}</p><div class="qrow"><p class="q">${esc(q)}</p></div><div class="qs-opts">${opts.map((x,j)=>`<button class="qo" style="--c:${C4[j]}" data-k="${j}"><span class="sh">${S4[j]}</span><span>${esc(x.t)}</span></button>`).join("")}</div><p class="fb" id="fb"></p>`);
+   $("#efBack").onclick=hub;const btns=[...document.querySelectorAll(".qo")];let a=false;
+   btns.forEach(b=>b.addEventListener("click",()=>{if(a)return;a=true;const ok=opts[+b.dataset.k].ok;logAns(ok);btns.forEach((x,j)=>{x.disabled=true;x.classList.add(opts[j].ok?"right":"off")});
+    if(ok){got++;sfx("ok");feedback(true,"Certo!");if(got>=n)setTimeout(()=>solve(k),600);else setTimeout(ask,700)}else{sfx("bad");t.add(-15);feedback(false,"Errado! −15 segundos. "+ex);setTimeout(ask,1600)}}))};ask()};
+ const openLock=k=>{if(done||solved[k])return;
+  if(k===0)return quizLock(0,3);
+  if(k===1&&!sort||k===2&&!word||k===3&&!seq)return quizLock(k,2);
+  if(k===1){const items=shuffle(sort.i).slice(0,Math.min(6,sort.i.length));let sel=-1,left=items.map((x,j)=>j);
+   const draw=()=>{stage(`${back}<p class="small">${esc(sort.t)}</p><p>Toque num frasco e depois no grupo certo.</p><div class="ef-items">${items.map((x,j)=>left.includes(j)?`<button class="ef-it${j===sel?" sel":""}" data-j="${j}">🧪 ${esc(x[0])}</button>`:"").join("")}</div><div class="ef-gr">${sort.g.map((g,j)=>`<button class="ef-g2" data-g="${j}">${esc(g)}</button>`).join("")}</div><p class="fb" id="fb"></p>`);
+    $("#efBack").onclick=hub;document.querySelectorAll(".ef-it").forEach(b=>b.onclick=()=>{sel=+b.dataset.j;draw()});
+    document.querySelectorAll(".ef-g2").forEach(b=>b.onclick=()=>{if(sel<0){feedback(false,"Primeiro toque num frasco.");return}const it=items[sel];if(+b.dataset.g===it[1]){sfx("ok");left=left.filter(x=>x!==sel);sel=-1;if(!left.length)return solve(1);draw()}else{sfx("bad");t.add(-10);draw();feedback(false,`Não é “${sort.g[+b.dataset.g]}”. −10 segundos.`)}})};draw();return}
+  if(k===2){const w=word[0].toUpperCase();let sh=w.split("");for(let n=0;n<10&&sh.join("")===w;n++)sh=shuffle(sh);
+   stage(`${back}<p class="small">Palavra embaralhada</p><div class="ef-scr">${sh.map(c=>`<span>${esc(c)}</span>`).join("")}</div><p class="ef-hint">Dica: ${esc(word[1])}</p><div class="row" style="justify-content:center"><input id="efW" maxlength="20" autocomplete="off" placeholder="Digite a palavra" aria-label="Palavra"><button id="efWg">Conferir</button></div><p class="fb" id="fb"></p>`);
+   $("#efBack").onclick=hub;const go=()=>{if(normW($("#efW").value)===normW(w)){sfx("ok");solve(2)}else{sfx("bad");t.add(-10);feedback(false,"Ainda não. −10 segundos.")}};$("#efWg").onclick=go;$("#efW").addEventListener("keydown",e=>{if(e.key==="Enter")go()});$("#efW").focus();return}
+  if(k===3){const steps=seq.s.slice(0,6);let pos=0;const order=shuffle(steps.map((x,j)=>j));
+   const draw=()=>{stage(`${back}<p class="small">${esc(seq.t)}</p><p>Toque nas etapas na ordem certa.</p><ol class="ef-done">${steps.slice(0,pos).map(x=>`<li>${esc(x)}</li>`).join("")}</ol><div class="ef-items">${order.filter(j=>j>=pos).map(j=>`<button class="ef-it" data-j="${j}">${esc(steps[j])}</button>`).join("")}</div><p class="fb" id="fb"></p>`);
+    $("#efBack").onclick=hub;document.querySelectorAll(".ef-it").forEach(b=>b.onclick=()=>{if(+b.dataset.j===pos){pos++;sfx("ok");if(pos>=steps.length)return solve(3);draw()}else{sfx("bad");t.add(-10);pos=0;draw();feedback(false,"Ordem errada! Recomece. −10 segundos.")}})};draw()}};
+ const escape=()=>{if(done)return;done=true;const left=t();stopTimer();setScore(score+300+left*3);sfx("win");confetti();
+  stage(`<div class="intro"><p class="ef-big">🚪✨</p><p class="q">Vocês escaparam!</p><p>Sobraram ${left} segundos. Bônus: +300 pela fuga e +${left*3} pelo tempo.</p><div class="row" style="justify-content:center"><button id="go">Ver resultado</button></div></div>`);$("#go").onclick=finish};
+ const lose=()=>{if(done)return;done=true;sfx("bad");stage(`<div class="intro"><p class="ef-big">⏰🔒</p><p class="q">O tempo acabou!</p><p>Vocês abriram ${solved.filter(Boolean).length} de 4 cadeados. O código era ${code.join("")}.</p><div class="row" style="justify-content:center"><button id="go">Ver resultado</button></div></div>`);$("#go").onclick=finish};
+ onLeave(()=>{done=true});hub()}
+/* d) Detetive da ciência */
+function detetive(){const T=TH();const W=shuffle(T.words.filter(w=>w[0].length>=3)).slice(0,6);let ci=0,hits=0;
+ const nice=w=>/^(DNA|RNA|ATP|CRISPR|LED)$/.test(w)?w:w.charAt(0)+w.slice(1).toLowerCase();
+ const caseQ=()=>{if(ci>=W.length)return finish();const [w,hint]=W[ci];const others=shuffle(T.words.filter(x=>x[0]!==w)).slice(0,3).map(x=>x[0]);const sus=shuffle([w,...others]);
+  const nw=normW(w);const rel=T.quiz.find(q=>normW(q[1][0])===nw||normW(q[2]).includes(nw));
+  const mask=str=>String(str).split(/(\s+)/).map(tk=>normW(tk).includes(nw)&&nw.length>=3?"▢▢▢":tk).join("");
+  const clues=[`📝 ${hint}`];if(rel)clues.push(`🔎 ${normW(rel[1][0])===nw?`É a resposta desta pergunta: “${rel[0]}”`:mask(rel[2])}`);clues.push(`🔤 Tem ${w.length} letras e começa com “${w[0]}”.`);
+  let shown=1,wrong=0,done=false;setQ(`Detetive: quem é ${nice(w)}? (${hint})`);
+  const draw=()=>{info(`Caso ${ci+1} de ${W.length}`);stage(`<div class="dt"><div class="dt-file"><p class="dt-h">🕵️ Caso nº ${ci+1} · Quem sou eu?</p><div class="dt-clues">${clues.slice(0,shown).map((c,k)=>`<p class="dt-clue">${k+1}. ${esc(c)}</p>`).join("")}</div>
+   ${shown<clues.length?`<button id="dtMore" class="ghost">Mais uma pista (vale menos pontos)</button>`:""}</div><p class="small">Acuse o suspeito certo:</p><div class="dt-s">${sus.map(s=>`<button data-s="${esc(s)}"${s.startsWith("~")?" disabled":""}>🧑‍🔬 ${esc(nice(s.replace(/^~/,"")))}</button>`).join("")}</div><p class="fb" id="fb"></p><div class="row"><button id="go" class="hidden"></button></div></div>`);
+   if($("#dtMore"))$("#dtMore").onclick=()=>{shown++;sfx("pop");draw()};
+   document.querySelectorAll(".dt-s button").forEach(b=>b.onclick=()=>{if(done)return;const s=b.dataset.s;
+    if(s===w){done=true;const p=[300,200,120][shown-1]-wrong*50;setScore(score+Math.max(50,p));hits++;logAns(wrong===0);sfx("ok");popAt(b,"+"+Math.max(50,p),true);document.querySelectorAll(".dt-s button").forEach(x=>{x.disabled=true;if(x===b)x.classList.add("right")});feedback(true,`Caso resolvido! Era ${nice(w)}.`);next()}
+    else{wrong++;sfx("bad");const i=sus.indexOf(s);sus[i]="~"+s;if(wrong>=2){done=true;logAns(false);draw();document.querySelectorAll(".dt-s button").forEach(x=>{x.disabled=true;if(x.dataset.s===w)x.classList.add("right")});feedback(false,`O culpado era ${nice(w)}. ${hint}`);next()}else{draw();feedback(false,`Não foi ${nice(s)}. Tente de novo (−50).`)}}})};
+  const next=()=>{ci++;const go=$("#go");go.classList.remove("hidden");go.textContent=ci>=W.length?"Ver resultado":"Próximo caso";go.focus();go.onclick=caseQ};draw()};
+ caseQ()}
+/* registro dos jogos novos */
+const COVER=(bg,body)=>svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 145"><rect x="10" y="8" width="180" height="129" rx="26" fill="${bg}"/>${body}</svg>`);
+ART.mito=COVER("#ffe9d6",`<g transform="rotate(-10 70 75)"><rect x="36" y="30" width="64" height="86" rx="10" fill="#fff" stroke="#d62839" stroke-width="5"/><path d="M54 58l28 28M82 58L54 86" stroke="#d62839" stroke-width="9" stroke-linecap="round"/></g><g transform="rotate(10 130 75)"><rect x="100" y="30" width="64" height="86" rx="10" fill="#fff" stroke="#21915a" stroke-width="5"/><path d="M114 74l12 12 22-26" fill="none" stroke="#21915a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+ART.cientista=COVER("#e5e0ff",`<g fill="#7d55b8">${[0,1,2,3,4].map(i=>`<rect x="${40+i*24}" y="${110-i*16}" width="20" height="${i*16+12}" rx="4"/>`).join("")}</g><path d="M150 26l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#ffd34d" stroke="#b38f00" stroke-width="3"/>`);
+ART.fuga=COVER("#dff3ff",`<rect x="64" y="22" width="72" height="104" rx="8" fill="#8a5a30" stroke="#5a3a1c" stroke-width="5"/><circle cx="122" cy="76" r="5" fill="#ffd34d"/><g transform="translate(100 82)"><path d="M-14 -6v-10a14 14 0 0 1 28 0v10" fill="none" stroke="#5f6b75" stroke-width="7"/><rect x="-20" y="-8" width="40" height="32" rx="6" fill="#ffc21a" stroke="#8a6d00" stroke-width="4"/><circle cy="6" r="5" fill="#5a4600"/></g>`);
+ART.detetive=COVER("#f1f4e8",`<circle cx="88" cy="66" r="34" fill="#cfe9ff" stroke="#2a3b33" stroke-width="9"/><path d="M112 92l32 32" stroke="#2a3b33" stroke-width="13" stroke-linecap="round"/><path d="M74 56a16 16 0 0 1 16-10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><text x="88" y="78" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="34" fill="#2a3b33">?</text>`);
+{const at=GAMES.findIndex(g=>g.id==="times");GAMES.splice(at<0?GAMES.length:at,0,
+ {id:"mito",art:"mito",name:"Mito ou verdade",desc:"Uma resposta aparece: está certa ou errada? Deslize ou toque rápido. Acertos seguidos valem mais!",tag:"60 segundos",icon:ICON("#d62839",""),start:mito},
+ {id:"cientista",art:"cientista",name:"Quem quer ser cientista?",desc:"12 perguntas cada vez mais difíceis valendo até 5.000 pontos. Use as ajudas e saiba a hora de parar.",tag:"Como no programa de TV",icon:ICON("#7d55b8",""),start:cientista},
+ {id:"fuga",art:"fuga",name:"Sala de fuga",desc:"Trancados no laboratório! Abra 4 cadeados com perguntas, classificação, palavra e sequência para descobrir o código da porta.",tag:"5 minutos · ótimo em dupla",icon:ICON("#2266c4",""),start:fuga},
+ {id:"detetive",art:"detetive",name:"Detetive da ciência",desc:"Leia as pistas e descubra quem é o culpado. Quanto menos pistas usar, mais pontos.",tag:"6 casos",icon:ICON("#2a3b33",""),start:detetive},
+ {id:"revisao",art:"show",name:"Caderno de erros",desc:"",tag:"",icon:ICON("#ffb020",""),start:revisao,noRank:true,hidden:true})}
+const _gameOk=gameOk;
+gameOk=function(g,t){t=t||TH();if(g.id==="revisao")return false;if(g.id==="detetive")return t.words.length>=4;if(g.id==="mito"||g.id==="cientista")return t.quiz.length>=8;if(g.id==="fuga")return t.quiz.length>=6;return _gameOk(g,t)};
+
+/* ---------- perfil: moedas, loja e caderno ---------- */
+const _renderMe=renderMe;
+renderMe=function(){_renderMe();const box=$("#meCard");if(!box||box.classList.contains("hidden"))return;const n=Object.keys(cadMine()).length;
+ box.insertAdjacentHTML("beforeend",`<div class="me-act"><span class="me-coin">🪙 <b>${coins()}</b> moedas</span><button type="button" id="meShop" class="ghost">🛒 Loja</button><button type="button" id="meCad" class="ghost">📒 Caderno de erros${n?` <i class="me-n">${n}</i>`:""}</button></div>`);
+ $("#meShop").onclick=openShop;$("#meCad").onclick=()=>startGame("revisao")};
+
+/* ---------- 9. tema a partir de texto ---------- */
+const _genPrompt=genPrompt;
+genPrompt=function(tema,ano,det){const txt=($("#gTxt")&&$("#gTxt").value.trim())||"";let p=_genPrompt(tema||"o assunto do texto abaixo",ano,det);
+ p=p.replace('"nivel":1}]','"nivel":1,"habilidade":"código da habilidade da BNCC, como EF07CI07, ou vazio"}]');
+ if(txt)p+=`\n\nIMPORTANTE: crie TODO o conteúdo SOMENTE a partir do texto abaixo, que é o material usado em sala. Não invente fatos que não estejam nele. Se o nome do tema não foi dado, crie um a partir do texto.\nTEXTO:\n<<<\n${txt.slice(0,12000)}\n>>>`;return p};
+
+/* ---------- 11. evolução (gráfico) ---------- */
+function weekOf(d){const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x.getTime()}
+function evoData(){const tu=$("#evTurma").value,al=$("#evAluno").value;const W=new Map();const wk=w=>W.get(w)||W.set(w,{q:0,ok:0,p:0}).get(w);
+ const src=repData&&repData.e?repData.e:null;
+ if(src)src.forEach(r=>{if(tu&&norm(r.t)!==norm(tu))return;if(al&&norm(r.n)!==norm(al))return;const o=wk(r.w);o.q+=r.q;o.ok+=r.ok});
+ else ansLog.forEach(r=>{if(tu&&norm(r.t)!==norm(tu))return;if(al&&norm(r.n)!==norm(al))return;const o=wk(weekOf(r.d));o.q++;o.ok+=r.ok});
+ allScores().forEach(r=>{if(tu&&norm(r.t)!==norm(tu))return;if(al&&norm(r.n)!==norm(al))return;wk(weekOf(r.d||0)).p++});
+ const last=weekOf(Date.now());const out=[];for(let i=9;i>=0;i--){const w=last-i*7*864e5;const o=W.get(w)||W.get(weekOf(w+3*36e5))||{q:0,ok:0,p:0};out.push({w,...o})}return out}
+function renderEvo(){const D=evoData();const box=$("#evOut");const Wd=640,Hd=260,L=40,R=40,T=20,B=36,iw=Wd-L-R,ih=Hd-T-B;const x=i=>L+iw*i/(D.length-1),maxP=Math.max(4,...D.map(d=>d.p));
+ const pts=D.map((d,i)=>d.q?[x(i),T+ih*(1-d.ok/d.q),Math.round(d.ok/d.q*100)]:null);const segs=[];let cur=[];pts.forEach(p=>{if(p)cur.push(p);else if(cur.length){segs.push(cur);cur=[]}});if(cur.length)segs.push(cur);
+ const any=D.some(d=>d.q||d.p);
+ box.innerHTML=any?`<svg viewBox="0 0 ${Wd} ${Hd}" class="evo" role="img" aria-label="Gráfico de evolução semanal">
+  ${[0,25,50,75,100].map(v=>`<line x1="${L}" x2="${Wd-R}" y1="${T+ih*(1-v/100)}" y2="${T+ih*(1-v/100)}" class="g"/><text x="${L-6}" y="${T+ih*(1-v/100)+4}" text-anchor="end" class="ax">${v}%</text>`).join("")}
+  ${D.map((d,i)=>`<rect x="${x(i)-11}" y="${T+ih*(1-d.p/maxP)}" width="22" height="${ih*d.p/maxP}" rx="4" class="bar"><title>${d.p} partidas</title></rect><text x="${x(i)}" y="${Hd-12}" text-anchor="middle" class="ax">${new Date(d.w).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}</text>`).join("")}
+  ${segs.map(s=>`<polyline points="${s.map(p=>p[0]+","+p[1]).join(" ")}" class="ln"/>`).join("")}
+  ${pts.filter(Boolean).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" class="dot"/><text x="${p[0]}" y="${p[1]-11}" text-anchor="middle" class="vl">${p[2]}%</text>`).join("")}
+  <text x="${Wd-R+6}" y="${T+10}" class="ax">${maxP}</text><text x="${Wd-R+6}" y="${T+ih}" class="ax">0</text></svg>
+  <p class="small evleg"><span class="k1"></span> % de acertos por semana <span class="k2"></span> partidas por semana (eixo da direita)</p>`:`<p class="small">Ainda não há dados${$("#evAluno").value?" desse aluno":" dessa turma"}.</p>`}
+function fillEvo(){const tu=$("#evTurma").value;const names=new Set([...(alunos[tu]||[]),...allScores().filter(r=>norm(r.t)===norm(tu)).map(r=>r.n)]);const el=$("#evAluno"),v=el.value;
+ el.innerHTML=`<option value="">Turma inteira</option>`+[...names].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(n=>`<option>${esc(n)}</option>`).join("");if([...el.options].some(o=>o.value===v))el.value=v}
+$("#evTurma").addEventListener("change",()=>{fillEvo();renderEvo()});$("#evAluno").addEventListener("change",renderEvo);
+$("#evGo").addEventListener("click",async()=>{$("#evMsg").textContent="Carregando…";await loadRep();$("#evMsg").textContent=repData&&repData.src==="online"?"Dados de todos os computadores.":"Dados deste computador.";renderEvo()});
+const _fillProfExtras=fillProfExtras;
+fillProfExtras=function(){_fillProfExtras();const el=$("#evTurma"),v=el.value;el.innerHTML=TURMAS.map(x=>`<option value="${x.t}">${x.t} · ${x.s}</option>`).join("");if(v)el.value=v;fillEvo()};
+/* relatório por habilidade */
+const _repRows=repRows;
+repRows=function(){const tipo=$("#repTipo").value;if(tipo!=="h")return _repRows();if(!repData)return {rows:[],tipo};const tu=$("#repTurma").value,te=$("#repTema").value;const m=new Map();
+ repData.q.filter(x=>(!tu||norm(x.t)===norm(tu))&&(!te||x.m===te)).forEach(x=>{const c=habOf(x.q,x.m);const o=m.get(c)||{c,n:0,ok:0,qs:new Set()};o.n+=x.n;o.ok+=x.ok;o.qs.add(x.q);m.set(c,o)});
+ return {tipo,rows:[...m.values()].sort((a,b)=>pct(a.ok,a.n)-pct(b.ok,b.n))}};
+const _renderRep=renderRep;
+renderRep=function(){if($("#repTipo").value!=="h")return _renderRep();const {rows}=repRows();if(!repData){$("#repOut").innerHTML="";return}
+ $("#repMsg").textContent=(repData.src==="online"?"Respostas de todos os computadores.":"Respostas registradas neste computador.")+(rows.length?"":" Ainda não há respostas com esses filtros.");
+ $("#repOut").innerHTML=rows.length?`<table class="rtab"><thead><tr><th>Habilidade</th><th>Perguntas</th><th>Respostas</th><th>Acertos</th></tr></thead><tbody>${rows.map(r=>{const p=pct(r.ok,r.n);return `<tr><td><b class="hab">${/^EF/.test(r.c)?r.c:""}</b> ${esc(habName(r.c))}</td><td>${r.qs.size}</td><td>${r.n}</td><td><span class="pbar ${p<50?"low":p<75?"mid":"hi"}"><i style="width:${p}%"></i></span><b>${p}%</b></td></tr>`}).join("")}</tbody></table>`:""};
+const _repPdf=repPdf;
+repPdf=async function(){if($("#repTipo").value!=="h")return _repPdf();if(!repData)await loadRep();const {rows}=repRows();const tu=$("#repTurma").value,te=$("#repTema").value;
+ const b=tablePdf([{title:"Desempenho por habilidade (BNCC)",sub:`Turma: ${tu||"todas"}   ·   Tema: ${te?temaNome(te):"todos"}`,rows:rows.map(r=>[/^EF/.test(r.c)?r.c:"—",habName(r.c),r.n,pct(r.ok,r.n)+"%"])}],
+  [{h:"Código",x:46,w:66,b:1},{h:"Habilidade",x:116,w:300,sz:9.5},{h:"Resp.",x:440,w:40,al:"r"},{h:"Acertos",x:495,w:54,al:"r",b:1,c:r=>parseInt(r[3])<50?"#d2492a":"#21915a"}],["Da habilidade com menos acertos para a com mais acertos. Códigos da BNCC; temas do Ensino Médio agrupados por assunto."]);
+ if(await saveFile(`relatorio-habilidades-${tu?slugf(tu.replace("º","")):"todas"}.pdf`,b,"application/pdf",$("#repMsg")))$("#repMsg").textContent="PDF do relatório gerado. Veja na pasta Downloads."};
+/* relatório: dados de evolução do servidor */
+const _loadRep=loadRep;
+loadRep=async function(){await _loadRep();if(repData&&repData.src==="local"){repData.e=null}};
+renderMe();
+/* ---------- veículos especiais da loja ---------- */
+const _dct=drawCarTop,_dmt=drawMoto;
+drawCarTop=function(c,m,col,w){if(m!=="foguete"&&m!=="monstro")return _dct(c,m,col,w);c.save();c.scale(w,w);c.lineJoin="round";const ol="rgba(0,0,0,.55)";
+ c.fillStyle="rgba(0,0,0,.25)";c.beginPath();c.ellipse(.04,.06,.56,.84,0,0,7);c.fill();
+ if(m==="foguete"){const f=c.createLinearGradient(0,.6,0,1.05);f.addColorStop(0,"#fff6b0");f.addColorStop(.5,"#ff9a1a");f.addColorStop(1,"rgba(255,60,30,0)");c.fillStyle=f;c.beginPath();c.moveTo(-.18,.62);c.lineTo(0,1.05);c.lineTo(.18,.62);c.fill();
+  c.fillStyle=shade(col,-.35);c.beginPath();c.moveTo(-.2,.3);c.lineTo(-.5,.62);c.lineTo(-.2,.6);c.moveTo(.2,.3);c.lineTo(.5,.62);c.lineTo(.2,.6);c.fill();
+  c.fillStyle=col;c.beginPath();c.moveTo(0,-.86);c.quadraticCurveTo(.3,-.5,.26,.1);c.lineTo(.22,.64);c.lineTo(-.22,.64);c.lineTo(-.26,.1);c.quadraticCurveTo(-.3,-.5,0,-.86);c.fill();c.strokeStyle=ol;c.lineWidth=.035;c.stroke();
+  c.fillStyle="#9fd3f0";c.beginPath();c.arc(0,-.3,.12,0,7);c.fill();c.strokeStyle="#fff";c.lineWidth=.04;c.stroke();c.fillStyle="#fff";c.fillRect(-.24,.12,.48,.08);c.fillStyle="#d62839";c.beginPath();c.moveTo(0,-.86);c.quadraticCurveTo(.12,-.72,.14,-.62);c.lineTo(-.14,-.62);c.quadraticCurveTo(-.12,-.72,0,-.86);c.fill();c.restore();return}
+ [[-.56,-.5],[.56,-.5],[-.56,.5],[.56,.5]].forEach(([x,y])=>{c.fillStyle="#1b1b1b";c.beginPath();if(c.roundRect)c.roundRect(x-.17,y-.26,.34,.52,.1);else c.rect(x-.17,y-.26,.34,.52);c.fill();c.strokeStyle="#555";c.lineWidth=.03;for(let k=-2;k<=2;k++){c.beginPath();c.moveTo(x-.15,y+k*.1);c.lineTo(x+.15,y+k*.1);c.stroke()}});
+ c.fillStyle=col;c.beginPath();if(c.roundRect)c.roundRect(-.36,-.66,.72,1.3,.14);else c.rect(-.36,-.66,.72,1.3);c.fill();c.strokeStyle=ol;c.lineWidth=.035;c.stroke();c.fillStyle="#9fd3f0";c.fillRect(-.28,-.36,.56,.14);c.fillStyle=shade(col,.3);c.fillRect(-.28,-.2,.56,.5);
+ c.strokeStyle="#ddd";c.lineWidth=.06;c.beginPath();c.moveTo(-.3,-.22);c.lineTo(.3,-.22);c.moveTo(-.3,.3);c.lineTo(.3,.3);c.stroke();c.fillStyle="#fff7b0";c.beginPath();c.arc(-.24,-.6,.06,0,7);c.arc(.24,-.6,.06,0,7);c.fill();c.restore()};
+drawMoto=function(c,m,col,w){if(m!=="hover"&&m!=="trike")return _dmt(c,m,col,w);c.save();c.scale(w,w);c.lineCap="round";c.lineJoin="round";const ol="rgba(0,0,0,.6)";
+ const line=(pts,cc,lw)=>{c.strokeStyle=cc;c.lineWidth=lw;c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke()};
+ const rider=(hx,hy,hip,hand,foot)=>{line([hip,foot],"#24324a",.07);line([hip,[hx-.02,hy+.1]],"#2b3e63",.12);line([[hx-.02,hy+.08],hand],"#2b3e63",.06);c.fillStyle=col;c.beginPath();c.arc(hx,hy,.085,0,7);c.fill();c.strokeStyle=ol;c.lineWidth=.02;c.stroke();c.fillStyle="#1d2b33";c.beginPath();c.moveTo(hx+.02,hy-.04);c.lineTo(hx+.09,hy-.01);c.lineTo(hx+.07,hy+.04);c.lineTo(hx+.01,hy+.02);c.fill()};
+ const wheel=(x,y,r)=>{c.fillStyle="#1b1b1b";c.beginPath();c.arc(x,y,r,0,7);c.fill();c.fillStyle="#9aa3a8";c.beginPath();c.arc(x,y,r*.55,0,7);c.fill()};
+ if(m==="hover"){c.fillStyle="rgba(0,0,0,.18)";c.beginPath();c.ellipse(0,.36,.44,.035,0,0,7);c.fill();
+  [[-.26,.2],[.26,.2]].forEach(([x,y])=>{const g=c.createRadialGradient(x,y+.06,0,x,y+.06,.16);g.addColorStop(0,"rgba(95,240,255,.9)");g.addColorStop(1,"rgba(95,240,255,0)");c.fillStyle=g;c.fillRect(x-.18,y-.04,.36,.24);c.fillStyle="#1d2b33";c.beginPath();c.ellipse(x,y,.13,.05,0,0,7);c.fill()});
+  c.fillStyle=col;c.beginPath();c.moveTo(.42,.02);c.quadraticCurveTo(.3,-.14,.06,-.1);c.lineTo(-.38,-.06);c.lineTo(-.42,.1);c.lineTo(.3,.14);c.closePath();c.fill();c.strokeStyle=ol;c.lineWidth=.025;c.stroke();c.strokeStyle="#5ff0ff";c.lineWidth=.02;c.beginPath();c.moveTo(-.34,.06);c.lineTo(.3,.08);c.stroke();
+  rider(.02,-.38,[-.12,-.14],[.18,-.16],[.0,.06]);c.restore();return}
+ c.fillStyle="rgba(0,0,0,.22)";c.beginPath();c.ellipse(0,.36,.5,.04,0,0,7);c.fill();c.globalAlpha=.6;wheel(-.24,.2,.15);c.globalAlpha=1;wheel(-.3,.22,.15);wheel(.34,.24,.12);
+ line([[.34,.24],[.18,-.2]],"#9aa3a8",.045);c.fillStyle=col;c.beginPath();c.moveTo(-.46,.04);c.lineTo(-.1,-.04);c.lineTo(.16,-.14);c.lineTo(.12,.04);c.lineTo(-.4,.14);c.closePath();c.fill();c.strokeStyle=ol;c.lineWidth=.025;c.stroke();
+ c.fillStyle="#222";c.beginPath();c.ellipse(-.16,-.06,.14,.04,0,0,7);c.fill();line([[.18,-.2],[.1,-.27]],"#333",.035);rider(-.1,-.4,[-.16,-.12],[.12,-.26],[.04,.06]);c.restore()};
 
 }
 </script>

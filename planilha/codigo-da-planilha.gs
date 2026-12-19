@@ -140,9 +140,17 @@ function lerRespostas() {
   }));
 }
 
+function semana(d) {
+  const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x.getTime();
+}
+
 function resumoRespostas() {
-  const porQ = {}, porAluno = {};
+  const porQ = {}, porAluno = {}, porSemana = {};
   lerRespostas().forEach(r => {
+    const w = semana(r.d || Date.now());
+    const ke = r.n.toLowerCase() + '\u0001' + r.t + '\u0001' + w;
+    const e = porSemana[ke] || (porSemana[ke] = { n: r.n, t: r.t, w: w, q: 0, ok: 0 });
+    e.q++; e.ok += r.ok;
     const kq = r.m + '\u0001' + r.q + '\u0001' + r.t;
     const a = porQ[kq] || (porQ[kq] = { m: r.m, q: r.q, t: r.t, n: 0, ok: 0 });
     a.n++; a.ok += r.ok;
@@ -150,7 +158,7 @@ function resumoRespostas() {
     const b = porAluno[ka] || (porAluno[ka] = { n: r.n, t: r.t, m: r.m, q: 0, ok: 0 });
     b.q++; b.ok += r.ok;
   });
-  return { q: Object.keys(porQ).map(k => porQ[k]), a: Object.keys(porAluno).map(k => porAluno[k]) };
+  return { q: Object.keys(porQ).map(k => porQ[k]), a: Object.keys(porAluno).map(k => porAluno[k]), e: Object.keys(porSemana).map(k => porSemana[k]) };
 }
 
 // ---------- lista de alunos por turma ----------
